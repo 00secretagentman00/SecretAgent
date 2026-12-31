@@ -1,0 +1,12 @@
+/* BUDGET FLIGHT DEALS for the front-desk clock. CHEAPEST FIRST. Only fares actually read on a named page, with the date they were checked.
+   Fields: from, to, price (number, USD), trip ('one-way' or 'round trip'), date (travel date, text), airline (blank if the page does not name it), src (who showed it), checked, u (page the fare was read on).
+   LAYOUT: ONE fare per region, major destinations only, NO MORE THAN 7 in total. Regions: Caribbean, Domestic US, Central America, South America, Europe, Pacific (a 7th such as Mexico or Asia is allowed). Keep the cheapest verified fare for each region.
+   RULES: never invent or round a fare; drop a fare when it can no longer be found; re-check daily. Booking: the clock also offers our Travel Impressions flight search (affiliate) so partners are tried first. */
+window.FLIGHT_DEALS = [
+  { region: 'Domestic US', from: 'Orlando, FL (MCO)', to: 'Trenton, NJ (TTN)', price: 65, trip: 'one-way', date: 'Apr 12, 2027', airline: 'Frontier Airlines', src: 'Expedia', checked: 'Dec 2, 2026', u: 'https://www.expedia.com/es/lp/flight-routes/frontier-airlines-from-orlando-intl-to-mercer/f9/mco/ttn' },
+  { region: 'Caribbean', from: 'Tampa Bay, FL (TPA)', to: 'Montego Bay, Jamaica (MBJ)', price: 99, trip: 'one-way', date: 'Mar 6, 2027', airline: 'Breeze Airways (No Flex fare)', src: 'Breeze Airways', checked: 'Dec 2, 2026', u: 'https://www.flybreeze.com/shopping/en-us/flights-to-montego-bay' },
+  { region: 'South America', from: 'Chicago, IL (ORD)', to: 'Bogota, Colombia (BOG)', price: 159, trip: 'one-way', date: 'Feb 24, 2027', airline: '', src: 'Expedia', checked: 'Dec 2, 2026', u: 'https://expedia.com/es/lp/vuelos/ord/bog/chicago-a-aeropuerto-internacional-de-bogota-el-dorado' },
+  { region: 'Pacific', from: 'Los Angeles, CA (LAX)', to: 'Honolulu, Hawaii (HNL)', price: 159, trip: 'one-way', date: 'Feb 22, 2027', airline: '', src: 'Expedia', checked: 'Dec 2, 2026', u: 'https://expedia.com/lp/flights/lax/hnl/los-angeles-to-honolulu' },
+  { region: 'Central America', from: 'San Francisco, CA (SFO)', to: 'San Jose, Costa Rica (SJO)', price: 226, trip: 'one-way', date: 'Mar 1, 2027', airline: '', src: 'Expedia', checked: 'Dec 2, 2026', u: 'https://expedia.com/es/lp/vuelos/sfo/sjo/san-francisco-a-aeropuerto-internacional-juan-santamaria' },
+  { region: 'Europe', from: 'New York, NY (JFK)', to: 'Lisbon, Portugal (LIS)', price: 335, trip: 'one-way', date: 'Mar 1, 2027', airline: '', src: 'Expedia', checked: 'Dec 2, 2026', u: 'https://www.expedia.com/lp/flights/JFK/LIS' }
+];
