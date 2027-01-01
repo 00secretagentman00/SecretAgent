@@ -156,9 +156,9 @@
           var mail = 'mailto:' + (a.email || '') + '?subject=' + encodeURIComponent(ctx.kind === 'direct' ? (d.subject || 'Message from the site') : 'Dossier: ' + (ctx.title || 'trip request')) + '&body=' + encodeURIComponent(text);
           form.innerHTML = '<div class="lf-ok" role="status"><p class="lf-stamp">' + (ctx.kind === 'direct' ? (sent ? 'MESSAGE SENT' : 'MESSAGE READY') : (sent ? 'DOSSIER TRANSMITTED' : 'DOSSIER COMPILED')) + '</p>' +
             (sent ? '<p>Your file is with ' + esc(a.hostAgency || 'the agency') + '. ' + esc(a.replyPromise || '') + '</p>'
-                  : '<p><b>Preview mode: nothing has been sent yet.</b> On the live site this file goes straight to ' + esc(a.hostAgency || 'the agency') + '. For now you can copy it, or open it in your email app (this may not work on every device). Send it to <b>' + esc(a.email || '') + '</b>.</p>') +
+                  : '<p><b>We couldn\u2019t send this just now.</b> Please try again in a few minutes. You can copy your message below so you don\u2019t lose it.</p>') +
             '<pre class="lf-pre" tabindex="0">' + esc(text) + '</pre>' +
-            '<div class="lf-act"><button type="button" class="btn alt lf-copy">Copy dossier</button><a class="btn alt" href="' + esc(mail) + '">Open in email app</a></div>' +
+            '<div class="lf-act"><button type="button" class="btn alt lf-copy">Copy dossier</button>' + (a.email ? '<a class="btn alt" href="' + esc(mail) + '">Open in email app</a>' : '') + '</div>' +
             '<p class="fine">' + esc(a.emailFooter || '') + '</p></div>';
           var cp = form.querySelector('.lf-copy');
           cp.addEventListener('click', function () {

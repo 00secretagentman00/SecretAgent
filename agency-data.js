@@ -6,11 +6,11 @@
 window.AGENCY = {
   codename: 'Secret Agent',
   hostAgency: 'Secret Agent',
-  email: '',   // hidden on purpose: leads go through a relay, no address in the page code        // shown as text and used for the "open in email app" button
+  email: 'info@secretagent.travel',   // public contact address (Cloudflare Email Routing forwards it); forms post to /api/contact
   caseNo: 'SA-001',
   /* Where compiled dossiers are POSTed as JSON on a real website (a form service, your CRM, etc.).
      Leave '' while previewing: the form then only compiles the dossier and nothing is sent. */
-  leadEndpoint: '',
+  leadEndpoint: '/api/contact',
   /* What visitors are told about follow-up. Only keep promises you can keep. */
   replyPromise: 'A named advisor reviews every message and replies by email within 1 business day.',
   priceMatch: 'Already have a quote? Paste it in and we’ll check it against ours and tell you honestly which is better.',
