@@ -1,7 +1,7 @@
 window.TRENDING = {
  "asOf": "Jan 1, 2027",
- "updated": "2027-01-01T11:34:00Z",
- "note": "Hourly refresh re-checked X, Threads and Instagram trend trackers, Google Trends, social-trend roundups and news; no newer topics than the previous hour could be verified, and no individual X, Facebook or Threads posts were found, so topics rest on news and tracker pages.",
+ "updated": "2027-01-01T12:34:54Z",
+ "note": "Hourly refresh re-checked X trend trackers and year-end roundups, Instagram and Threads trend pages, Google Trends, Virlo and news; the topic set is largely unchanged from the previous hour, and no individual X, Facebook or Threads posts were verified, so topics rest on news and tracker pages.",
  "topics": [
   {
    "t": "US strikes on Cuba",
@@ -175,24 +175,19 @@ window.TRENDING = {
    "x": []
   },
   {
-   "t": "Rockin' Eve 2027 lineup and NYE parties",
-   "u": "https://secretnyc.co/dick-clark-new-year-rockin-eve-2027/",
-   "src": "News",
+   "t": "X's biggest 2026 conversations: World Cup, BTS, James Bond",
+   "u": "https://www.socialmediatoday.com/news/x-formerly-twitter-shares-top-trends-topics-2026/808450/",
+   "src": "X",
    "a": [
     {
-     "t": "Dick Clark's New Year's Rockin' Eve 2027: Lainey Wilson headlines",
-     "u": "https://secretnyc.co/dick-clark-new-year-rockin-eve-2027/",
-     "src": "Secret NYC"
+     "t": "X shares its top trends and topics of 2026",
+     "u": "https://www.socialmediatoday.com/news/x-formerly-twitter-shares-top-trends-topics-2026/808450/",
+     "src": "Social Media Today"
     },
     {
-     "t": "Fitz & The Tantrums, Ashe and Jessica Vosk to headline Times Square NYE",
-     "u": "https://www.timessquarenyc.org/news-and-press-releases/nye-2027-artist-release",
-     "src": "Times Square Alliance"
-    },
-    {
-     "t": "Best NYC New Year's Eve parties 2027",
-     "u": "https://secretnyc.co/best-nyc-new-years-eve-parties-2027/",
-     "src": "Secret NYC"
+     "t": "2026 on X: BTS, World Cup, James Bond",
+     "u": "https://campaignme.com/2026-on-x-bts-world-cup-james-bond/",
+     "src": "Campaign Middle East"
     }
    ],
    "x": []
