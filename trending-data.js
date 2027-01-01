@@ -1,7 +1,7 @@
 window.TRENDING = {
  "asOf": "Jan 1, 2027",
- "updated": "2027-01-01T14:34:52Z",
- "note": "Hourly refresh re-checked X trend trackers, Google Trends, Threads/Instagram/Facebook trend roundups and viral-news searches; no newer verifiable topics appeared, so the verified topic set carries over and no individual X, Facebook or Threads posts were verified.",
+ "updated": "2027-01-01T15:34:48Z",
+ "note": "Hourly refresh re-checked X trend trackers, Google Trends, Instagram/Threads/Facebook trend roundups, Reddit/YouTube and New Year news; no newer verifiable topics appeared, so the verified topic set carries over and no individual X, Facebook or Threads posts were verified.",
  "topics": [
   {
    "t": "US strikes on Cuba",
@@ -170,6 +170,11 @@ window.TRENDING = {
      "t": "Times Square NYE weather forecast for 2027",
      "u": "https://secretnyc.co/times-square-nye-weather-forecast-2027/",
      "src": "Secret NYC"
+    },
+    {
+     "t": "Annual confetti test in NYC, heightened security across India: World gears up to welcome 2027",
+     "u": "https://www.khaleejtimes.com/world/new-years-eve-2027-celebrations-security-public-safety-across-the-world",
+     "src": "Khaleej Times"
     }
    ],
    "x": []
