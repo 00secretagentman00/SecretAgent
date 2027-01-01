@@ -1,105 +1,663 @@
 window.TRENDING = {
- "asOf": "Dec 30, 2026",
- "updated": "2026-12-31T02:34:47Z",
- "note": "Hourly refresh: X, Instagram, Threads, Facebook and Google Trends searches returned only undated or stale tracker pages, so the 15 verified news topics are carried over and no social posts are claimed.",
+ "asOf": "Dec 31, 2026",
+ "updated": "2027-01-01T03:40:00Z",
+ "note": "Hourly refresh re-checked X trend trackers, Google Trends, Instagram/Threads trackers, Reddit roundups and news; no new individual X, Facebook or Threads posts could be verified, so topics are sourced from news and tracker pages.",
  "topics": [
-  {"t":"US strikes on Cuba","u":"https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710","src":"News","a":[
-   {"t":"U.S. launches military strike on Cuba","u":"https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710","src":"NBC News"},
-   {"t":"Trump announces precision strike on Havana shipyard (live updates)","u":"https://www.foxnews.com/live-news/trump-announces-us-precision-strike-against-military-facility-naval-shipyard-in-cuba","src":"Fox News"},
-   {"t":"US launches strike against Cuba, Trump says","u":"https://aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba","src":"Al Jazeera"},
-   {"t":"Trump warns Cuba of crippling attack if it responds to US strikes on Havana","u":"https://www.dawn.com/news/2054345/trump-warns-cuba-of-crippling-attack-if-it-responds-to-us-strikes-on-havana","src":"Dawn"},
-   {"t":"Trump says US has launched strikes on Cuba after months of rising tensions","u":"https://www.kptv.com/2026/12/28/trump-says-us-has-launched-strikes-cubas-drone-missile-program/?outputType=amp","src":"AP via KPTV"}],"x":[]},
-  {"t":"Cuba war powers fight","u":"https://abcnews.com/US/wireStory/democrats-vow-quickly-restrain-trump-cuba-power-congress-139218879","src":"News","a":[
-   {"t":"Democrats vow to restrain Trump on Cuba once in power","u":"https://abcnews.com/US/wireStory/democrats-vow-quickly-restrain-trump-cuba-power-congress-139218879","src":"ABC News"},
-   {"t":"GOP lawmakers question Trump’s Cuba strike authority","u":"https://www.newsmax.com/politics/trump-cuba-congress/2026/12/28/id/1280886","src":"Newsmax"},
-   {"t":"Havana strike lights fuse on war powers showdown","u":"https://www.foxnews.com/politics/trumps-havana-strike-lights-fuse-war-powers-showdown","src":"Fox News"},
-   {"t":"US Congress reacts to Trump's military attack on Cuba","u":"https://aljazeera.com/news/2026/12/28/us-congress-reacts-to-trumps-military-attack-on-cuba","src":"Al Jazeera"},
-   {"t":"Cuba strikes evoke GOP dissent, demands for answers from Congress","u":"https://washingtontimes.com/news/2026/dec/28/cuba-strikes-evoke-gop-dissent-demands-answers-congress","src":"The Washington Times"}],"x":[]},
-  {"t":"Doubts over Cuba drone threat","u":"https://www.washingtonpost.com/national-security/2026/12/28/cubas-drones-may-not-have-posed-immediate-threat-us-experts-say/","src":"News","a":[
-   {"t":"Cuba’s drones may not have posed immediate threat, experts say","u":"https://www.washingtonpost.com/national-security/2026/12/28/cubas-drones-may-not-have-posed-immediate-threat-us-experts-say/","src":"The Washington Post"},
-   {"t":"Experts call the cited drones crude and limited","u":"https://dailycaller.com/2026/12/28/donald-trump-drone-cuba-weapons-strike-suat-cubukcu-bill-edwards/","src":"Daily Caller"},
-   {"t":"Experts question evidence of Cuban drone threat","u":"https://www.newsmax.com/politics/cuba-drones-strikes/2026/12/28/id/1280954","src":"Newsmax"}],"x":[]},
-  {"t":"Public and 2028 reaction to Cuba strikes","u":"https://www.washingtonpost.com/politics/interactive/2026/12/29/most-americans-oppose-us-strikes-cuba-washington-post-poll-finds/","src":"News","a":[
-   {"t":"Most Americans oppose U.S. strikes in Cuba, Post poll finds","u":"https://www.washingtonpost.com/politics/interactive/2026/12/29/most-americans-oppose-us-strikes-cuba-washington-post-poll-finds/","src":"The Washington Post"},
-   {"t":"Cuba strikes expose divisions among potential 2028 candidates","u":"https://www.nbcnews.com/politics/2028-election/cuba-strikes-2028-presidential-candidates-rcna616906","src":"NBC News"},
-   {"t":"Democrats brand strikes as military adventurism","u":"https://www.breitbart.com/politics/2026/12/28/democrats-brand-trumps-strikes-on-cuba-as-military-adventurism/","src":"Breitbart"}],"x":[]},
-  {"t":"Pop-Tarts Bowl: Clemson vs Oklahoma State","u":"https://vsin.com/college-football/oklahoma-state-vs-clemson-prediction-pop-tarts-bowl-december-29-2026/","src":"News","a":[
-   {"t":"Oklahoma State vs Clemson Pop-Tarts Bowl prediction, Dec. 29, 2026","u":"https://vsin.com/college-football/oklahoma-state-vs-clemson-prediction-pop-tarts-bowl-december-29-2026/","src":"VSiN"},
-   {"t":"Oklahoma State, Clemson meet in Pop-Tarts Bowl: kickoff time and how to watch","u":"https://www.news9.com/sports/oklahoma-state-university/oklahoma-state-clemson-pop-tarts-bowl-2026-kickoff-time-how-to-watch","src":"News 9"},
-   {"t":"Backup QBs take helm as Oklahoma State, Clemson clash in Pop-Tarts Bowl","u":"https://fieldlevelmedia.com/latest-stories?storyId=275801","src":"Field Level Media"}],"x":[]},
-  {"t":"Cuba strikes and the Ukraine war","u":"https://www.washingtonpost.com/world/2026/12/29/russia-us-strikes-cuba-quickly-become-talking-point-ukraine-war/","src":"News","a":[
-   {"t":"In Russia, U.S. strikes on Cuba become a Ukraine war talking point","u":"https://www.washingtonpost.com/world/2026/12/29/russia-us-strikes-cuba-quickly-become-talking-point-ukraine-war/","src":"The Washington Post"},
-   {"t":"Cuba strikes put Russia, China and Iran on notice","u":"https://www.foxnews.com/world/cuba-strikes-put-russia-china-iran-notice-trump-revives-monroe-doctrine","src":"Fox News"}],"x":[]},
-  {"t":"AI chip export bill and China","u":"https://www.axios.com/2026/12/27/trump-chip-exports-china-bill","src":"News","a":[
-   {"t":"Trump says he will let chip export bill move forward","u":"https://www.axios.com/2026/12/27/trump-chip-exports-china-bill","src":"Axios"},
-   {"t":"Trump to sign bill restricting China’s access to advanced AI chips","u":"https://www.khaleejtimes.com/world/americas/trump-to-sign-bill-restricting-china-access-advanced-ai-chips","src":"Khaleej Times"},
-   {"t":"Congress just made it harder to sell Nvidia chips to China: what’s in the bill","u":"https://www.opb.org/article/2026/12/22/heres-whats-in-the-new-bill-limiting-nvidia-chip-sales-to-china/","src":"NPR via OPB"}],"x":[]},
-  {"t":"Wall Street slips again; 10-year yield tops 5%","u":"https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026","src":"News","a":[
-   {"t":"Wall Street opens lower as tech and travel stocks weigh","u":"https://www.local10.com/business/2026/12/29/wall-street-is-off-to-a-mixed-start-as-travel-stocks-weigh-on-market/","src":"AP via Local 10"},
-   {"t":"Stock Market Today, Dec. 29: tech stocks drag the market lower","u":"https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026","src":"StockTitan"},
-   {"t":"Stocks lower again in thin trading with Cuba eyed","u":"https://www.schwab.com/learn/story/stock-market-update-open","src":"Charles Schwab"}],"x":[]},
-  {"t":"Nvidia and Jensen Huang probes","u":"https://www.axios.com/2026/12/17/nvidia-congress-commerce-howard-lutnick","src":"News","a":[
-   {"t":"Lutnick goes toe-to-toe with senators in Nvidia hearing","u":"https://www.axios.com/2026/12/17/nvidia-congress-commerce-howard-lutnick","src":"Axios"},
-   {"t":"New York reportedly probes Nvidia board oversight","u":"https://stocktwits.com/news-articles/markets/equity/nvidia-s-huang-faces-fresh-scrutiny-as-new-york-reportedly-probes-board-oversight-lutnick-defends-export-controls/cNdGb9JRaRV","src":"Stocktwits"}],"x":[]},
-  {"t":"Bitcoin rebounds after Cuba sell-off","u":"https://www.cryptotimes.io/2026/12/29/crypto-market-today-btc-reclaims-49k-etf-inflows-return-zec-leads-gains/","src":"News","a":[
-   {"t":"Crypto Market Today: BTC reclaims $49K, ETF inflows return","u":"https://www.cryptotimes.io/2026/12/29/crypto-market-today-btc-reclaims-49k-etf-inflows-return-zec-leads-gains/","src":"The Crypto Times"},
-   {"t":"Current price of Bitcoin for Dec. 29, 2026","u":"https://fortune.com/article/price-of-bitcoin-12-29-2026","src":"Fortune"},
-   {"t":"The Crypto Desk, Tuesday 29 December","u":"https://thecryptodesk.substack.com/p/the-crypto-desk-tuesday-29-december","src":"The Crypto Desk"}],"x":[]},
-  {"t":"Coinbase Christmas Day exploit","u":"https://bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals","src":"News","a":[
-   {"t":"Coinbase confirms Christmas Day exploit after $80M in withdrawals","u":"https://bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals","src":"BleepingComputer"},
-   {"t":"Coinbase confirms Christmas Day exploit after $84.6M drain","u":"https://news.bitcoin.com/security/coinbase-confirms-christmas-day-exploit-after-84-6m-drain/","src":"Bitcoin.com News"}],"x":[]},
-  {"t":"Nor’easter and year-end travel","u":"https://transcripts.cnn.com/show/se/date/2026-12-29/segment/01","src":"News","a":[
-   {"t":"Trump defends Cuba strikes; bomb-cyclone nor’easter hits (transcript)","u":"https://transcripts.cnn.com/show/se/date/2026-12-29/segment/01","src":"CNN"},
-   {"t":"U.S. strikes Cuba and nor’easter threatens year-end travel: Morning Rundown","u":"https://www.nbcnews.com/news/us-news/us-military-strength-cuba-marco-rubio-big-decision-morning-rundown-rcna616556","src":"NBC News"},
-   {"t":"Nor’easter cancels, delays post-Christmas flights","u":"https://airlinegeeks.com/2026/12/28/noreaster-cancels-delays-post-christmas-flights/","src":"AirlineGeeks"}],"x":[]},
-  {"t":"Roman Space Telescope first images","u":"https://abc7news.com/story/nasa-unveils-1st-images-new-roman-space-telescope/20129454/","src":"News","a":[
-   {"t":"NASA unveils 1st images from the new Roman Space Telescope","u":"https://abc7news.com/story/nasa-unveils-1st-images-new-roman-space-telescope/20129454/","src":"ABC News"},
-   {"t":"NASA unveils first images from the Nancy Grace Roman Space Telescope","u":"https://foxnews.com/science/nasa-releases-first-deep-space-photos-from-extraordinary-new-roman-telescope","src":"Fox News"},
-   {"t":"NASA releases first images from Nancy Grace Roman Space Telescope","u":"https://nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope","src":"NASA"}],"x":[]},
-  {"t":"Fed minutes and January rate-hike odds","u":"https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-12-28/","src":"News","a":[
-   {"t":"FOMC minutes Dec 30: US stocks in the final week of 2026","u":"https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-12-28/","src":"Gotrade"},
-   {"t":"Stock market next week: outlook for Dec. 28, 2026-Jan. 1, 2027","u":"https://www.cnbc.com/2026/12/24/stock-market-next-week-outlook-for-dec-28-2026-jan-1-2027.html","src":"CNBC"},
-   {"t":"Stocks lower again in thin trading with Cuba eyed","u":"https://www.schwab.com/learn/story/stock-market-update-open","src":"Charles Schwab"}],"x":[]},
-  {"t":"Threads Communities rollout","u":"https://futurumgroup.com/?p=99427","src":"News","a":[
-   {"t":"Threads Builds a Community Graph With AI at Its Core","u":"https://futurumgroup.com/?p=99427","src":"Futurum Group"},
-   {"t":"Threads Trends | December, 2026 (Startup Edition)","u":"https://blog.mean.ceo/threads-trends-december-2026/","src":"MEAN CEO"}],"x":[]}
+  {
+   "t": "US strikes on Cuba",
+   "u": "https://aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know",
+   "src": "News",
+   "a": [
+    {
+     "t": "US ramps up pressure on Cuba in 2026 while keeping diplomatic track open",
+     "u": "https://www.voanews.com/a/us-ramps-up-pressure-on-cuba-in-2026-while-keeping-diplomatic-track-open/8241050.html",
+     "src": "VOA"
+    },
+    {
+     "t": "US launches strike on Cuba: What we know",
+     "u": "https://aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know",
+     "src": "Al Jazeera"
+    },
+    {
+     "t": "Live updates: Cuban President says Cuba has never been a threat to the US",
+     "u": "https://www.wlrn.org/light/americas/2026-12-28/live-updates-cuba-us-strikes-drones-trump-havana",
+     "src": "WLRN (AP)"
+    },
+    {
+     "t": "U.S. launches military strike on Cuba",
+     "u": "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710",
+     "src": "NBC News"
+    }
+   ],
+   "x": []
+  },
+  {
+   "t": "Cuba cuts ties with US, vows no concessions",
+   "u": "https://www.aljazeera.com/amp/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail",
+   "src": "News",
+   "a": [
+    {
+     "t": "US strikes Cuba live: Havana slams imperial aggression, vows no concessions",
+     "u": "https://www.aljazeera.com/amp/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail",
+     "src": "Al Jazeera"
+    },
+    {
+     "t": "US-Cuba strikes latest: Cuba breaks diplomatic ties with US",
+     "u": "https://newswav.com/article/us-cuba-strikes-latest-trump-threatens-more-strikes-against-havana-ahead-of-A2612_zmxbjG",
+     "src": "The Independent via Newswav"
+    },
+    {
+     "t": "Trump announces US strike on Cuba's Havana port",
+     "u": "https://www.manoramayearbook.in/current-affairs/world/2026/12/28/us-military-strike-on-cuba-s-havana-port.html",
+     "src": "Manorama Yearbook"
+    }
+   ],
+   "x": []
+  },
+  {
+   "t": "UN Security Council meets on Cuba strikes",
+   "u": "https://www.wlrn.org/americas/2026-12-29/us-and-cuban-diplomats-spar-at-united-nations-over-airstrikes",
+   "src": "News",
+   "a": [
+    {
+     "t": "US and Cuban diplomats spar at United Nations over airstrikes",
+     "u": "https://www.wlrn.org/americas/2026-12-29/us-and-cuban-diplomats-spar-at-united-nations-over-airstrikes",
+     "src": "WLRN (AP)"
+    },
+    {
+     "t": "World powers urge US to halt Cuba strikes at emergency UN Security Council session",
+     "u": "https://scmp.com/news/world/united-states-canada/article/3379725/world-powers-urge-us-halt-cuba-strikes-emergency-un-security-council-session",
+     "src": "South China Morning Post"
+    },
+    {
+     "t": "United Nations Security Council meets on the situation in Cuba",
+     "u": "https://www.latintimes.com/un-security-council-no-action-us-strikes-cuba-603643",
+     "src": "Latin Times"
+    }
+   ],
+   "x": []
+  },
+  {
+   "t": "Cuba war powers fight",
+   "u": "https://abcnews.com/US/wireStory/democrats-vow-quickly-restrain-trump-cuba-power-congress-139218879",
+   "src": "News",
+   "a": [
+    {
+     "t": "Democrats vow to restrain Trump on Cuba once in power",
+     "u": "https://abcnews.com/US/wireStory/democrats-vow-quickly-restrain-trump-cuba-power-congress-139218879",
+     "src": "ABC News"
+    },
+    {
+     "t": "GOP lawmakers question Trump's Cuba strike authority",
+     "u": "https://www.newsmax.com/politics/trump-cuba-congress/2026/12/28/id/1280886",
+     "src": "Newsmax"
+    },
+    {
+     "t": "Havana strike lights fuse on war powers showdown",
+     "u": "https://www.foxnews.com/politics/trumps-havana-strike-lights-fuse-war-powers-showdown",
+     "src": "Fox News"
+    }
+   ],
+   "x": []
+  },
+  {
+   "t": "College Football Playoff quarterfinals",
+   "u": "https://www.nbcsportsphiladelphia.com/ncaa/ncaaf/cfp-quarterfinals-schedule-bracket-bowl-game-locations",
+   "src": "News",
+   "a": [
+    {
+     "t": "CFP quarterfinals: schedule, bracket and bowl locations",
+     "u": "https://www.nbcsportsphiladelphia.com/ncaa/ncaaf/cfp-quarterfinals-schedule-bracket-bowl-game-locations",
+     "src": "NBC Sports Philadelphia"
+    },
+    {
+     "t": "2026-27 CFP quarterfinal odds, lines and spreads",
+     "u": "https://foxsports.com/stories/college-football/2026-27-cfp-quarterfinal-odds-lines-spreads-what-know-all-4-games",
+     "src": "Fox Sports"
+    },
+    {
+     "t": "CFP quarterfinal and semifinal dates and bowl sites",
+     "u": "https://collegefootballplayoff.com/news/2026/2/3/2627-2728-bowls.aspx",
+     "src": "College Football Playoff"
+    }
+   ],
+   "x": []
+  },
+  {
+   "t": "HBO's Harry Potter series",
+   "u": "https://virlo.ai/trending/2026-12-26",
+   "src": "News",
+   "a": [
+    {
+     "t": "Harry Potter first reactions praise HBO's series reboot",
+     "u": "https://au.variety.com/2026/tv/news/harry-potter-first-reactions-hbo-series-43781/",
+     "src": "Variety"
+    },
+    {
+     "t": "Harry Potter HBO series first reactions: better than films",
+     "u": "https://nme.com/news/tv/harry-potter-hbo-series-first-reactions-better-than-films-3979259",
+     "src": "NME"
+    },
+    {
+     "t": "Harry Potter returns to Hogwarts: what fans are saying",
+     "u": "https://www.nbcnewyork.com/entertainment/entertainment-news/harry-potter-returns-hogwarts-what-fans-saying-about-show/6588748/",
+     "src": "NBC New York"
+    }
+   ],
+   "x": []
+  },
+  {
+   "t": "Times Square New Year's Eve 2027",
+   "u": "https://abc7ny.com/story/new-years-eve-nyc-times-square-tests-confetti-prepare-2027/20205027/",
+   "src": "News",
+   "a": [
+    {
+     "t": "Times Square gets early taste of New Year's Eve with help from Ryan Seacrest, Rita Ora",
+     "u": "https://abc7ny.com/story/new-years-eve-nyc-times-square-tests-confetti-prepare-2027/20205027/",
+     "src": "ABC7 New York"
+    },
+    {
+     "t": "Times Square unveils New Year's Eve ball for 2027",
+     "u": "https://abc7ny.com/post/times-square-unveils-new-years-eve-ball-2027/20200853/",
+     "src": "ABC7 New York"
+    },
+    {
+     "t": "Times Square ball drop New Year's Eve guide 2027",
+     "u": "https://secretnyc.co/times-square-ball-drop-new-years-eve-guide-2027/",
+     "src": "Secret NYC"
+    },
+    {
+     "t": "Times Square NYE weather forecast for 2027",
+     "u": "https://secretnyc.co/times-square-nye-weather-forecast-2027/",
+     "src": "Secret NYC"
+    }
+   ],
+   "x": []
+  },
+  {
+   "t": "Rockin' Eve 2027 lineup and NYE parties",
+   "u": "https://secretnyc.co/dick-clark-new-year-rockin-eve-2027/",
+   "src": "News",
+   "a": [
+    {
+     "t": "Dick Clark's New Year's Rockin' Eve 2027: Lainey Wilson headlines",
+     "u": "https://secretnyc.co/dick-clark-new-year-rockin-eve-2027/",
+     "src": "Secret NYC"
+    },
+    {
+     "t": "Fitz & The Tantrums, Ashe and Jessica Vosk to headline Times Square NYE",
+     "u": "https://www.timessquarenyc.org/news-and-press-releases/nye-2027-artist-release",
+     "src": "Times Square Alliance"
+    },
+    {
+     "t": "Best NYC New Year's Eve parties 2027",
+     "u": "https://secretnyc.co/best-nyc-new-years-eve-parties-2027/",
+     "src": "Secret NYC"
+    }
+   ],
+   "x": []
+  },
+  {
+   "t": "Welcoming 2027: Sydney fireworks and global celebrations",
+   "u": "https://www.miragenews.com/ready-set-sydney-prepares-for-2027-1800666/",
+   "src": "News",
+   "a": [
+    {
+     "t": "Ready, Set... Sydney Prepares For 2027",
+     "u": "https://www.miragenews.com/ready-set-sydney-prepares-for-2027-1800666/",
+     "src": "Mirage News"
+    },
+    {
+     "t": "Where to watch New Year’s Eve fireworks in Australia and NZ",
+     "u": "https://startsat60.com/media/news/where-to-watch-new-years-eve-fireworks-in-australia-and-nz",
+     "src": "Starts at 60"
+    },
+    {
+     "t": "From beach parties to midnight waltzes: eight ways to welcome 2027",
+     "u": "https://traveltomorrow.com/from-beach-parties-to-midnight-waltzes-eight-ways-to-welcome-2027/",
+     "src": "Travel Tomorrow"
+    },
+    {
+     "t": "New Year's Eve Around the World, Mapped: who celebrates first, who last",
+     "u": "https://www.mappr.co/new-years-eve-around-the-world/",
+     "src": "Mappr"
+    },
+    {
+     "t": "Sydney New Year's Eve 2027: biggest fireworks display yet",
+     "u": "https://newshub.medianet.com.au/2026/12/ready-set-sydney-prepares-for-2027/188133/",
+     "src": "City of Sydney via Medianet"
+    },
+    {
+     "t": "Auckland's guide to welcoming 2027",
+     "u": "https://www.rova.nz/articles/aucklands-guide-to-welcoming-2027",
+     "src": "Rova"
+    }
+   ],
+   "x": []
+  },
+  {
+   "t": "Google Year in Search 2026: World Cup, Dolly Parton",
+   "u": "https://www.searchenginejournal.com/google-year-in-search-2026/600929/",
+   "src": "Google Trends",
+   "a": [
+    {
+     "t": "Google Year In Search 2026 - The Top US & Global Trending Searches",
+     "u": "https://www.searchenginejournal.com/google-year-in-search-2026/600929/",
+     "src": "Search Engine Journal"
+    },
+    {
+     "t": "Google Year in Search 2026: FIFA World Cup, Dolly Parton and Bad Bunny top most-searched trends",
+     "u": "https://www.ktvu.com/news/google-year-search-2026-fifa-world-cup-dolly-parton-bad-bunny-top-most-searched-trends",
+     "src": "KTVU"
+    },
+    {
+     "t": "Google reveals its top trending topics of 2026",
+     "u": "https://www.lbc.co.uk/article/google-trending-topics-2026-5HjdpCz_2/",
+     "src": "LBC"
+    },
+    {
+     "t": "Google Trends shares their trend predictions for 2027 and a look back on 2026",
+     "u": "https://abcnews4.com/news/state/google-trends-shares-their-trend-predictions-for-2027and-a-look-back-on-2026-trends",
+     "src": "ABC News 4"
+    }
+   ],
+   "x": []
+  },
+  {
+   "t": "Wall Street slips again; 10-year yield tops 5%",
+   "u": "https://pro.thestreet.com/stock-market-today/the-years-last-treasury-auction-is-one-of-its-worst",
+   "src": "News",
+   "a": [
+    {
+     "t": "The year's last Treasury auction is one of its worst",
+     "u": "https://pro.thestreet.com/stock-market-today/the-years-last-treasury-auction-is-one-of-its-worst",
+     "src": "TheStreet Pro"
+    },
+    {
+     "t": "Stock Market Today: S&P 500 and Nasdaq slipped as bond yields rose and chip shares weakened",
+     "u": "https://journalarta.com/en/2026/12/30/stock-market-today-sp-500-and-nasdaq-slipped-as-bond-yields-rose-and-chip-shares-weakened/",
+     "src": "Journal Arta"
+    },
+    {
+     "t": "Stock markets today December 29, 2026",
+     "u": "https://www.post-gazette.com/business/economy/stock-markets-today-december-29-2026-V27NEM334B3E5T2WCBUPFT24R4/",
+     "src": "Pittsburgh Post-Gazette"
+    }
+   ],
+   "x": []
+  },
+  {
+   "t": "Cyberattack on Google Gemini rattles tech stocks",
+   "u": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-most-in-a-week-after-cyberattack-targets-google-s-gemini-nvda-goog-sbux-spcx-coin-in-focus/cNdDIwbRafX",
+   "src": "News",
+   "a": [
+    {
+     "t": "S&P 500, Nasdaq drop most in a week after cyberattack targets Google's Gemini",
+     "u": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-most-in-a-week-after-cyberattack-targets-google-s-gemini-nvda-goog-sbux-spcx-coin-in-focus/cNdDIwbRafX",
+     "src": "Stocktwits"
+    },
+    {
+     "t": "Stock Market Today: S&P 500 and Nasdaq slipped as bond yields rose and chip shares weakened",
+     "u": "https://journalarta.com/en/2026/12/30/stock-market-today-sp-500-and-nasdaq-slipped-as-bond-yields-rose-and-chip-shares-weakened/",
+     "src": "Journal Arta"
+    }
+   ],
+   "x": []
+  },
+  {
+   "t": "AI chip export bill and China",
+   "u": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill",
+   "src": "News",
+   "a": [
+    {
+     "t": "Trump says he will let chip export bill move forward",
+     "u": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill",
+     "src": "Axios"
+    },
+    {
+     "t": "Trump to sign bill restricting China's access to advanced AI chips",
+     "u": "https://www.khaleejtimes.com/world/americas/trump-to-sign-bill-restricting-china-access-advanced-ai-chips",
+     "src": "Khaleej Times"
+    },
+    {
+     "t": "Congress just made it harder to sell Nvidia chips to China: what's in the bill",
+     "u": "https://www.opb.org/article/2026/12/22/heres-whats-in-the-new-bill-limiting-nvidia-chip-sales-to-china/",
+     "src": "NPR via OPB"
+    }
+   ],
+   "x": []
+  },
+  {
+   "t": "New Year recap montages and 2027 trends on Instagram",
+   "u": "https://newengen.com/insights/new-years-tiktok-instagram-trends/",
+   "src": "Instagram",
+   "a": [
+    {
+     "t": "New Year Social Media Trends 2027: TikTok & Instagram",
+     "u": "https://newengen.com/insights/new-years-tiktok-instagram-trends/",
+     "src": "NewEngen"
+    },
+    {
+     "t": "Instagram Trends: What's trending on Instagram this week",
+     "u": "https://socialbee.com/blog/instagram-trends/",
+     "src": "SocialBee"
+    },
+    {
+     "t": "TikTok trends of December 2026 (TikTok and Instagram scan)",
+     "u": "https://virlo.ai/trends/2026-12",
+     "src": "Virlo"
+    }
+   ],
+   "x": []
+  },
+  {
+   "t": "Threads Communities rollout",
+   "u": "https://blog.mean.ceo/threads-trends-december-2026/",
+   "src": "Threads",
+   "a": [
+    {
+     "t": "Threads Builds a Community Graph With AI at Its Core",
+     "u": "https://futurumgroup.com/?p=99427",
+     "src": "Futurum Group"
+    },
+    {
+     "t": "Threads Trends | December, 2026 (Startup Edition)",
+     "u": "https://blog.mean.ceo/threads-trends-december-2026/",
+     "src": "MEAN CEO"
+    }
+   ],
+   "x": []
+  }
  ],
  "items": [
-  {"p":"News","h":"Fox News","t":"Satellite images show where 32 precision bombs hit a Havana naval shipyard","u":"https://www.foxnews.com/us/satellite-imagery-reveals-damage-us-airstrikes-cuban-military-targets-havana","r":"Cuba / US","topic":"Military & World"},
-  {"p":"News","h":"Fox News","t":"Analysts say the Cuba strikes signal to Russia, China and Iran that Trump is reviving the Monroe Doctrine","u":"https://www.foxnews.com/world/cuba-strikes-put-russia-china-iran-notice-trump-revives-monroe-doctrine","r":"Cuba / US","topic":"Military & World"},
-  {"p":"News","h":"Fox News","t":"Havana strike reopens the war powers debate: critics cite Congress, supporters cite Article II","u":"https://www.foxnews.com/politics/trumps-havana-strike-lights-fuse-war-powers-showdown","r":"United States","topic":"Politics"},
-  {"p":"News","h":"NBC News","t":"Live updates: Trump says phase one of Cuba strikes is not the end; Jeffries plans a House war powers vote","u":"https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709","r":"United States","topic":"Politics"},
-  {"p":"News","h":"NBC News","t":"Cuba strikes split potential 2028 candidates in both parties","u":"https://www.nbcnews.com/politics/2028-election/cuba-strikes-2028-presidential-candidates-rcna616906","r":"United States","topic":"Politics"},
-  {"p":"News","h":"NBC News","t":"Morning Rundown: Cuba strikes and a nor’easter threatening year-end travel","u":"https://www.nbcnews.com/news/us-news/us-military-strength-cuba-marco-rubio-big-decision-morning-rundown-rcna616556","r":"US East Coast","topic":"Travel"},
-  {"p":"News","h":"ABC News","t":"Democrats vow to rein in Trump on Cuba as soon as they take control of Congress","u":"https://abcnews.com/US/wireStory/democrats-vow-quickly-restrain-trump-cuba-power-congress-139218879","r":"United States","topic":"Politics"},
-  {"p":"News","h":"ABC News","t":"Officials reportedly told lawmakers there was no sign of an imminent Cuban attack","u":"https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514","r":"Cuba / US","topic":"Military & World"},
-  {"p":"News","h":"ABC News","t":"NASA releases first images from the new Roman Space Telescope; science operations due in January","u":"https://abc7news.com/story/nasa-unveils-1st-images-new-roman-space-telescope/20129454/","r":"Global (space)","topic":"Science & Technology"},
-  {"p":"News","h":"The Washington Post","t":"Poll of 1,019 Americans texted Monday finds most oppose the Cuba strikes","u":"https://www.washingtonpost.com/politics/interactive/2026/12/29/most-americans-oppose-us-strikes-cuba-washington-post-poll-finds/","r":"United States","topic":"Politics"},
-  {"p":"News","h":"The Washington Post","t":"Analysts say the Cuba strike hands the Kremlin a talking point for its war in Ukraine","u":"https://www.washingtonpost.com/world/2026/12/29/russia-us-strikes-cuba-quickly-become-talking-point-ukraine-war/","r":"Russia / Ukraine","topic":"Military & World"},
-  {"p":"News","h":"The Washington Post","t":"Experts doubt the drones shown by the administration posed an immediate threat to the U.S.","u":"https://www.washingtonpost.com/national-security/2026/12/28/cubas-drones-may-not-have-posed-immediate-threat-us-experts-say/","r":"Cuba / US","topic":"Military & World"},
-  {"p":"News","h":"Breitbart","t":"Democrats call the Cuba strikes reckless military adventurism","u":"https://www.breitbart.com/politics/2026/12/28/democrats-brand-trumps-strikes-on-cuba-as-military-adventurism/","r":"United States","topic":"Politics"},
-  {"p":"News","h":"Breitbart","t":"AFP: Trump offers shifting reasons for strikes, leaving questions on regime change and threat","u":"https://www.breitbart.com/news/trump-gives-shifting-justifications-for-cuba-strikes/","r":"Cuba / US","topic":"Politics"},
-  {"p":"News","h":"Newsmax","t":"Trump faces new pressure to show evidence Cuba posed a threat; Rubio set to talk with Cuban officials","u":"https://www.newsmax.com/world/globaltalk/cuba-trump/2026/12/29/id/1281016","r":"Cuba / US","topic":"Politics"},
-  {"p":"News","h":"Newsmax","t":"Weapons experts say released photos do not back the claim of a direct drone threat","u":"https://www.newsmax.com/politics/cuba-drones-strikes/2026/12/28/id/1280954","r":"Cuba / US","topic":"Military & World"},
-  {"p":"News","h":"The Daily Wire","t":"Opinion: Trump did what ten presidents since Kennedy would not on Cuba","u":"https://www.dailywire.com/news/havana-meet-the-hammer-trump-does-what-10-presidents-wouldnt","r":"Cuba / US","topic":"Politics"},
-  {"p":"News","h":"The Daily Wire","t":"Explainer on the constitutional case for a single limited strike versus a longer campaign","u":"https://www.dailywire.com/news/america-wrote-the-questions-for-bombing-cuba-these-are-the-answers","r":"United States","topic":"Military & World"},
-  {"p":"News","h":"Daily Caller","t":"Experts call the Cuban drones Trump cited crude and limited, with low cost the point","u":"https://dailycaller.com/2026/12/28/donald-trump-drone-cuba-weapons-strike-suat-cubukcu-bill-edwards/","r":"Cuba / US","topic":"Military & World"},
-  {"p":"News","h":"Daily Caller","t":"Report says the Iran war drained U.S. weapons stockpiles, leaving gaps in a China scenario","u":"https://dailycaller.com/2026/12/28/secret-report-iran-war-us-vulnerable-china-rand-corporation/","r":"United States / China","topic":"Military & World"},
-  {"p":"News","h":"Daily Caller","t":"Rapper Soulja Boy arrested in Georgia on two felony drug charges, per prosecutors","u":"https://dailycaller.com/2026/12/28/soulja-boy-arrested-two-felony-drug-charges-oxycodone-marijuana-possession-intent-to-distribute/","r":"Georgia, US","topic":"Celebrity Gossip"},
-  {"p":"News","h":"Axios","t":"Trump says he will let the chip export bill move forward without signing it","u":"https://www.axios.com/2026/12/27/trump-chip-exports-china-bill","r":"US / China","topic":"Science & Technology"},
-  {"p":"News","h":"Axios","t":"China warns of chaos and countermeasures if the chip export bill becomes law","u":"https://www.axios.com/2026/12/25/china-us-chips-rare-earths","r":"China / US","topic":"Finance"},
-  {"p":"News","h":"AP (via Local 10)","t":"Wall Street opens lower as tech and travel stocks slide a day after the Cuba strike","u":"https://www.local10.com/business/2026/12/29/wall-street-is-off-to-a-mixed-start-as-travel-stocks-weigh-on-market/","r":"United States","topic":"Finance"},
-  {"p":"News","h":"CNN","t":"Transcript: Trump defends Cuba strikes; deadly bomb-cyclone nor’easter hits the East Coast","u":"https://transcripts.cnn.com/show/se/date/2026-12-29/segment/01","r":"US East Coast / Cuba","topic":"Travel"},
-  {"p":"News","h":"CBS News","t":"Lawmakers from both parties warn the administration against a military operation in Cuba","u":"https://cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation","r":"US / Cuba","topic":"Politics"},
-  {"p":"News","h":"Dawn","t":"Trump warns Havana of an overwhelming attack if it retaliates for the strikes","u":"https://www.dawn.com/news/2054345/trump-warns-cuba-of-crippling-attack-if-it-responds-to-us-strikes-on-havana","r":"Pakistan / Cuba","topic":"Military & World"},
-  {"p":"Trend","h":"Virlo","t":"Tracker scan of TikTok and Instagram for Dec 27 put the Harry Potter series premiere hype at the top","u":"https://virlo.ai/trending/2026-12-27","r":"Global","topic":"Celebrity Gossip"},
-  {"p":"Trend","h":"Virlo","t":"Tracker notes a KSI vs Jake Paul 2027 fight announcement among Dec 25 trending topics","u":"https://virlo.ai/trending/2026-12-25","r":"Global","topic":"Celebrity Gossip"},
-  {"p":"Trend","h":"Virlo","t":"Tracker lists a Zelda live-action movie tease as the most-watched topic on Dec 23","u":"https://virlo.ai/trending/2026-12-23","r":"Global","topic":"Science & Technology"},
-  {"p":"News","h":"AirlineGeeks","t":"Nor’easter turns bomb cyclone, cancelling hundreds of flights at LaGuardia, Boston and JFK","u":"https://airlinegeeks.com/2026/12/28/noreaster-cancels-delays-post-christmas-flights/","r":"US East Coast","topic":"Travel"},
-  {"p":"News","h":"VOA News","t":"Monday's Havana strike escalates a 2026 pressure campaign on Cuba while a diplomatic track stays open","u":"https://www.voanews.com/a/us-ramps-up-pressure-on-cuba-in-2026-while-keeping-diplomatic-track-open/8241050.html","r":"Cuba / US","topic":"Military & World"},
-  {"p":"News","h":"Al Jazeera","t":"Live blog: Russia and China condemn the Havana strike; UK urges respect for international law","u":"https://www.aljazeera.com/amp/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba","r":"Cuba / Global","topic":"Military & World"},
-  {"p":"Trend","h":"Virlo","t":"Tracker scan of TikTok and Instagram for Dec 27 ranked US-Cuba tensions as the second most-watched, rising topic, seen in Australian feeds","u":"https://virlo.ai/trending/2026-12-27","r":"Australia / Global","topic":"Military & World"},
-  {"p":"News","h":"KTVU","t":"Google's Year in Search 2026 puts the World Cup, Dolly Parton and Bad Bunny among the year's top trends","u":"https://www.ktvu.com/news/google-year-search-2026-fifa-world-cup-dolly-parton-bad-bunny-top-most-searched-trends","r":"United States","topic":"Celebrity Gossip"}
+  {
+   "p": "News",
+   "h": "Al Jazeera",
+   "t": "Explainer on what is known about the US strike on a Havana naval facility and Cuba's denial",
+   "u": "https://aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know",
+   "r": "Global",
+   "topic": "Military & World"
+  },
+  {
+   "p": "News",
+   "h": "The Independent",
+   "t": "Live blog: Cuba reportedly severs diplomatic ties and denies offensive arms at the site",
+   "u": "https://newswav.com/article/us-cuba-strikes-latest-trump-threatens-more-strikes-against-havana-ahead-of-A2612_zmxbjG",
+   "r": "UK / Cuba",
+   "topic": "Military & World"
+  },
+  {
+   "p": "News",
+   "h": "WLRN (AP)",
+   "t": "Live updates: Cuba's president says the island was never a threat; Miami reactions split",
+   "u": "https://www.wlrn.org/light/americas/2026-12-28/live-updates-cuba-us-strikes-drones-trump-havana",
+   "r": "Florida, US",
+   "topic": "Politics"
+  },
+  {
+   "p": "News",
+   "h": "WLRN (AP)",
+   "t": "US and Cuban envoys trade accusations at an emergency UN Security Council session; no action taken",
+   "u": "https://www.wlrn.org/americas/2026-12-29/us-and-cuban-diplomats-spar-at-united-nations-over-airstrikes",
+   "r": "United Nations / US",
+   "topic": "Military & World"
+  },
+  {
+   "p": "News",
+   "h": "South China Morning Post",
+   "t": "Russia and China-called UN session sees world powers urge Washington to halt Cuba strikes",
+   "u": "https://scmp.com/news/world/united-states-canada/article/3379725/world-powers-urge-us-halt-cuba-strikes-emergency-un-security-council-session",
+   "r": "China / Hong Kong",
+   "topic": "Military & World"
+  },
+  {
+   "p": "Trend",
+   "h": "Virlo",
+   "t": "Tracker scan of TikTok and Instagram ranked US military strikes on Cuba the most-watched topic on Dec 28",
+   "u": "https://virlo.ai/trending/2026-12-28",
+   "r": "Global",
+   "topic": "Military & World"
+  },
+  {
+   "p": "News",
+   "h": "Fox News",
+   "t": "Satellite images show where 32 precision bombs hit a Havana naval shipyard",
+   "u": "https://www.foxnews.com/us/satellite-imagery-reveals-damage-us-airstrikes-cuban-military-targets-havana",
+   "r": "Cuba / US",
+   "topic": "Military & World"
+  },
+  {
+   "p": "News",
+   "h": "Fox News",
+   "t": "Havana strike reopens the war powers debate: critics cite Congress, supporters cite Article II",
+   "u": "https://www.foxnews.com/politics/trumps-havana-strike-lights-fuse-war-powers-showdown",
+   "r": "United States",
+   "topic": "Politics"
+  },
+  {
+   "p": "News",
+   "h": "NBC News",
+   "t": "Cuba strikes split potential 2028 candidates in both parties",
+   "u": "https://www.nbcnews.com/politics/2028-election/cuba-strikes-2028-presidential-candidates-rcna616906",
+   "r": "United States",
+   "topic": "Politics"
+  },
+  {
+   "p": "News",
+   "h": "ABC News",
+   "t": "Democrats vow to rein in Trump on Cuba as soon as they take control of Congress",
+   "u": "https://abcnews.com/US/wireStory/democrats-vow-quickly-restrain-trump-cuba-power-congress-139218879",
+   "r": "United States",
+   "topic": "Politics"
+  },
+  {
+   "p": "News",
+   "h": "The Washington Post",
+   "t": "Poll of 1,019 Americans texted Monday finds most oppose the Cuba strikes",
+   "u": "https://www.washingtonpost.com/politics/interactive/2026/12/29/most-americans-oppose-us-strikes-cuba-washington-post-poll-finds/",
+   "r": "United States",
+   "topic": "Politics"
+  },
+  {
+   "p": "News",
+   "h": "The Washington Post",
+   "t": "Analysts say the Cuba strike hands the Kremlin a talking point for its war in Ukraine",
+   "u": "https://www.washingtonpost.com/world/2026/12/29/russia-us-strikes-cuba-quickly-become-talking-point-ukraine-war/",
+   "r": "Russia / Ukraine",
+   "topic": "Military & World"
+  },
+  {
+   "p": "News",
+   "h": "Dawn",
+   "t": "Trump warns Havana of an overwhelming attack if it retaliates for the strikes",
+   "u": "https://www.dawn.com/news/2054345/trump-warns-cuba-of-crippling-attack-if-it-responds-to-us-strikes-on-havana",
+   "r": "Pakistan / Cuba",
+   "topic": "Military & World"
+  },
+  {
+   "p": "News",
+   "h": "Daily Caller",
+   "t": "Experts call the Cuban drones Trump cited crude and limited, with low cost the point",
+   "u": "https://dailycaller.com/2026/12/28/donald-trump-drone-cuba-weapons-strike-suat-cubukcu-bill-edwards/",
+   "r": "Cuba / US",
+   "topic": "Military & World"
+  },
+  {
+   "p": "News",
+   "h": "Newsmax",
+   "t": "Trump faces new pressure to show evidence Cuba posed a threat; Rubio set to talk with Cuban officials",
+   "u": "https://www.newsmax.com/world/globaltalk/cuba-trump/2026/12/29/id/1281016",
+   "r": "Cuba / US",
+   "topic": "Politics"
+  },
+  {
+   "p": "News",
+   "h": "Axios",
+   "t": "Trump says he will let the chip export bill move forward without signing it",
+   "u": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill",
+   "r": "US / China",
+   "topic": "Science & Technology"
+  },
+  {
+   "p": "News",
+   "h": "Axios",
+   "t": "China warns of chaos and countermeasures if the chip export bill becomes law",
+   "u": "https://www.axios.com/2026/12/25/china-us-chips-rare-earths",
+   "r": "China / US",
+   "topic": "Finance"
+  },
+  {
+   "p": "News",
+   "h": "Stocktwits",
+   "t": "Stocks fall as a cyberattack on Google's Gemini hits Alphabet and tech shares",
+   "u": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-most-in-a-week-after-cyberattack-targets-google-s-gemini-nvda-goog-sbux-spcx-coin-in-focus/cNdDIwbRafX",
+   "r": "United States",
+   "topic": "Science & Technology"
+  },
+  {
+   "p": "News",
+   "h": "TheStreet Pro",
+   "t": "Weak demand at the final 7-year Treasury sale of 2026 adds to year-end yield worries",
+   "u": "https://pro.thestreet.com/stock-market-today/the-years-last-treasury-auction-is-one-of-its-worst",
+   "r": "United States",
+   "topic": "Finance"
+  },
+  {
+   "p": "News",
+   "h": "AP (via Local 10)",
+   "t": "Wall Street opens lower as tech and travel stocks slide a day after the Cuba strike",
+   "u": "https://www.local10.com/business/2026/12/29/wall-street-is-off-to-a-mixed-start-as-travel-stocks-weigh-on-market/",
+   "r": "United States",
+   "topic": "Finance"
+  },
+  {
+   "p": "News",
+   "h": "ABC News",
+   "t": "NASA releases first images from the new Roman Space Telescope; science operations due in January",
+   "u": "https://abc7news.com/story/nasa-unveils-1st-images-new-roman-space-telescope/20129454/",
+   "r": "Global (space)",
+   "topic": "Science & Technology"
+  },
+  {
+   "p": "News",
+   "h": "AirlineGeeks",
+   "t": "Nor'easter turns bomb cyclone, cancelling hundreds of flights at LaGuardia, Boston and JFK",
+   "u": "https://airlinegeeks.com/2026/12/28/noreaster-cancels-delays-post-christmas-flights/",
+   "r": "US East Coast",
+   "topic": "Travel"
+  },
+  {
+   "p": "News",
+   "h": "Secret NYC",
+   "t": "Times Square ball drop forecast: dry and chilly after the nor'easter passes",
+   "u": "https://secretnyc.co/times-square-nye-weather-forecast-2027/",
+   "r": "New York, US",
+   "topic": "Travel"
+  },
+  {
+   "p": "News",
+   "h": "ABC7 New York",
+   "t": "Confetti test in Times Square as Seacrest and Rita Ora prep for the 2027 countdown",
+   "u": "https://abc7ny.com/story/new-years-eve-nyc-times-square-tests-confetti-prepare-2027/20205027/",
+   "r": "New York, US",
+   "topic": "Travel"
+  },
+  {
+   "p": "News",
+   "h": "Travel Tomorrow",
+   "t": "Guide to eight ways to see in 2027, from Rio beach waves to Vienna street waltzes",
+   "u": "https://traveltomorrow.com/from-beach-parties-to-midnight-waltzes-eight-ways-to-welcome-2027/",
+   "r": "Global",
+   "topic": "Travel"
+  },
+  {
+   "p": "News",
+   "h": "Mappr",
+   "t": "Map of when 2027 arrives in each time zone and where the biggest fireworks are",
+   "u": "https://www.mappr.co/new-years-eve-around-the-world/",
+   "r": "Global",
+   "topic": "Travel"
+  },
+  {
+   "p": "News",
+   "h": "Secret NYC",
+   "t": "Lainey Wilson set to perform just before midnight on the Times Square stage",
+   "u": "https://secretnyc.co/dick-clark-new-year-rockin-eve-2027/",
+   "r": "New York, US",
+   "topic": "Celebrity Gossip"
+  },
+  {
+   "p": "News",
+   "h": "Variety",
+   "t": "Early reactions praise HBO's Harry Potter series and its young lead, Dominic McLaughlin",
+   "u": "https://au.variety.com/2026/tv/news/harry-potter-first-reactions-hbo-series-43781/",
+   "r": "Global",
+   "topic": "Celebrity Gossip"
+  },
+  {
+   "p": "News",
+   "h": "NME",
+   "t": "Premiere-night reactions say the HBO Harry Potter adaptation is closer to the books than the films",
+   "u": "https://nme.com/news/tv/harry-potter-hbo-series-first-reactions-better-than-films-3979259",
+   "r": "United Kingdom",
+   "topic": "Celebrity Gossip"
+  },
+  {
+   "p": "Trend",
+   "h": "Virlo",
+   "t": "Tracker scan for Dec 26 put Harry Potter series premiere hype at the top of TikTok and Instagram",
+   "u": "https://virlo.ai/trending/2026-12-26",
+   "r": "Global",
+   "topic": "Celebrity Gossip"
+  },
+  {
+   "p": "News",
+   "h": "KTVU",
+   "t": "Google's Year in Search 2026 puts the World Cup, Dolly Parton and Bad Bunny among the year's top trends",
+   "u": "https://www.ktvu.com/news/google-year-search-2026-fifa-world-cup-dolly-parton-bad-bunny-top-most-searched-trends",
+   "r": "United States",
+   "topic": "Celebrity Gossip"
+  },
+  {
+   "p": "YouTube",
+   "h": "YPulse",
+   "t": "Roundup of YouTube's biggest 2026 trends, with Ella Langley's Choosin' Texas its top song",
+   "u": "https://www.ypulse.com/newsfeed/2026/12/09/youtube-has-shared-the-biggest-trends-of-2026/",
+   "r": "United States",
+   "topic": "Celebrity Gossip"
+  },
+  {
+   "p": "Trend",
+   "h": "NewEngen",
+   "t": "Instagram and TikTok New Year content: recap montages, at-home parties and 12 grapes at midnight",
+   "u": "https://newengen.com/insights/new-years-tiktok-instagram-trends/",
+   "r": "Global",
+   "topic": "Travel"
+  },
+  {
+   "p": "Trend",
+   "h": "Virlo",
+   "t": "December scan of 40,774 TikTok and Instagram videos found a couple-montage trend leading the month",
+   "u": "https://virlo.ai/trends/2026-12",
+   "r": "Global",
+   "topic": "Celebrity Gossip"
+  },
+  {
+   "p": "News",
+   "h": "Rova",
+   "t": "Auckland's Sky Tower fireworks and SkyCity events set to open 2027 at midnight",
+   "u": "https://www.rova.nz/articles/aucklands-guide-to-welcoming-2027",
+   "r": "Auckland, New Zealand",
+   "topic": "Travel"
+  },
+  {
+   "p": "News",
+   "h": "Fox News (OutKick)",
+   "t": "A viral Reddit thread has users listing what they are most sure will happen in 2027, from AI mishaps to Cuba.",
+   "u": "https://www.foxnews.com/outkick-culture/viral-reddit-thread-reveals-people-confident-will-happen-year-2027.amp",
+   "r": "United States",
+   "topic": "Politics"
+  }
  ],
  "social": {}
 };
