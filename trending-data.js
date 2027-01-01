@@ -1,7 +1,7 @@
 window.TRENDING = {
  "asOf": "Jan 1, 2027",
- "updated": "2027-01-01T05:40:00Z",
- "note": "Hourly refresh re-checked Google Trends, Virlo TikTok/Instagram scans, X trend trackers, Meta trend roundups and news; no newer individual X, Facebook or Threads posts could be verified, so topics remain sourced from news and tracker pages.",
+ "updated": "2027-01-01T06:35:14Z",
+ "note": "Hourly refresh re-checked Google Trends, X trend trackers, Meta trend roundups and news; no individual X, Facebook or Threads posts could be verified, so topics rest on news and tracker pages.",
  "topics": [
   {
    "t": "US strikes on Cuba",
@@ -32,24 +32,24 @@ window.TRENDING = {
    "x": []
   },
   {
-   "t": "Cuba cuts ties with US, vows no concessions",
-   "u": "https://www.aljazeera.com/amp/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail",
+   "t": "Trump touts 'extremely good talks' with Cuba; Kim condemns strikes",
+   "u": "https://www.inkl.com/news/live-trump-says-washington-is-having-extremely-good-talks-with-cuba",
    "src": "News",
    "a": [
+    {
+     "t": "Live: Trump says Washington is having 'extremely good talks' with Cuba",
+     "u": "https://www.inkl.com/news/live-trump-says-washington-is-having-extremely-good-talks-with-cuba",
+     "src": "France 24 via inkl"
+    },
+    {
+     "t": "North Korean leader condemns US over Cuba, says nuclear expansion protects his country",
+     "u": "https://www.bastillepost.com/global/article/6493982-north-korean-leader-vows-to-expand-nuclear-arsenal-and-condemns-us-over-cuba-strike",
+     "src": "Bastille Post (AP)"
+    },
     {
      "t": "US strikes Cuba live: Havana slams imperial aggression, vows no concessions",
      "u": "https://www.aljazeera.com/amp/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail",
      "src": "Al Jazeera"
-    },
-    {
-     "t": "US-Cuba strikes latest: Cuba breaks diplomatic ties with US",
-     "u": "https://newswav.com/article/us-cuba-strikes-latest-trump-threatens-more-strikes-against-havana-ahead-of-A2612_zmxbjG",
-     "src": "The Independent via Newswav"
-    },
-    {
-     "t": "Trump announces US strike on Cuba's Havana port",
-     "u": "https://www.manoramayearbook.in/current-affairs/world/2026/12/28/us-military-strike-on-cuba-s-havana-port.html",
-     "src": "Manorama Yearbook"
     }
    ],
    "x": []
@@ -264,24 +264,24 @@ window.TRENDING = {
    "x": []
   },
   {
-   "t": "Wall Street slips again; 10-year yield tops 5%",
-   "u": "https://pro.thestreet.com/stock-market-today/the-years-last-treasury-auction-is-one-of-its-worst",
+   "t": "Wall Street slides three days running; Fed hike bets climb",
+   "u": "https://www.ctvnews.ca/business/article/wall-streets-losses-mount-in-final-stretch-of-2026-as-us-stocks-fall-for-third-straight-day/",
    "src": "News",
    "a": [
+    {
+     "t": "Wall Street's losses mount in final stretch of 2026 as US stocks fall for third straight day",
+     "u": "https://www.ctvnews.ca/business/article/wall-streets-losses-mount-in-final-stretch-of-2026-as-us-stocks-fall-for-third-straight-day/",
+     "src": "CTV News (AP)"
+    },
+    {
+     "t": "How major US stock indexes fared Wednesday 12/30/2026",
+     "u": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12302026-139269383",
+     "src": "ABC News (AP)"
+    },
     {
      "t": "The year's last Treasury auction is one of its worst",
      "u": "https://pro.thestreet.com/stock-market-today/the-years-last-treasury-auction-is-one-of-its-worst",
      "src": "TheStreet Pro"
-    },
-    {
-     "t": "Stock Market Today: S&P 500 and Nasdaq slipped as bond yields rose and chip shares weakened",
-     "u": "https://journalarta.com/en/2026/12/30/stock-market-today-sp-500-and-nasdaq-slipped-as-bond-yields-rose-and-chip-shares-weakened/",
-     "src": "Journal Arta"
-    },
-    {
-     "t": "Stock markets today December 29, 2026",
-     "u": "https://www.post-gazette.com/business/economy/stock-markets-today-december-29-2026-V27NEM334B3E5T2WCBUPFT24R4/",
-     "src": "Pittsburgh Post-Gazette"
     }
    ],
    "x": []
@@ -389,14 +389,6 @@ window.TRENDING = {
   {
    "p": "News",
    "h": "WLRN (AP)",
-   "t": "Live updates: Cuba's president says the island was never a threat; Miami reactions split",
-   "u": "https://www.wlrn.org/light/americas/2026-12-28/live-updates-cuba-us-strikes-drones-trump-havana",
-   "r": "Florida, US",
-   "topic": "Politics"
-  },
-  {
-   "p": "News",
-   "h": "WLRN (AP)",
    "t": "US and Cuban envoys trade accusations at an emergency UN Security Council session; no action taken",
    "u": "https://www.wlrn.org/americas/2026-12-29/us-and-cuban-diplomats-spar-at-united-nations-over-airstrikes",
    "r": "United Nations / US",
@@ -476,14 +468,6 @@ window.TRENDING = {
   },
   {
    "p": "News",
-   "h": "Daily Caller",
-   "t": "Experts call the Cuban drones Trump cited crude and limited, with low cost the point",
-   "u": "https://dailycaller.com/2026/12/28/donald-trump-drone-cuba-weapons-strike-suat-cubukcu-bill-edwards/",
-   "r": "Cuba / US",
-   "topic": "Military & World"
-  },
-  {
-   "p": "News",
    "h": "Newsmax",
    "t": "Trump faces new pressure to show evidence Cuba posed a threat; Rubio set to talk with Cuban officials",
    "u": "https://www.newsmax.com/world/globaltalk/cuba-trump/2026/12/29/id/1281016",
@@ -519,14 +503,6 @@ window.TRENDING = {
    "h": "TheStreet Pro",
    "t": "Weak demand at the final 7-year Treasury sale of 2026 adds to year-end yield worries",
    "u": "https://pro.thestreet.com/stock-market-today/the-years-last-treasury-auction-is-one-of-its-worst",
-   "r": "United States",
-   "topic": "Finance"
-  },
-  {
-   "p": "News",
-   "h": "AP (via Local 10)",
-   "t": "Wall Street opens lower as tech and travel stocks slide a day after the Cuba strike",
-   "u": "https://www.local10.com/business/2026/12/29/wall-street-is-off-to-a-mixed-start-as-travel-stocks-weigh-on-market/",
    "r": "United States",
    "topic": "Finance"
   },
@@ -657,6 +633,30 @@ window.TRENDING = {
    "u": "https://www.foxnews.com/outkick-culture/viral-reddit-thread-reveals-people-confident-will-happen-year-2027.amp",
    "r": "United States",
    "topic": "Politics"
+  },
+  {
+   "p": "News",
+   "h": "CTV News (AP)",
+   "t": "S&P 500 heads for a fourth monthly loss as traders put about 85% odds on a January Fed rate hike",
+   "u": "https://www.ctvnews.ca/business/article/wall-streets-losses-mount-in-final-stretch-of-2026-as-us-stocks-fall-for-third-straight-day/",
+   "r": "United States",
+   "topic": "Finance"
+  },
+  {
+   "p": "News",
+   "h": "France 24",
+   "t": "Live blog: Trump says talks with Cuba are going well; Copa Airlines limits Cuba flights to daytime",
+   "u": "https://www.inkl.com/news/live-trump-says-washington-is-having-extremely-good-talks-with-cuba",
+   "r": "France / Cuba",
+   "topic": "Military & World"
+  },
+  {
+   "p": "News",
+   "h": "Bastille Post (AP)",
+   "t": "Kim Jong Un calls the Cuba strikes outrageous and pledges a bigger nuclear arsenal",
+   "u": "https://www.bastillepost.com/global/article/6493982-north-korean-leader-vows-to-expand-nuclear-arsenal-and-condemns-us-over-cuba-strike",
+   "r": "North Korea / Hong Kong",
+   "topic": "Military & World"
   }
  ],
  "social": {}
