@@ -1,7 +1,7 @@
 window.TRENDING = {
  "asOf": "Jan 1, 2027",
- "updated": "2027-01-01T06:35:14Z",
- "note": "Hourly refresh re-checked Google Trends, X trend trackers, Meta trend roundups and news; no individual X, Facebook or Threads posts could be verified, so topics rest on news and tracker pages.",
+ "updated": "2027-01-01T07:34:55Z",
+ "note": "Hourly refresh re-checked Google Trends, X and Meta trend trackers and news; no individual X, Facebook or Threads posts could be verified, so topics rest on news and tracker pages.",
  "topics": [
   {
    "t": "US strikes on Cuba",
@@ -101,10 +101,15 @@ window.TRENDING = {
    "x": []
   },
   {
-   "t": "College Football Playoff quarterfinals",
-   "u": "https://www.nbcsportsphiladelphia.com/ncaa/ncaaf/cfp-quarterfinals-schedule-bracket-bowl-game-locations",
+   "t": "Rose Bowl and CFP quarterfinals on New Year's Day",
+   "u": "https://legit.ng/sports/football/1746061-why-rose-bowl-keeping-years-day-playoff-slot-matters-college-football",
    "src": "News",
    "a": [
+    {
+     "t": "Rose Bowl keeps its New Year's Day playoff quarterfinal slot",
+     "u": "https://pasadenanow.com/main/rose-bowl-game-to-remain-new-years-day-college-football-playoff-quarterfinal-in-2027-2028",
+     "src": "Pasadena Now"
+    },
     {
      "t": "CFP quarterfinals: schedule, bracket and bowl locations",
      "u": "https://www.nbcsportsphiladelphia.com/ncaa/ncaaf/cfp-quarterfinals-schedule-bracket-bowl-game-locations",
@@ -114,11 +119,6 @@ window.TRENDING = {
      "t": "2026-27 CFP quarterfinal odds, lines and spreads",
      "u": "https://foxsports.com/stories/college-football/2026-27-cfp-quarterfinal-odds-lines-spreads-what-know-all-4-games",
      "src": "Fox Sports"
-    },
-    {
-     "t": "CFP quarterfinal and semifinal dates and bowl sites",
-     "u": "https://collegefootballplayoff.com/news/2026/2/3/2627-2728-bowls.aspx",
-     "src": "College Football Playoff"
     }
    ],
    "x": []
