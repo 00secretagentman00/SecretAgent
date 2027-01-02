@@ -1,7 +1,7 @@
 window.TRENDING = {
  "asOf": "Jan 2, 2027",
- "updated": "2027-01-02T17:34:42Z",
- "note": "Hourly refresh re-checked Google Trends, Virlo (TikTok/Instagram scan), X year-in-review coverage, Rose Parade and Cuba news; no new topics or individual X, Facebook or Threads posts could be verified this hour, so the verified list carries over.",
+ "updated": "2027-01-02T18:34:40Z",
+ "note": "Hourly refresh re-checked Google Trends Trending Now, X year-in-review coverage, Instagram/Threads trend trackers, Rose Parade and Cuba news; no new topics or individual X, Facebook or Threads posts could be verified this hour, so the verified list carries over.",
  "topics": [
   {
    "t": "US strikes on Cuba",
