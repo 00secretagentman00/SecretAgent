@@ -1,6 +1,6 @@
 window.MARKET = {
- asOf: "Jan 2, 2027 (Saturday). US markets are closed for the weekend after the New Year's Day holiday, so stock figures are from the last session, Dec 31, 2026. Indexes: final close Dec 31. 10-year yield and oil: Dec 31 settlement per JBizNews. Crypto: Jan 1 quotes at 2:04 PM ET, change since 00:00 UTC (newer quotes not found). Top companies: Dec 31 year-end closes; day change shown only where read. Travel stocks: Dec 31 midday quotes. Gainers and decliners: Dec 31 closes per Tapeboard. Gold, the extra travel and industry names and the unusual picks could not be verified this run, so those rows are left out.",
- source: "JBizNews, Massive, Tapeboard, AIStockWire, Benzinga, StockAnalysis",
+ asOf: "Jan 2, 2027 (Saturday). US markets are closed for the weekend after the New Year's Day holiday, so stock figures are from the last session, Dec 31, 2026. Indexes: final close Dec 31. 10-year yield and oil: Dec 31 settlement per JBizNews. Gold: spot quote at 12:31 UTC (7:31 AM ET) Dec 31, not the close. Crypto: Jan 1 quotes at 2:04 PM ET, change since 00:00 UTC (newer quotes not found). Top companies: Dec 31 year-end closes; day change shown only where read. Travel stocks: Dec 31 midday quotes. Gainers and decliners: Dec 31 closes per Tapeboard. The extra travel and industry names and the unusual picks could not be verified this run, so those rows are left out.",
+ source: "JBizNews, FinanceFeeds, Massive, Tapeboard, AIStockWire, Benzinga, StockAnalysis",
  items: [
   ["S&P 500","7,265.61","▼","-0.90%","https://jbiznews.com/stocks-fall-final-day-2026-ends-with-gains/","i",[
    {t:"Stocks fell on the last day of 2026, leaving the S&P 500 up for the year",h:"JBizNews",u:"https://jbiznews.com/stocks-fall-final-day-2026-ends-with-gains/"}]],
@@ -10,6 +10,9 @@ window.MARKET = {
    {t:"Nasdaq closed lower on the year's last trading day but finished 2026 ahead",h:"JBizNews",u:"https://jbiznews.com/stocks-fall-final-day-2026-ends-with-gains/"}]],
   ["10-year yield","5.21%","▲","+15 bps","https://jbiznews.com/stocks-fall-final-day-2026-ends-with-gains/","i",[
    {t:"The 10-year Treasury yield climbed on the final trading day of 2026",h:"JBizNews",u:"https://jbiznews.com/stocks-fall-final-day-2026-ends-with-gains/"}]],
+  ["Gold (spot, midday Dec 31)","$3,556.75","▲","+0.90%","https://financefeeds.com/gold-price-today-2026-last-session-down-18/","i",[
+   {t:"Gold ended 2026 with its steepest annual drop in over a decade",h:"BullionVault",u:"https://www.bullionvault.com/gold-news/gold-price-news/gold-silver-price-2026-123120261"},
+   {t:"Gold was set for its biggest yearly decline since 2013 on the last trading day",h:"FinanceFeeds",u:"https://financefeeds.com/gold-price-today-2026-last-session-down-18/"}]],
   ["WTI crude oil","$80.87","▲","+5.91%","https://jbiznews.com/stocks-fall-final-day-2026-ends-with-gains/","i",[
    {t:"US crude settled sharply higher on the last session of the year",h:"JBizNews",u:"https://jbiznews.com/stocks-fall-final-day-2026-ends-with-gains/"}]],
   ["Brent crude oil","$90.33","▲","+7.13%","https://jbiznews.com/stocks-fall-final-day-2026-ends-with-gains/","i",[]],

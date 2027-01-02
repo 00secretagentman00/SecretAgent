@@ -1,7 +1,7 @@
 window.TRENDING = {
  "asOf": "Jan 2, 2027",
- "updated": "2027-01-02T11:35:23Z",
- "note": "Hourly refresh re-checked X, Instagram/Threads/Facebook trackers, Google Trends and news; Harry Potter topic updated with HBO's record 46.8M-viewer premiere, other topics carry over, and no individual X, Facebook or Threads posts were verified.",
+ "updated": "2027-01-02T12:35:08Z",
+ "note": "Hourly refresh re-checked X, Instagram/Threads/Facebook trackers, Google Trends and news; added fresh Dec 31 Cuba coverage, Harry Potter episode 3 set for Jan 3 and Virlo's Dec 30 tracker scan, other topics carry over, and no individual X, Facebook or Threads posts were verified.",
  "topics": [
   {
    "t": "US strikes on Cuba",
@@ -29,9 +29,9 @@ window.TRENDING = {
      "src": "NBC News"
     },
     {
-     "t": "Trump, Rubio and Cuba: live news for Dec 31",
-     "u": "https://www.foxnews.com/live-news/trump-rubio-cuba-us-strikes-december-31.amp",
-     "src": "Fox News"
+     "t": "Nervous after US strikes, Cubans celebrate New Year with guns and cakes",
+     "u": "https://www.jamaicaobserver.com/2026/12/31/nervous-us-strikes-cubans-celebrate-new-year-guns-cakes/",
+     "src": "Jamaica Observer (AFP)"
     }
    ],
    "x": []
@@ -106,7 +106,7 @@ window.TRENDING = {
    "x": []
   },
   {
-   "t": "HBO's Harry Potter series breaks premiere record",
+   "t": "HBO's Harry Potter series breaks premiere record; episode 3 lands Jan 3",
    "u": "https://www.tvline.com/2358159/harry-potter-premiere-ratings-episode-1-viewers-hbo-record",
    "src": "News",
    "a": [
@@ -126,9 +126,14 @@ window.TRENDING = {
      "src": "Newser"
     },
     {
-     "t": "Harry Potter first reactions praise HBO's series reboot",
-     "u": "https://au.variety.com/2026/tv/news/harry-potter-first-reactions-hbo-series-43781/",
-     "src": "Variety"
+     "t": "HBO Harry Potter series and the millennials divided over it despite record viewership",
+     "u": "https://fortune.com/2026/12/29/hbo-harry-potter-series-millennials-jk-rowling/",
+     "src": "Fortune"
+    },
+    {
+     "t": "Harry Potter fans debate HBO show after first two episodes",
+     "u": "https://dailydot.com/harry-potter-hbo-show-fan-reactions-first-two-episodes",
+     "src": "The Daily Dot"
     }
    ],
    "x": []
@@ -350,6 +355,11 @@ window.TRENDING = {
     {
      "t": "TikTok trends of December 2026 (TikTok and Instagram scan)",
      "u": "https://virlo.ai/trends/2026-12",
+     "src": "Virlo"
+    },
+    {
+     "t": "What was trending on December 30, 2026 (TikTok and Instagram scan)",
+     "u": "https://virlo.ai/trending/2026-12-30",
      "src": "Virlo"
     }
    ],
@@ -576,14 +586,6 @@ window.TRENDING = {
    "topic": "Celebrity Gossip"
   },
   {
-   "p": "Trend",
-   "h": "Virlo",
-   "t": "Tracker scan for Dec 26 put Harry Potter series premiere hype at the top of TikTok and Instagram",
-   "u": "https://virlo.ai/trending/2026-12-26",
-   "r": "Global",
-   "topic": "Celebrity Gossip"
-  },
-  {
    "p": "News",
    "h": "KTVU",
    "t": "Google's Year in Search 2026 puts the World Cup, Dolly Parton and Bad Bunny among the year's top trends",
@@ -617,14 +619,6 @@ window.TRENDING = {
   },
   {
    "p": "News",
-   "h": "Rova",
-   "t": "Auckland's Sky Tower fireworks and SkyCity events set to open 2027 at midnight",
-   "u": "https://www.rova.nz/articles/aucklands-guide-to-welcoming-2027",
-   "r": "Auckland, New Zealand",
-   "topic": "Travel"
-  },
-  {
-   "p": "News",
    "h": "Fox News (OutKick)",
    "t": "A viral Reddit thread has users listing what they are most sure will happen in 2027, from AI mishaps to Cuba.",
    "u": "https://www.foxnews.com/outkick-culture/viral-reddit-thread-reveals-people-confident-will-happen-year-2027.amp",
@@ -653,6 +647,30 @@ window.TRENDING = {
    "t": "Year-end wrap says 2027 arrives after a year of new wars, political upheaval and AI concerns",
    "u": "https://www.nbcnewyork.com/news/national-international/world-rings-in-2027-after-a-year-of-new-wars-political-upheaval-ai-threats/6590209/",
    "r": "Global",
+   "topic": "Military & World"
+  },
+  {
+   "p": "Trend",
+   "h": "Virlo",
+   "t": "Tracker scan for Dec 30 put 2027 trend teasers in viral short-form formats first on TikTok and Instagram",
+   "u": "https://virlo.ai/trending/2026-12-30",
+   "r": "Global",
+   "topic": "Celebrity Gossip"
+  },
+  {
+   "p": "News",
+   "h": "Fortune",
+   "t": "Record Harry Potter audience sits alongside a split among millennial fans over the reboot",
+   "u": "https://fortune.com/2026/12/29/hbo-harry-potter-series-millennials-jk-rowling/",
+   "r": "United States",
+   "topic": "Celebrity Gossip"
+  },
+  {
+   "p": "News",
+   "h": "Jamaica Observer (AFP)",
+   "t": "Havana rings in 2027 with anti-aircraft guns in place and residents on edge after the strike",
+   "u": "https://www.jamaicaobserver.com/2026/12/31/nervous-us-strikes-cubans-celebrate-new-year-guns-cakes/",
+   "r": "Cuba / Jamaica",
    "topic": "Military & World"
   }
  ],
