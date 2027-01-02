@@ -43,7 +43,7 @@
   /* journal */
   '.ad-post{display:grid;grid-template-columns:130px 1fr;gap:6px 30px;padding:30px 0;border-top:1px solid var(--ad-rule);cursor:pointer}.ad-post:hover h2{color:var(--ad-gold)}.ad-post .dt{font:600 12px/1.7 var(--ad-body);letter-spacing:.2em;text-transform:uppercase;color:var(--ad-gold)}.ad-post p{margin:4px 0 0;font-size:17.5px;color:#d9d0ba;max-width:640px}' +
   '.ad-art{max-width:720px;margin:0 auto}.ad-art h2.sec{font-size:clamp(24px,3vw,32px);margin:38px 0 10px;padding-top:22px;border-top:1px solid var(--ad-rule)}.ad-art p,.ad-art li{font-size:18px;color:#e2d9c3}.ad-art ul,.ad-art ol{padding-left:22px}.ad-art li{margin:8px 0}.ad-art b{color:var(--ad-ivory)}.ad-back{display:inline-block;margin:0 0 26px;font:600 12px/1 var(--ad-body);letter-spacing:.22em;text-transform:uppercase}' +
-  '.ad-art svg,.ad-art canvas,.ad-art img,.ad-art .fl-hint,.ad-art .big{display:none!important}' +
+  '.ad-art svg,.ad-art canvas,.ad-art img:not(.pz-i),.ad-art .fl-hint,.ad-art .big{display:none!important}' +
   /* shop */
   '.ad-row{display:grid;grid-template-columns:170px 1fr;gap:12px 34px;padding:28px 0;align-items:start;border-top:1px solid var(--ad-rule)}.ad-row .no{font:italic 600 22px/1 var(--ad-serif);color:var(--ad-gold);margin:0 0 10px}.ad-row p{margin:0;color:#d9d0ba;font-size:17px}' +
   '.ad-links{display:flex;flex-wrap:wrap;gap:10px}.ad-links a{display:inline-block;border:1px solid var(--ad-rule);padding:10px 16px;font:600 12.5px/1.2 var(--ad-body);letter-spacing:.14em;text-transform:uppercase;color:var(--ad-ivory);background:transparent;min-height:42px}.ad-links a:hover{border-color:var(--ad-gold);color:var(--ad-gold);text-decoration:none}.ad-links a.pri{background:var(--ad-gold);color:var(--ad-ink);border-color:var(--ad-gold)}.ad-links a.pri:hover{background:var(--ad-ivory);color:var(--ad-ink)}' +
@@ -299,7 +299,7 @@
     }).join('');
     return '<div class="ad" data-alt="blog"><a class="ad-back" href="#blog" data-adback>&larr; The Journal</a><p class="kick">The Agent\'s route</p><h1>Travel journal</h1><p class="lede">Every place the Agent has been, and the hotels and resorts from each entry, with the price up front.</p>' + (items || '<p>No entries yet.</p>') + '</div>';
   }
-  function clean(html) { var d = document.createElement('div'); d.innerHTML = html; [].slice.call(d.querySelectorAll('svg,canvas,img,.fl-hint,.fl-big,.big')).forEach(function (n) { n.remove(); }); return d.innerHTML; }
+  function clean(html) { var d = document.createElement('div'); d.innerHTML = html; [].slice.call(d.querySelectorAll('svg,canvas,img,.fl-hint,.fl-big,.big')).forEach(function (n) { if (n.closest && n.closest('.pz-ph')) { return; } n.remove(); }); return d.innerHTML; }
   V.blog = function () {
     var posts = (root.Folders && Folders.posts) ? Folders.posts() : [], p;
     if (openK === '__tj') { return tjView(); } if (openK === '__tb') { return tbView(); }

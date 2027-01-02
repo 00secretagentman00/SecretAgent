@@ -140,7 +140,7 @@
   function scan() {
     css(); var seen = [];
     document.querySelectorAll('[data-dr],a[href="#agent"],a[rel~="sponsored"][target="_blank"]').forEach(function (a) {
-      if (a.closest('nav,header,footer,.foot-links,.tk-menu,.tk-b,.dr-bg,.ab-reach,.ab-fold,.rm-fine,.rm-back,.sp-stack,.ad-links,.pick-c,#awmodal')) { return; }
+      if (a.closest('.pz-wrap,nav,header,footer,.foot-links,.tk-menu,.tk-b,.dr-bg,.ab-reach,.ab-fold,.rm-fine,.rm-back,.sp-stack,.ad-links,.pick-c,#awmodal')) { return; }
       var d, hostEl;
       if (a.hasAttribute('data-dr')) { d = REG[a.getAttribute('data-dr')]; hostEl = a.closest('article,.dk-c,.vb-card') || a.parentElement; }
       else if (a.matches('a[href="#agent"]')) { if (/arrange|activate agent/i.test(a.textContent || '')) { return; } var x = ctxFor(a); if (!x) { return; } d = x.deal; hostEl = x.host; }
