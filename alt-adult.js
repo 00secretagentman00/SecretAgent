@@ -149,10 +149,14 @@
     var MR = M.filter(function (x) { return x && x[0] && (x[1] || x[3]); }), grp = function (t) { return MR.filter(function (x) { return x[5] === t; }); }, rest = MR.filter(function (x) { return x[1] && ['c', 'g', 'l', 't', 'm', 'u'].indexOf(x[5]) < 0; });
     var rows = rest.filter(function (x) { return !/yield|crude|\boil\b|gold|treasury|bond/i.test(String(x[0])); }).map(function (x) { return [x[0], x[1], x[2] || '', x[3] || '', x[4] || '', x[5] || '', x[6] || []]; }), cryptoR = grp('c'), gainR = grp('g'), loseR = grp('l'), topR = grp('t'), midR = grp('m'), uniR = grp('u');
     var st = (N.stories || []).slice();
+    /* Follow the sun: Pacific first, west around the globe, ending on the US East Coast */
+    function sunKey(x) { var g = x && x.geo, lon = g && +g[1]; if (g == null || !isFinite(lon)) { return 999; } if (lon <= -115) { return (-115 - lon) % 360 + 0.001; } if (lon < -78) { return 280 + (lon + 115) * 0.5; } if (lon < -60) { return 300 + (-60 - lon) * 0.1; } return (-115 - lon + 360) % 360; }
+    st.sort(function (a, b) { return sunKey(a) - sunKey(b); });
     var ORDER = ['Travel', 'Science & Technology', 'Military & World', 'Finance', 'Celebrity Gossip'], NAME = { 'Travel': 'Travel', 'Science & Technology': 'Science & Technology', 'Military & World': 'Military &amp; World', 'Finance': 'Finance', 'Celebrity Gossip': 'Celebrity' };
     var groups = ORDER.map(function (t) { return [t, st.filter(function (s) { return s.topic === t; })]; });
     var others = {}; st.forEach(function (s) { if (ORDER.indexOf(s.topic) < 0) { (others[s.topic] = others[s.topic] || []).push(s); } });
     var LAST = ['Politics']; Object.keys(others).filter(function (t) { return LAST.indexOf(t) < 0; }).concat(LAST.filter(function (t) { return others[t]; })).forEach(function (t) { groups.push([t, others[t]]); });
+    groups.forEach(function (g) { g.k = g[1].length ? sunKey(g[1][0]) : 999; }); groups.sort(function (a, b) { return a.k - b.k; });
     function learn(s) { var l = s.learn; if (!l) { return ''; } return '<details><summary>Explainer</summary><p><b>' + esc(l.title || '') + '.</b> ' + esc(l.fact || '') + '</p>' + (l.why ? '<p><i>' + esc(l.why) + '</i></p>' : '') + '</details>'; }
     var first = true, figN = 0, sonL = [], sonG = root.SeenOnNews ? SeenOnNews.reg(sonL) : -1;
     var secs = groups.filter(function (g) { return g[1].length; }).map(function (g) {
