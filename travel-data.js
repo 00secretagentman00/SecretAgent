@@ -18,12 +18,12 @@ window.TRAVEL_META = { asOf: 'Dec 1, 2026', title: 'The Travel Journal: where th
    LINKS IN THE RECORD: stayU = the booking/deal page for the resort named in 'stay'; rateU = the deal page that shows the rate named in 'rate'. Both render as clickable links on 'Stayed at' and 'Rate'. Set them with stay/rate, never alone.
    Fill place, dates, rate and stay from the owner; leave '' until supplied (the page shows 'To be added'). Never invent them. */
 window.TRAVEL = [
-  { n:1, post:'resort', from:'North coast, Jamaica', to:'North coast, Jamaica', kind:'relax', title:'Resort stay in Jamaica', nights:'', when:'Journal entry: Nov 17', status:'posted', diary:'drafted',
-    place:'North coast, Jamaica', stay:'', dates:'', rate:'',
-    story:'Landing in the afternoon heat, a first jerk chicken dinner and a reggae band at sunset. Read the full journal entry for the details.',
-    note:'Owner to supply the resort, the travel dates, the nightly rate and the booking link used.',
-    links:[{l:'Riu Palace Aquarelle, 4 nights from $838 per person (Apr 1, 2027)', u:'https://www.funjet.com/resorts/riu-palace-aquarelle?onsaleid=2360278&los=4&destinationcode=MBJ&dynamicpackageid=H02&traveldate=2027-04-01&mode=0&cachefaretype=&pLCode=908472ROSO'},{l:'Riu Palace Jamaica (adults only), 4 nights from $1,080 per person (Apr 19, 2027)', u:'https://www.funjet.com/HotelById/?onsaleid=1881367&los=4&hotelcode=MBJRJAM&remotesourcecode=LtmsHotel&vendorcode=FJ1&redirect=false&destinationcode=MBJ&dynamicpackageid=H02&traveldate=2027-04-19&mode=0&cachefaretype=&pLCode=908472ROSO'},{l:'Sandals Resorts: Sandals Ocho Rios, Jamaica, from $233 per person per night', u:'https://www.sandals.com/ocho-rios/?referral=134793&agentid=ROBSOL908'},{l:'Sandals Resorts (agent quote)', u:'#agent'},{l:'The resort and rate used on this trip', u:''}],
-    deals:'Sandals price read on the Sandals Jamaica page Dec 2, 2026 (per person per night, no travel dates stated). Funjet, checked Dec 2, 2026: prices are per person for 4 nights, taxes and fees included per the page. The page does not state a departure city or whether flights are included. Prices change, so confirm on the partner page.' }
+  { n:1, post:'rome', from:'Miami Beach, Florida', to:'Rome, Italy', kind:'air', title:'Miami Beach to Rome: a redirect', nights:'1 night in Miami Beach, 5 nights in Rome', when:'Journal entry: Jan 1', status:'posted', diary:'published',
+    place:'Miami Beach, then Rome, Italy', stay:'Numa Rome Trastevere', stayU:'https://expedia.com/affiliate/iAJfaWi', dates:'Planned: Jan 2 to Jan 7, 2027', rate:'From $114 a night (Expedia page price for Jan 12, 2027)', rateU:'https://expedia.com/affiliate/iAJfaWi',
+    story:'A night at Nobu in Miami Beach, a flight in moments, and a redirect from St. Barths to five nights in Rome.',
+    note:'The nightly rate for Jan 2 to 7 is not confirmed. Check the link for the nights you want.',
+    links:[{l:'Nobu Hotel Miami Beach (tonight\'s rate on the link)', u:'https://expedia.com/affiliate/cCP99iD'},{l:'Numa Rome Trastevere, from $114 a night', u:'https://expedia.com/affiliate/iAJfaWi'}],
+    deals:'Numa price read on the Expedia page Jan 1, 2027: from $114 for 1 night for 2 adults on Jan 12, 2027, taxes and fees included. Not confirmed for Jan 2 to 7. The Nobu rate for tonight shows on its link. Prices change, so confirm on the partner page.' }
 ];
 /* FORMAT EXAMPLE (not live; the owner's example of the expected style, kept for reference):
 window.TRAVEL = [
