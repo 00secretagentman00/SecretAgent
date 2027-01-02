@@ -2,7 +2,7 @@
    so a single story is never repeated. Every entry is a real article from a named newsroom; the summaries are ours, in our own words.
    Each story carries its own date: where a stop on the route had nothing newer that could be checked, the date shown is the newest we could verify. */
 window.WORLD_NEWS = {
-  "asOf": "Jan 1, 2027",
+  "asOf": "Jan 2, 2027",
   "regions": [
     {
       "id": "pacific",
@@ -97,6 +97,22 @@ window.WORLD_NEWS = {
       "tz": "UTC+11",
       "stories": [
         {
+          "t": "Hall of fame legend John Nicholls, Carlton's greatest footballer, dies at 87",
+          "h": "ABC News (Australia)",
+          "u": "https://www.abc.net.au/news/2027-01-02/afl-hall-of-fame-carlton-legend-john-nicholls-obituary/107551382",
+          "d": "Jan 2, 2027",
+          "s": "John Nicholls, one of the original Legends of the Australian Football Hall of Fame and Carlton's most celebrated player, has died aged 87.\n\nHe played 328 games for the Blues between 1957 and 1974, captained the club and won three premierships, the last as captain-coach. Carlton's best and fairest award now carries his name.",
+          "r": "Australia"
+        },
+        {
+          "t": "Cummins fronts sandpaper forum as CEO says saga has taken a toll on players",
+          "h": "ABC News (Australia)",
+          "u": "https://www.abc.net.au/news/2027-01-02/pat-cummins-part-of-sandpapergate-open-forum/107551636",
+          "d": "Jan 2, 2027",
+          "s": "Test captain Pat Cummins has taken part in Cricket Australia's independent forum on the 2018 ball-tampering scandal, while chief executive Todd Greenberg said the renewed attention has weighed on players.\n\nThe forum, open to everyone on the 2018 South Africa tour, has been extended past its early-January close with submissions kept anonymous. A summary report is due to be published before the board responds.",
+          "r": "Australia"
+        },
+        {
           "t": "Australians welcome 2027 with New Year's Eve fun around the country",
           "h": "ABC News (Australia)",
           "u": "https://www.abc.net.au/news/2027-01-01/how-australia-celebrated-nye-2027/107527760",
@@ -113,27 +129,11 @@ window.WORLD_NEWS = {
           "r": "Australia"
         },
         {
-          "t": "What are the new rules in 2027? Here's what's changing from New Year's Day",
-          "h": "ABC News (Australia)",
-          "u": "https://www.abc.net.au/news/2026-12-30/2027-new-laws-regulations-changes-come-into-effect/107529830",
-          "d": "Dec 30, 2026",
-          "s": "A batch of new laws and price changes takes effect on 1 January, including caps of three gambling ads an hour on TV and a ban on them during live sport. Federal political donations above $5,000 must now be disclosed.\n\nPassport fees rise, with a 10-year adult passport costing $439, student placement payments go up, and the discount on a 14kWh home battery falls from about $3,800 to $3,160.",
-          "r": "Australia"
-        },
-        {
           "t": "Baby Presley makes an entrance as Victorians celebrate the start to 2027",
           "h": "ABC News (Australia)",
           "u": "https://www.abc.net.au/news/2027-01-01/new-year-2027-baby-police-victoria/107549054",
           "d": "Jan 1, 2027",
           "s": "Baby Presley, born at 12.40am at Sunshine Hospital, was among the first babies born in Victoria in 2027. Police described New Year's Eve across the state as generally well-behaved.\n\nEven so, 26 people were arrested, a woman was seriously hurt by an illegal firework and a man suffered life-threatening injuries in a fall. Five people were also arrested over an alleged armed robbery in Melbourne's CBD.",
-          "r": "Australia"
-        },
-        {
-          "t": "Cyber attacks, AI anxieties and global conflict remain challenges for 2027",
-          "h": "ABC News (Australia)",
-          "u": "https://www.abc.net.au/news/2026-12-31/anthony-albanese-urges-australians-to-face-new-year-united/107547796",
-          "d": "Dec 31, 2026",
-          "s": "Prime Minister Anthony Albanese used his New Year's Eve message to urge Australians to face 2027 together, acknowledging worries about cyber attacks, artificial intelligence and global conflict.\n\nOpposition Leader Angus Taylor replied that the year's difficulties would not vanish with the calendar, promising a Coalition plan to fix the economy.",
           "r": "Australia"
         },
         {
@@ -158,11 +158,11 @@ window.WORLD_NEWS = {
           "s": "An audit by West Australian Music found that only 13 of the 38 venues active in 2015 still host regular original music, as costs, insurance and falling alcohol sales bite. Artists are also worried about their work being used in AI datasets.\n\nVenues are adding food and beer gardens to stay afloat, and a new WA-only festival called LIFTOFF debuts in February 2027."
         },
         {
-          "t": "Google says hacker stole code of two Gemini AI models in data breach",
+          "t": "Cyber attacks, AI anxieties and global conflict remain challenges for 2027",
           "h": "ABC News (Australia)",
-          "u": "https://www.abc.net.au/news/2026-12-30/google-gemini-hack-stolen-code/107544416",
-          "d": "Dec 30, 2026",
-          "s": "Google says an attacker used a vulnerability involving an employee credential to get into a cloud testing environment and take code for two Gemini 4 models. Alphabet told the SEC it saw no signs of model tampering or access to customer or training data.\n\nGoogle is working with law enforcement, and experts say it may be the first publicly known code theft from a leading AI company. How serious it is depends on whether model code or the model weights were taken.",
+          "u": "https://www.abc.net.au/news/2026-12-31/anthony-albanese-urges-australians-to-face-new-year-united/107547796",
+          "d": "Dec 31, 2026",
+          "s": "Prime Minister Anthony Albanese used his New Year's Eve message to urge Australians to face 2027 together, acknowledging worries about cyber attacks, artificial intelligence and global conflict.\n\nOpposition Leader Angus Taylor replied that the year's difficulties would not vanish with the calendar, promising a Coalition plan to fix the economy.",
           "r": "Australia"
         },
         {
@@ -275,14 +275,6 @@ window.WORLD_NEWS = {
           "r": "Southeast Asia"
         },
         {
-          "t": "Asean news headlines as at 10pm on Wednesday (Dec 30)",
-          "h": "The Star (Malaysia)",
-          "u": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/30/asean-news-headlines-as-at-10pm-on-wednesday-dec-30",
-          "d": "Dec 30, 2026",
-          "s": "The Star’s evening roundup includes a senior Malaysian air force officer arrested for alleged smuggling using military assets and an Indonesian bust of a gold smuggling ring bound for Malaysia.\n\nIn the Philippines, police pressed hazing charges over a university student’s death and more than 100,000 police and firefighters were deployed for New Year’s Eve. Vietnamese police also arrested four people found with 13 caged tigers.",
-          "r": "Southeast Asia"
-        },
-        {
           "t": "☀ Morning digest on December 31",
           "h": "VietnamPlus (VNA)",
           "u": "https://en.vietnamplus.vn/morning-digest-on-december-31-post358122.vnp",
@@ -296,6 +288,14 @@ window.WORLD_NEWS = {
           "u": "https://en.vietnamplus.vn/afternoon-briefing-on-december-31-post358150.vnp",
           "d": "Dec 31, 2026",
           "s": "Deputy Prime Minister Ho Quoc Dung chaired a meeting in Hanoi of the task force on science, technology and innovation and asked ministries and agencies to remove obstacles and speed up the commercialisation of research.\n\nHe noted that many completed projects could be commercialised if extra funding were available.",
+          "r": "Southeast Asia"
+        },
+        {
+          "t": "Asean news headlines as at 10pm on Wednesday (Dec 30)",
+          "h": "The Star (Malaysia)",
+          "u": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/30/asean-news-headlines-as-at-10pm-on-wednesday-dec-30",
+          "d": "Dec 30, 2026",
+          "s": "The Star’s evening roundup includes a senior Malaysian air force officer arrested for alleged smuggling using military assets and an Indonesian bust of a gold smuggling ring bound for Malaysia.\n\nIn the Philippines, police pressed hazing charges over a university student’s death and more than 100,000 police and firefighters were deployed for New Year’s Eve. Vietnamese police also arrested four people found with 13 caged tigers.",
           "r": "Southeast Asia"
         },
         {
@@ -386,18 +386,19 @@ window.WORLD_NEWS = {
           "r": "South Asia"
         },
         {
+          "t": "Rescues continue as 72 die in two avalanches in Indian-administered Kashmir",
+          "h": "Al Jazeera (with AFP and Anadolu)",
+          "u": "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir",
+          "d": "Jan 1, 2027",
+          "s": "Two avalanches this week have killed 72 people in Indian-administered Kashmir, most of them at Gund Gul Sheikh, where many others are still missing.\n\nAnother slide buried the Gurez valley village of Abdulahan, killing 13. Search work paused on Friday, and forecasters expect more snow and rain.",
+          "r": "South Asia"
+        },
+        {
           "t": "At least 65 people killed by avalanche in Himalayan village in Kashmir",
           "h": "The Korea Herald (AP)",
           "u": "https://www.koreaherald.com/article/10985753",
           "d": "Dec 31, 2026",
           "s": "An avalanche buried GG Sheikh village in the Gurez Valley of Indian-controlled Kashmir after days of heavy snow, and India's science minister said at least 65 people died. Bad weather is slowing the recovery of bodies.\n\nThe armed forces are helping rescue efforts, and the snowfall, the heaviest in a decade, has also caused floods and landslides elsewhere. No updated toll was available."
-        },
-        {
-          "t": "Bangladesh launches security crackdown after Sheikh Hasina's failed return",
-          "h": "Al Jazeera (with Reuters)",
-          "u": "https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return",
-          "d": "Dec 30, 2026",
-          "s": "Bangladesh began a nationwide army-and-police operation after former prime minister Sheikh Hasina tried to cross the Benapole border and was escorted back by Indian forces. At least 17 people died and nearly 200 were hurt in clashes on Monday.\n\nHome Minister Salahuddin Ahmed said the operation would continue to root out what he called terrorism. Analysts warn it could deepen divisions and strain ties with India, which has not extradited Hasina."
         },
         {
           "t": "Record number of terrorists killed in security ops in 2026: ISPR",
@@ -439,6 +440,14 @@ window.WORLD_NEWS = {
       "tz": "UTC+3",
       "stories": [
         {
+          "t": "Alerts issued as Iran attacks Gulf nations in response to US-Israel strikes",
+          "h": "Al Jazeera",
+          "u": "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes",
+          "d": "Jan 2, 2027",
+          "s": "Iran's Revolutionary Guards said they hit US bases in four Gulf countries after the latest US-Israeli strikes, setting off sirens across the region. One person was killed and 12 hurt in Dubai by debris from an intercepted missile.\n\nThe Guards also warned oil tankers away from Gulf terminals, QatarEnergy suspended port operations and several airlines cancelled flights.",
+          "r": "The Middle East"
+        },
+        {
           "t": "Iran to host meeting with five regional countries: Why it matters",
           "h": "Al Jazeera",
           "u": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters",
@@ -468,6 +477,14 @@ window.WORLD_NEWS = {
           "u": "https://www.arabnews.com/middle-east/israeli-strikes-kill-at-least-18-in-gaza-highest-daily-toll-under-eisenkot-3018470",
           "d": "Jan 1, 2027",
           "s": "Israeli strikes killed at least 18 people in Gaza on Friday, Palestinian officials said, the deadliest single day since Gadi Eisenkot became prime minister on 10 December.\n\nSeven people, including a medic, died when artillery hit a family home in Gaza City's Tuffah district. The Israeli military had not commented, while the US and the Board of Peace press Hamas to disarm.",
+          "r": "The Middle East"
+        },
+        {
+          "t": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
+          "h": "Al Jazeera (with AFP)",
+          "u": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends",
+          "d": "Jan 1, 2027",
+          "s": "The UN peacekeeping force in Lebanon has started pulling out after its mandate expired on Thursday.\n\nThe drawdown is phased and due to finish by the end of 2027, with troops helping the Lebanese army clear mines in the meantime, even as Israeli strikes on the south continued.",
           "r": "The Middle East"
         },
         {
@@ -501,22 +518,6 @@ window.WORLD_NEWS = {
           "d": "Dec 30, 2026",
           "s": "The Houthis say they carried out four attacks in Saudi Arabia late Tuesday, claiming hits on storage sites in Najran and Jazan, an Aramco pumping station and Abha airport, in retaliation for coalition strikes on their oil facilities. Saudi authorities had not confirmed them.\n\nThe Houthis then told foreign ships to leave seven Saudi Red Sea ports including Jeddah and Yanbu or risk being targeted. A tanker was reportedly hit by a projectile at the Jazan refinery early Wednesday, with its crew safe.",
           "r": "The Middle East"
-        },
-        {
-          "t": "Gaza tents flooded as officials warn storm poses ‘extreme danger’",
-          "h": "Al Jazeera",
-          "u": "https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger",
-          "d": "Dec 29, 2026",
-          "s": "Heavy rain flooded dozens of displacement camps across Gaza, with strong winds blowing hundreds of tents away. The territory’s winter emergency committee says 230,000 families face flooding risk and reports 22 storm-related deaths, including five children.\n\nAbout 1.4 million people live in tents or makeshift shelters, and sewage in floodwater raises disease fears. The committee blames Israeli aid restrictions and has asked for shelter materials, pumps and fuel.",
-          "r": "The Middle East"
-        },
-        {
-          "t": "Iran sees ‘misunderstandings’ with Baghdad on militia control",
-          "h": "Al Jazeera",
-          "u": "https://www.aljazeera.com/news/2026/12/29/iran-sees-misunderstandings-with-baghdad-on-militia-control",
-          "d": "Dec 29, 2026",
-          "s": "Iran’s foreign minister said Tehran and Baghdad have had misunderstandings as Iraq works to disarm Iran-allied armed groups, and urged Iraqi parties to settle differences through dialogue.\n\nIraq’s prime minister ordered two Popular Mobilisation Forces units to cut ties with the al-Nujaba movement, and Iraq raised its security alert after Kataib Hezbollah told residents near the US embassy to leave.",
-          "r": "The Middle East"
         }
       ]
     },
@@ -540,13 +541,6 @@ window.WORLD_NEWS = {
           "d": "Jan 1, 2027",
           "s": "Al Jazeera's 2027 preview starts with the Africa Cup of Nations, held from 19 June to 17 July in Kenya, Uganda and Tanzania, the first time it has returned to East Africa in 51 years.\n\nThe Cricket World Cup is co-hosted by South Africa, Zimbabwe and Namibia from 2 October, while Brazil stages the Women's World Cup in June and July.",
           "r": "Africa"
-        },
-        {
-          "t": "Sudan's FM: Ethiopia has allowed its territory to be used by rebel groups",
-          "h": "Al Jazeera",
-          "u": "https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups",
-          "d": "Dec 30, 2026",
-          "s": "Sudan's foreign minister told Al Jazeera that Ethiopia let rebel groups use its territory to attack Sudan, after fighting at Gallabat in Gadarif state that displaced thousands. Ethiopia denies any involvement.\n\nSudan has recalled its ambassador and closed the Gallabat-Metema crossing, and the UN Security Council held a closed emergency meeting. The minister offered an intra-Sudanese dialogue open to all who do not bear arms."
         },
         {
           "t": "South Africa: Trump Cuts Rwanda, South Africa From Duty-Free Trade Pact",
@@ -581,6 +575,13 @@ window.WORLD_NEWS = {
           "r": "Africa"
         },
         {
+          "t": "Sudan's FM: Ethiopia has allowed its territory to be used by rebel groups",
+          "h": "Al Jazeera",
+          "u": "https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups",
+          "d": "Dec 30, 2026",
+          "s": "Sudan's foreign minister told Al Jazeera that Ethiopia let rebel groups use its territory to attack Sudan, after fighting at Gallabat in Gadarif state that displaced thousands. Ethiopia denies any involvement.\n\nSudan has recalled its ambassador and closed the Gallabat-Metema crossing, and the UN Security Council held a closed emergency meeting. The minister offered an intra-Sudanese dialogue open to all who do not bear arms."
+        },
+        {
           "t": "Sudan’s year of war in numbers: Drones, displacement and hunger",
           "h": "Al Jazeera",
           "u": "https://www.aljazeera.com/news/2026/12/30/sudans-year-of-war-in-numbers-drones-displacement-and-hunger",
@@ -611,6 +612,14 @@ window.WORLD_NEWS = {
       "name": "Europe",
       "tz": "UTC+1",
       "stories": [
+        {
+          "t": "France reels as 'unprecedented' Storm Eric leaves 550,000 without power",
+          "h": "Al Jazeera",
+          "u": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power",
+          "d": "Jan 2, 2027",
+          "s": "Storm Eric hit France on New Year's Day, cutting electricity to more than 550,000 households and injuring at least three people, two of them seriously.\n\nRed flood warnings covered the Landes and Gironde, rail services were badly disrupted, and about 40 roads were flooded or closed, with up to 60 cm of snow forecast in the Alps.",
+          "r": "Europe"
+        },
         {
           "t": "Russia made almost no advances in Ukraine in 2026, analysis of ISW data shows",
           "h": "Euronews",
@@ -652,13 +661,6 @@ window.WORLD_NEWS = {
           "r": "Europe"
         },
         {
-          "t": "Greece to enforce social media ban for under-15s from January 1",
-          "h": "Al Jazeera (AFP, AP)",
-          "u": "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1",
-          "d": "Dec 30, 2026",
-          "s": "Greece will start enforcing a ban on major social media apps for children under 15 on January 1, with age verification required and penalties for firms that fail to comply. Covered services include Facebook, Instagram, TikTok and Snapchat.\n\nMeta and TikTok have pledged to deactivate existing under-age accounts by the end of February, and the ministry will give a first progress update on January 15."
-        },
-        {
           "t": "Ukraine and Russia swap 350 POWs each in latest exchange as New Year truce appears to hold",
           "h": "Euronews",
           "u": "https://www.euronews.com/2026/12/31/ukraine-and-russia-swap-350-pows-each-in-latest-exchange-as-new-year-truce-appears-to-hold",
@@ -667,12 +669,11 @@ window.WORLD_NEWS = {
           "r": "Europe"
         },
         {
-          "t": "At least two dead, several missing in western Germany building collapse",
-          "h": "Al Jazeera",
-          "u": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse",
-          "d": "Dec 29, 2026",
-          "s": "A four-storey block of flats in Leverkusen came down in the early hours of Monday after residents reported explosions. Two bodies were recovered and three people were pulled out alive.\n\nRescuers kept searching for those still missing while the cause was investigated.",
-          "r": "Europe"
+          "t": "Greece to enforce social media ban for under-15s from January 1",
+          "h": "Al Jazeera (AFP, AP)",
+          "u": "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1",
+          "d": "Dec 30, 2026",
+          "s": "Greece will start enforcing a ban on major social media apps for children under 15 on January 1, with age verification required and penalties for firms that fail to comply. Covered services include Facebook, Instagram, TikTok and Snapchat.\n\nMeta and TikTok have pledged to deactivate existing under-age accounts by the end of February, and the ministry will give a first progress update on January 15."
         },
         {
           "t": "UK watchdog warns consumers against sharing bank logins with AI agents",
@@ -760,19 +761,19 @@ window.WORLD_NEWS = {
           "r": "Latin America and the Atlantic"
         },
         {
-          "t": "Díaz-Canel rules out Cuba ‘surrendering’ to US after Havana strike",
-          "h": "MercoPress",
-          "u": "https://en.mercopress.com/2026/12/30/diaz-canel-rules-out-cuba-surrendering-to-us-after-havana-strike",
-          "d": "Dec 30, 2026",
-          "s": "Cuban President Miguel Díaz-Canel says his country will not surrender after the US strike on Havana, while Trump has warned that any Cuban retaliation would be met with overwhelming force.\n\nCuba broke off diplomatic relations with the United States on Monday.",
-          "r": "Latin America and the Atlantic"
-        },
-        {
           "t": "Military plane crashes into building in Ecuador, killing at least 2 airmen",
           "h": "CBS News",
           "u": "https://www.cbsnews.com/news/ecuador-military-plane-crash-building-deaths/",
           "d": "Dec 31, 2026",
           "s": "A light military Beechcraft King Air 350i crashed into a building on landing in southern Ecuador on Wednesday, killing at least two air force personnel.\n\nCuenca’s city hall said the aircraft declared an emergency over a total loss of flight controls shortly after 3pm. Five crew were on board.",
+          "r": "Latin America and the Atlantic"
+        },
+        {
+          "t": "Díaz-Canel rules out Cuba ‘surrendering’ to US after Havana strike",
+          "h": "MercoPress",
+          "u": "https://en.mercopress.com/2026/12/30/diaz-canel-rules-out-cuba-surrendering-to-us-after-havana-strike",
+          "d": "Dec 30, 2026",
+          "s": "Cuban President Miguel Díaz-Canel says his country will not surrender after the US strike on Havana, while Trump has warned that any Cuban retaliation would be met with overwhelming force.\n\nCuba broke off diplomatic relations with the United States on Monday.",
           "r": "Latin America and the Atlantic"
         }
       ]
@@ -782,6 +783,14 @@ window.WORLD_NEWS = {
       "name": "The United States",
       "tz": "UTC-5",
       "stories": [
+        {
+          "t": "Democrats pledge congressional push against new US-Israeli attacks on Iran",
+          "h": "Al Jazeera",
+          "u": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran",
+          "d": "Jan 2, 2027",
+          "s": "Democrats, who take control of Congress on Sunday, say they will use their majority to try to force an end to the renewed US-Israeli attacks on Iran.\n\nIncoming Speaker Hakeem Jeffries said the House would advance binding legislation early next week, and two members plan to file articles of impeachment.",
+          "r": "The United States"
+        },
         {
           "t": "The new year brings new wages, healthcare cuts and tariffs to the US",
           "h": "Al Jazeera",
@@ -852,14 +861,6 @@ window.WORLD_NEWS = {
           "d": "Dec 31, 2026",
           "s": "An atmospheric river is bringing heavy rain to Southern California, with a flash flood warning for northeastern Ventura County until 10am. Camarillo had already recorded just under 2 inches by early Thursday.\n\nThe peak is expected late Thursday night into early Friday, with up to 8 inches possible in coastal and valley areas and as much as 16 inches in the mountains.",
           "r": "The United States"
-        },
-        {
-          "t": "Spacewalkers work to restore normal cooling after space station pump replacement",
-          "h": "CBS News",
-          "u": "https://www.cbsnews.com/news/spacewalkers-restore-normal-cooling-space-station-pump-replacement/",
-          "d": "Dec 29, 2026",
-          "s": "Astronauts Anil Menon and Joshua Kutryk began a spacewalk Tuesday to finish repairing the International Space Station’s cooling system after a loop B coolant pump failed a week earlier. On Sunday they had removed the failed pump and installed a spare.\n\nTuesday’s job was to reconnect four ammonia lines, reactivate the pump and pressurise the loop, then stow the old pump outside. It is only the third time in the station’s history that a primary ammonia pump has needed replacing.",
-          "r": "The United States"
         }
       ]
     },
@@ -874,6 +875,30 @@ window.WORLD_NEWS = {
           "u": "https://www.hawaiinewsnow.com/2027/01/01/first-alert-forecast-slightly-lighter-winds-drier-conditions-this-weekend/",
           "d": "Jan 1, 2027",
           "s": "Breezy trade winds greet the first day of 2027, easing through the weekend and turning light and variable early next week under mostly sunny skies.\n\nFire danger stays high on all islands, and a High Surf Advisory covers north and west shores. Another northwest swell brings advisory-level surf from Sunday into Monday.",
+          "r": "Hawaii, the last stop"
+        },
+        {
+          "t": "5 hurt in New Year's fireworks incidents on Oahu; 1 arrested, 100+ citations issued",
+          "h": "Hawaii News Now",
+          "u": "https://www.hawaiinewsnow.com/2027/01/02/5-hurt-new-years-fireworks-incidents-oahu-1-arrested-100-citations-issued/",
+          "d": "Jan 1, 2027",
+          "s": "Five people were hurt in fireworks incidents on Oahu around midnight, including a man who lost part of his hand and four people struck by falling debris.\n\nHonolulu police took 696 fireworks calls and issued 107 citations, far above last year's 29, and officials called the night a success with no critical injuries or deaths.",
+          "r": "Hawaii, the last stop"
+        },
+        {
+          "t": "Brush fire contained at Iao Valley State Park on Maui",
+          "h": "Hawaii News Now",
+          "u": "https://www.hawaiinewsnow.com/2027/01/02/brush-fire-contained-iao-valley-state-park-maui/",
+          "d": "Jan 1, 2027",
+          "s": "A small brush fire above the Iao Needle on Maui was contained within about two hours on Friday afternoon.\n\nSix fire units and a helicopter responded to the quarter-to-half-acre blaze, and the park access road was closed while crews worked.",
+          "r": "Hawaii, the last stop"
+        },
+        {
+          "t": "Hawaiian Volcano Observatory scientist-in-charge Ken Hon steps down",
+          "h": "Hawaii News Now",
+          "u": "https://www.hawaiinewsnow.com/2027/01/01/hawaiian-volcano-observatory-scientist-in-charge-ken-hon-steps-down/",
+          "d": "Jan 1, 2027",
+          "s": "Ken Hon is leaving his post as scientist-in-charge of the Hawaiian Volcano Observatory, which he took up after returning from retirement in 2021.\n\nHis team tracked nine eruptions at Kilauea and Mauna Loa in that time, and the USGS expects episode 60 of the current eruption in the coming weeks.",
           "r": "Hawaii, the last stop"
         },
         {
@@ -909,14 +934,6 @@ window.WORLD_NEWS = {
           "r": "Hawaii, the last stop"
         },
         {
-          "t": "Protesters gather at Hawaii State Capitol after US strike on Cuba",
-          "h": "Hawaii News Now",
-          "u": "https://www.hawaiinewsnow.com/2026/12/31/protesters-gather-hawaii-state-capitol-after-us-strike-cuba/",
-          "d": "Dec 30, 2026",
-          "s": "Nearly 100 people gathered at the Hawaii State Capitol just before sundown on Wednesday to protest the US attack on Cuba that took place two days earlier.\n\nTrump said the strike targeted Cuba’s offensive drone and missile programme, while Cuban President Díaz-Canel condemned it as unjustified. Hawaii protesters renewed calls for no new wars.",
-          "r": "Hawaii, the last stop"
-        },
-        {
           "t": "First Alert Forecast: Red Flag Warning posted for parts of Maui and the Big Island",
           "h": "Hawaii News Now",
           "u": "https://www.hawaiinewsnow.com/2026/12/31/first-alert-forecast-red-flag-warning-posted-parts-maui-big-island/",
@@ -925,27 +942,11 @@ window.WORLD_NEWS = {
           "r": "Hawaii, the last stop"
         },
         {
-          "t": "Maui travelers told to arrive early due to airport screening delays",
-          "h": "Hawaii News Now",
-          "u": "https://www.hawaiinewsnow.com/2026/12/31/maui-travelers-told-arrive-early-due-airport-screening-delays/",
-          "d": "Dec 30, 2026",
-          "s": "Travelers leaving Kahului Airport on Wednesday were told to arrive early because a screening machine was down and security lines were longer than usual.\n\nAbout 13,000 passengers were expected. Officials recommended arriving two hours before interisland flights and two and a half hours before transpacific ones.",
-          "r": "Hawaii, the last stop"
-        },
-        {
           "t": "A challenging year for Hawaii restaurants, with nearly 70 closing this year",
           "h": "Hawaii News Now",
           "u": "https://hawaiinewsnow.com/2026/12/31/challenging-year-hawaii-restaurants-with-nearly-70-closing-this-year",
           "d": "Dec 30, 2026",
           "s": "Nearly 70 Hawaii restaurants shut down in 2026, according to the Hawaii Restaurant Association, which blames rising costs for food, fuel and insurance.\n\nChinatown’s Proof Social Club is closing after one last party on New Year’s Eve.",
-          "r": "Hawaii, the last stop"
-        },
-        {
-          "t": "Episode 59 of Kilauea’s summit eruption ends after two hours",
-          "h": "Hawaii News Now",
-          "u": "https://www.hawaiinewsnow.com/2026/12/28/episode-59-kilaueas-summit-eruption-ends-after-two-hours/",
-          "d": "Dec 28, 2026",
-          "s": "Episode 59 of the ongoing Kīlauea summit eruption lasted only about two hours on Monday morning, with lava fountains peaking near 650 feet. It set the highest peak effusion rate of the two-year eruption and covered 60 to 70 percent of the crater floor.\n\nIt was the first lava eruption from the southwest vent in Halemaʻumaʻu since episode 43 in March, and tephra fell on parts of Highway 11.",
           "r": "Hawaii, the last stop"
         }
       ]

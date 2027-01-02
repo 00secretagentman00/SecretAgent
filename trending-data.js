@@ -1,7 +1,7 @@
 window.TRENDING = {
  "asOf": "Jan 2, 2027",
- "updated": "2027-01-02T15:34:56Z",
- "note": "Hourly refresh checked Google Trends Trending Now, Virlo (TikTok/Instagram scan), X year-in-review coverage and news; confirmed the Rose Parade is set for Jan 2 at 8 a.m., added Golden Globes and Google Trends items; no individual X, Facebook or Threads posts were verified.",
+ "updated": "2027-01-02T16:34:44Z",
+ "note": "Hourly refresh checked Google Trends Trending Now, Virlo (TikTok/Instagram scan), X year-in-review coverage, Rose Parade and Cuba news; no individual X, Facebook or Threads posts were verified.",
  "topics": [
   {
    "t": "US strikes on Cuba",
@@ -167,6 +167,11 @@ window.TRENDING = {
      "t": "Harry Potter: Why was Ginny Weasley recast in Season 2?",
      "u": "https://www.tvinsider.com/1346317/harry-potter-ginny-weasley-recast-season-2-new-actress-gracie-cochrane-bonnie-hill/",
      "src": "TV Insider"
+    },
+    {
+     "t": "What was trending on December 29, 2026 (Harry Potter series debate was the most-watched topic on TikTok and Instagram)",
+     "u": "https://virlo.ai/trending/2026-12-29",
+     "src": "Virlo"
     }
    ],
    "x": []
