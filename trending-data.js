@@ -1,7 +1,7 @@
 window.TRENDING = {
  "asOf": "Jan 2, 2027",
- "updated": "2027-01-02T13:34:53Z",
- "note": "Hourly refresh checked Google Trends, X and Meta trackers and news; added Utah's Fiesta Bowl win, California's atmospheric river storm and the Harry Potter Ginny recast, other topics carry over, and no individual X, Facebook or Threads posts were verified.",
+ "updated": "2027-01-02T14:34:55Z",
+ "note": "Hourly refresh checked Google Trends, X and Meta trackers (Virlo) and news; added the Rose Parade storm postponement, other topics carry over, and no individual X, Facebook or Threads posts were verified.",
  "topics": [
   {
    "t": "US strikes on Cuba",
@@ -200,29 +200,24 @@ window.TRENDING = {
    "x": []
   },
   {
-   "t": "Times Square New Year's Eve 2027",
-   "u": "https://abc7ny.com/story/new-years-eve-nyc-times-square-tests-confetti-prepare-2027/20205027/",
+   "t": "Rose Parade postponed to Jan 2 by California storm",
+   "u": "https://www.fox5ny.com/news/rose-parade-2027-pasadena-update",
    "src": "News",
    "a": [
     {
-     "t": "Times Square gets early taste of New Year's Eve with help from Ryan Seacrest, Rita Ora",
-     "u": "https://abc7ny.com/story/new-years-eve-nyc-times-square-tests-confetti-prepare-2027/20205027/",
-     "src": "ABC7 New York"
+     "t": "Rose Parade postponed as powerful storm batters Southern California",
+     "u": "https://www.fox5ny.com/news/rose-parade-2027-pasadena-update",
+     "src": "FOX 5 New York"
     },
     {
-     "t": "Times Square unveils New Year's Eve ball for 2027",
-     "u": "https://abc7ny.com/post/times-square-unveils-new-years-eve-ball-2027/20200853/",
-     "src": "ABC7 New York"
+     "t": "Powerful California storms force historic Rose Parade postponement",
+     "u": "https://wjla.com/news/nation-world/rose-parade-faces-historic-delay-as-powerful-storms-lash-california",
+     "src": "WJLA"
     },
     {
-     "t": "Times Square ball drop New Year's Eve guide 2027",
-     "u": "https://secretnyc.co/times-square-ball-drop-new-years-eve-guide-2027/",
-     "src": "Secret NYC"
-    },
-    {
-     "t": "Annual confetti test in NYC, heightened security across India: World gears up to welcome 2027",
-     "u": "https://www.khaleejtimes.com/world/new-years-eve-2027-celebrations-security-public-safety-across-the-world",
-     "src": "Khaleej Times"
+     "t": "Rose Parade postponed amid powerful storm (Dolly Parton grand marshal)",
+     "u": "https://www.fox13news.com/news/rose-parade-2027-pasadena-update",
+     "src": "FOX 13"
     }
    ],
    "x": []
@@ -507,22 +502,6 @@ window.TRENDING = {
   },
   {
    "p": "News",
-   "h": "Secret NYC",
-   "t": "Times Square ball drop forecast: dry and chilly after the nor'easter passes",
-   "u": "https://secretnyc.co/times-square-nye-weather-forecast-2027/",
-   "r": "New York, US",
-   "topic": "Travel"
-  },
-  {
-   "p": "News",
-   "h": "ABC7 New York",
-   "t": "Confetti test in Times Square as Seacrest and Rita Ora prep for the 2027 countdown",
-   "u": "https://abc7ny.com/story/new-years-eve-nyc-times-square-tests-confetti-prepare-2027/20205027/",
-   "r": "New York, US",
-   "topic": "Travel"
-  },
-  {
-   "p": "News",
    "h": "Travel Tomorrow",
    "t": "Guide to eight ways to see in 2027, from Rio beach waves to Vienna street waltzes",
    "u": "https://traveltomorrow.com/from-beach-parties-to-midnight-waltzes-eight-ways-to-welcome-2027/",
@@ -672,6 +651,22 @@ window.TRENDING = {
    "u": "https://www.tvline.com/2251090/harry-potter-season-2-cast-dobby-tom-riddle-ginny-weasley/",
    "r": "Global",
    "topic": "Celebrity Gossip"
+  },
+  {
+   "p": "News",
+   "h": "FOX 5 New York",
+   "t": "Pasadena officials move the first-ever weather-delayed Rose Parade to a tentative Jan 2 date",
+   "u": "https://www.fox5ny.com/news/rose-parade-2027-pasadena-update",
+   "r": "California, US",
+   "topic": "Travel"
+  },
+  {
+   "p": "News",
+   "h": "WJLA",
+   "t": "Storms bring flooding, Sierra snow and evacuation warnings around Los Angeles as parade is delayed",
+   "u": "https://wjla.com/news/nation-world/rose-parade-faces-historic-delay-as-powerful-storms-lash-california",
+   "r": "California, US",
+   "topic": "Travel"
   }
  ],
  "social": {}
