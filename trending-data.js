@@ -1,7 +1,7 @@
 window.TRENDING = {
  "asOf": "Jan 2, 2027",
- "updated": "2027-01-02T07:36:00Z",
- "note": "Hourly refresh (07:36 UTC) re-checked X trend trackers, Instagram/Threads/Facebook roundups, Google Trends, Cuba news and college football coverage; no newer verifiable items surfaced, so the verified 15-topic set carries over and no individual X, Facebook or Threads posts were verified.",
+ "updated": "2027-01-02T08:34:00Z",
+ "note": "Hourly refresh re-checked X trend trackers, Instagram/Threads/Facebook roundups, Google Trends and top news; no newer verifiable items surfaced, so the verified 15-topic set carries over and no individual X, Facebook or Threads posts were verified.",
  "topics": [
   {"t":"US strikes on Cuba","u":"https://aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know","src":"News","a":[
    {"t":"US ramps up pressure on Cuba in 2026 while keeping diplomatic track open","u":"https://www.voanews.com/a/us-ramps-up-pressure-on-cuba-in-2026-while-keeping-diplomatic-track-open/8241050.html","src":"VOA"},
