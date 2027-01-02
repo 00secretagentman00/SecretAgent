@@ -1,7 +1,7 @@
 window.TRENDING = {
  "asOf": "Jan 2, 2027",
- "updated": "2027-01-02T14:34:55Z",
- "note": "Hourly refresh checked Google Trends, X and Meta trackers (Virlo) and news; added the Rose Parade storm postponement, other topics carry over, and no individual X, Facebook or Threads posts were verified.",
+ "updated": "2027-01-02T15:34:56Z",
+ "note": "Hourly refresh checked Google Trends Trending Now, Virlo (TikTok/Instagram scan), X year-in-review coverage and news; confirmed the Rose Parade is set for Jan 2 at 8 a.m., added Golden Globes and Google Trends items; no individual X, Facebook or Threads posts were verified.",
  "topics": [
   {
    "t": "US strikes on Cuba",
@@ -200,42 +200,52 @@ window.TRENDING = {
    "x": []
   },
   {
-   "t": "Rose Parade postponed to Jan 2 by California storm",
-   "u": "https://www.fox5ny.com/news/rose-parade-2027-pasadena-update",
+   "t": "Rose Parade rolls Saturday Jan 2 after first-ever postponement",
+   "u": "https://cbsnews.com/losangeles/news/postponed-rose-parade-saturday-jan-2-tournament-of-roses",
    "src": "News",
    "a": [
     {
-     "t": "Rose Parade postponed as powerful storm batters Southern California",
-     "u": "https://www.fox5ny.com/news/rose-parade-2027-pasadena-update",
-     "src": "FOX 5 New York"
+     "t": "Postponed Rose Parade will take place this Saturday, Tournament of Roses says",
+     "u": "https://cbsnews.com/losangeles/news/postponed-rose-parade-saturday-jan-2-tournament-of-roses",
+     "src": "CBS Los Angeles"
     },
     {
-     "t": "Powerful California storms force historic Rose Parade postponement",
-     "u": "https://wjla.com/news/nation-world/rose-parade-faces-historic-delay-as-powerful-storms-lash-california",
-     "src": "WJLA"
+     "t": "Rose Parade in California rescheduled for Jan. 2 after its first-ever postponement",
+     "u": "https://aa.com.tr/en/americas/rose-parade-in-california-rescheduled-for-jan-2-after-its-first-ever-postponement/4177551",
+     "src": "Anadolu Agency"
     },
     {
-     "t": "Rose Parade postponed amid powerful storm (Dolly Parton grand marshal)",
-     "u": "https://www.fox13news.com/news/rose-parade-2027-pasadena-update",
-     "src": "FOX 13"
+     "t": "Rose Parade officially reset for Saturday amid stormy weather",
+     "u": "https://patch.com/california/pasadena-ca/rose-parade-officially-reset-saturday-amid-stormy-weather",
+     "src": "Patch"
+    },
+    {
+     "t": "Rose Parade rescheduled for Saturday: What to know",
+     "u": "https://www.foxla.com/news/rose-parade-pasadena-2027-plans-released",
+     "src": "FOX 11 Los Angeles"
     }
    ],
    "x": []
   },
   {
-   "t": "California atmospheric river brings flooding and snow",
-   "u": "https://foxweather.com/weather-news/atmospheric-river-bombards-california-dangerous-flash-flooding-blizzard-conditions",
-   "src": "News",
+   "t": "Golden Globes 2027: The Odyssey leads nominations ahead of Jan 10 show",
+   "u": "https://trends.google.com/trending?geo=world&hl=en-US",
+   "src": "Google Trends",
    "a": [
     {
-     "t": "Intense atmospheric river slams California with flash flooding, feet of snow and blizzard conditions",
-     "u": "https://foxweather.com/weather-news/atmospheric-river-bombards-california-dangerous-flash-flooding-blizzard-conditions",
-     "src": "FOX Weather"
+     "t": "2027 Golden Globes: Every nominee in film, television and podcast",
+     "u": "https://abc7.com/story/2027-golden-globes-every-nominee-film-television-podcast/20127867/",
+     "src": "ABC7"
     },
     {
-     "t": "California will ring in the New Year with heavy rain and snow",
-     "u": "https://www.kuow.org/npr-news/2026-12-30/california-will-ring-in-the-new-year-with-heavy-rain-and-snow",
-     "src": "NPR via KUOW"
+     "t": "Golden Globe 2027 nominations: The Odyssey leads with nine nods",
+     "u": "https://www.deseret.com/entertainment/2026/12/07/golden-globe-2027-nominations",
+     "src": "Deseret News"
+    },
+    {
+     "t": "Golden Globes 2027: See the full list of nominations",
+     "u": "https://tvline.com/2337616/golden-globe-nominations-2027-nominees-full-list",
+     "src": "TVLine"
     }
    ],
    "x": []
@@ -622,14 +632,6 @@ window.TRENDING = {
   },
   {
    "p": "News",
-   "h": "Jamaica Observer (AFP)",
-   "t": "Havana rings in 2027 with anti-aircraft guns in place and residents on edge after the strike",
-   "u": "https://www.jamaicaobserver.com/2026/12/31/nervous-us-strikes-cubans-celebrate-new-year-guns-cakes/",
-   "r": "Cuba / Jamaica",
-   "topic": "Military & World"
-  },
-  {
-   "p": "News",
    "h": "Salt Lake Tribune",
    "t": "Utah wins its first playoff game, beating Miami in the second half to stay unbeaten",
    "u": "https://sltrib.com/sports/utah-utes/2026/12/30/utah-beats-miami-fiesta-bowl",
@@ -653,18 +655,26 @@ window.TRENDING = {
    "topic": "Celebrity Gossip"
   },
   {
-   "p": "News",
-   "h": "FOX 5 New York",
-   "t": "Pasadena officials move the first-ever weather-delayed Rose Parade to a tentative Jan 2 date",
-   "u": "https://www.fox5ny.com/news/rose-parade-2027-pasadena-update",
-   "r": "California, US",
-   "topic": "Travel"
+   "p": "Trend",
+   "h": "Google Trends",
+   "t": "Trending Now lists golden globe nominations 2027 among worldwide rising searches in the past day",
+   "u": "https://trends.google.com/trending?geo=world&hl=en-US",
+   "r": "Global",
+   "topic": "Celebrity Gossip"
+  },
+  {
+   "p": "Trend",
+   "h": "Virlo",
+   "t": "A TikTok format asking 'what's your wish for 2027?' with money and luxury clips was flagged as a fresh trend",
+   "u": "https://virlo.ai/trends/whats-your-wish-for-2027",
+   "r": "Global",
+   "topic": "Celebrity Gossip"
   },
   {
    "p": "News",
-   "h": "WJLA",
-   "t": "Storms bring flooding, Sierra snow and evacuation warnings around Los Angeles as parade is delayed",
-   "u": "https://wjla.com/news/nation-world/rose-parade-faces-historic-delay-as-powerful-storms-lash-california",
+   "h": "CBS Los Angeles",
+   "t": "Organizers confirm the weather-delayed Rose Parade steps off Saturday at 8 a.m.; Rose Bowl kept its Friday slot",
+   "u": "https://cbsnews.com/losangeles/news/postponed-rose-parade-saturday-jan-2-tournament-of-roses",
    "r": "California, US",
    "topic": "Travel"
   }
