@@ -149,8 +149,8 @@
     var MR = M.filter(function (x) { return x && x[0] && (x[1] || x[3]); }), grp = function (t) { return MR.filter(function (x) { return x[5] === t; }); }, rest = MR.filter(function (x) { return x[1] && ['c', 'g', 'l', 't', 'm', 'u'].indexOf(x[5]) < 0; });
     var rows = rest.filter(function (x) { return !/yield|crude|\boil\b|gold|treasury|bond/i.test(String(x[0])); }).map(function (x) { return [x[0], x[1], x[2] || '', x[3] || '', x[4] || '', x[5] || '', x[6] || []]; }), cryptoR = grp('c'), gainR = grp('g'), loseR = grp('l'), topR = grp('t'), midR = grp('m'), uniR = grp('u');
     var st = (N.stories || []).slice();
-    /* Follow the sun: Pacific first, west around the globe, ending on the US East Coast */
-    function sunKey(x) { var g = x && x.geo, lon = g && +g[1]; if (g == null || !isFinite(lon)) { return 999; } if (lon <= -115) { return (-115 - lon) % 360 + 0.001; } if (lon < -78) { return 280 + (lon + 115) * 0.5; } if (lon < -60) { return 300 + (-60 - lon) * 0.1; } return (-115 - lon + 360) % 360; }
+    /* Story order (owner, Jan 2 2027): Asia-Pacific first (NZ, Australia, Japan, China, India), then Europe, the Middle East, Africa, and the Americas last (West Coast to East Coast) */
+    function sunKey(x) { var g = x && x.geo, la = g && +g[0], lon = g && +g[1]; if (g == null || !isFinite(lon) || !isFinite(la)) { return 999; } if (lon <= -170) { lon += 360; } if (lon >= 60) { return 200 - lon; } if (lon < -30) { return 600 + (lon + 170) * 0.5; } if (la >= 35 && lon <= 45) { return 300 + (45 - lon) * 0.1; } if (lon >= 34 && la >= 12) { return 400 + (65 - lon) * 0.1; } return 500 + (52 - lon) * 0.1; }
     st.sort(function (a, b) { return sunKey(a) - sunKey(b); });
     var ORDER = ['Travel', 'Science & Technology', 'Military & World', 'Finance', 'Celebrity Gossip'], NAME = { 'Travel': 'Travel', 'Science & Technology': 'Science & Technology', 'Military & World': 'Military &amp; World', 'Finance': 'Finance', 'Celebrity Gossip': 'Celebrity' };
     var groups = ORDER.map(function (t) { return [t, st.filter(function (s) { return s.topic === t; })]; });
