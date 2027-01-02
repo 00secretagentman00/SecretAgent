@@ -229,7 +229,7 @@
     if (tk) {
       tk.addEventListener('click', function (e) {
         if (e.metaKey || e.ctrlKey || e.shiftKey || e.button > 0) { return; }
-        e.preventDefault(); var go = function () { try { sessionStorage.setItem('fbzoom', '1'); } catch (x) { } location.hash = '#flight-book'; };
+        e.preventDefault(); var go = function () { try { sessionStorage.setItem('fbzoom', '1'); } catch (x) { } SAM.loc.hash = '#flight-book'; };
         if (matchMedia('(prefers-reduced-motion:reduce)').matches) { go(); return; }
         var box = dsk.parentNode; box.classList.add('dk-zooming'); dsk.style.transformOrigin = (634 / 1210 * 100).toFixed(1) + '% ' + (250 / 760 * 100).toFixed(1) + '%';
         void dsk.getBoundingClientRect(); dsk.classList.add('dk-zoom'); setTimeout(go, 900);
@@ -263,9 +263,9 @@
       }
       if (k === 'soldier') {
         g.classList.remove('swim');
-        if (dist(p, { x: pos.boat.x, y: pos.boat.y - 8 }) < 52) { pos[k] = { x: pos.boat.x - 4, y: pos.boat.y - 20 }; place(g); g.classList.add('boarded'); replay(items.boat, 'go'); T(function () { location.hash = '#submarine'; }, 1400); return; }
+        if (dist(p, { x: pos.boat.x, y: pos.boat.y - 8 }) < 52) { pos[k] = { x: pos.boat.x - 4, y: pos.boat.y - 20 }; place(g); g.classList.add('boarded'); replay(items.boat, 'go'); T(function () { SAM.loc.hash = '#submarine'; }, 1400); return; }
         if (inOcean(p)) { pos[k] = { x: Math.max(OCEAN.x0 + 30, Math.min(OCEAN.x1 - 30, p.x)), y: 436 }; last[k] = { x: pos[k].x, y: pos[k].y }; place(g); g.classList.add('swim'); if (ag.dataset.s === 'eating') { saveAgent(); } return; }
-        if (!items.globe.classList.contains('docked') && dist(p, pos.globe) < 58) { pos[k] = { x: pos.globe.x + 6, y: pos.globe.y - 36 }; place(g); g.classList.add('boarded'); T(function () { location.hash = '#trench'; }, 1100); return; }
+        if (!items.globe.classList.contains('docked') && dist(p, pos.globe) < 58) { pos[k] = { x: pos.globe.x + 6, y: pos.globe.y - 36 }; place(g); g.classList.add('boarded'); T(function () { SAM.loc.hash = '#trench'; }, 1100); return; }
       }
       if (inOcean(p)) { return reject(g); }
       last[k] = { x: p.x, y: p.y };
@@ -437,8 +437,8 @@
         var b = pos.boat, pl = pos.plane, bAt = { x: b.x, y: b.y - 10 }, pp = ev && ev.clientX != null ? pt(ev) : agPos, gp = pos.globe;
         svg.classList.remove('inplane', 'inboat');
         if (dist(agPos, HOLE) < 64) { sinkHole(); }
-        else if (dist(agPos, bAt) < 56) { ag.dataset.s = 'aboard'; svg.classList.add('inboat'); replay(items.boat, 'go'); T(function () { if (svg.classList.contains('inboat')) { location.hash = '#pirates'; } }, 1400); }
-        else if (!items.plane.classList.contains('docked') && dist(agPos, pl) < 50) { ag.dataset.s = 'aboard'; svg.classList.add('inplane'); T(function () { if (svg.classList.contains('inplane')) { location.hash = '#skystrike'; } }, 1300); }
+        else if (dist(agPos, bAt) < 56) { ag.dataset.s = 'aboard'; svg.classList.add('inboat'); replay(items.boat, 'go'); T(function () { if (svg.classList.contains('inboat')) { SAM.loc.hash = '#pirates'; } }, 1400); }
+        else if (!items.plane.classList.contains('docked') && dist(agPos, pl) < 50) { ag.dataset.s = 'aboard'; svg.classList.add('inplane'); T(function () { if (svg.classList.contains('inplane')) { SAM.loc.hash = '#skystrike'; } }, 1300); }
         else if (!items.globe.classList.contains('docked') && dist(pp, gp) < 40) { onGlobe(ev, pp, gp); }
         else if (inOcean(agPos) || inOcean(pp)) { feedFish(pp); }
         else { ag.dataset.s = 'placed'; }

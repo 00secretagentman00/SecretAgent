@@ -143,7 +143,7 @@
     }, 1300);
   }
   document.addEventListener('click', function (e) { var qz = e.target.closest && e.target.closest('.sm-quiz'); if (qz) { return; } var l = e.target.closest && e.target.closest('.sm-lever'); if (l) { e.preventDefault(); spin(l.closest('.sm-m')); } });
-  window.addEventListener('hashchange', function () { busy = false; if (pend && location.hash === '#book-now') { setTimeout(arrive, 350); } });
+  window.addEventListener('hashchange', function () { busy = false; if (pend && SAM.loc.hash === '#book-now') { setTimeout(arrive, 350); } });
 
   /* the lobby slot machine: a standing casino cabinet with a lit marquee, a coin tray and a side lever */
   var CAB_CSS = '.lb-slotw{position:absolute;z-index:4;left:86%;bottom:2%;width:190px;transform-origin:50% 100%;line-height:normal}' +

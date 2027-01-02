@@ -277,16 +277,16 @@
   function mount(k, el) {
     if (k !== 'home') { return; }
     startSpin(el); startOrbit(el);
-    el.querySelectorAll('[data-enter]').forEach(function (b) { b.addEventListener('click', function () { b.classList.add('go'); setTimeout(function () { location.hash = b.getAttribute('data-to') || '#shop'; }, 650); }); });
+    el.querySelectorAll('[data-enter]').forEach(function (b) { b.addEventListener('click', function () { b.classList.add('go'); setTimeout(function () { SAM.loc.hash = b.getAttribute('data-to') || '#shop'; }, 650); }); });
     var r = el.querySelector('[data-replay]'); if (r) { r.addEventListener('click', function () { play(); }); }
   }
   function play(cb, fin) { if (root.LandingIntro) { root.LandingIntro.intro({ done: cb, final: !!fin }); } }
-  function toLanding() { if (location.hash === '#landing') { try { history.replaceState(null, '', '#lobby'); } catch (e) { } } play(null, true); }
-  window.addEventListener('hashchange', function () { if (location.hash === '#landing') { toLanding(); } });
+  function toLanding() { if (SAM.loc.hash === '#landing') { try { SAM.loc.replace('#lobby'); } catch (e) { } } play(null, true); }
+  window.addEventListener('hashchange', function () { if (SAM.loc.hash === '#landing') { toLanding(); } });
   document.addEventListener('click', function (e) { var a = e.target.closest && e.target.closest('[data-landing]'); if (a) { e.preventDefault(); toLanding(); } });
   function maybeIntro() {
     try {
-      var h = location.hash; if (h && h !== '#home') { return; }
+      var h = SAM.loc.hash; if (h && h !== '#home') { return; }
       if (matchMedia('(prefers-reduced-motion:reduce)').matches) { play(null, true); return; }
     } catch (e) { return; }
     play();

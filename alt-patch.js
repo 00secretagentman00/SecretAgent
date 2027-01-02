@@ -26,7 +26,7 @@
     var a = document.createElement('a'); a.className = 'tab tab-srch'; a.href = '#search'; a.setAttribute('aria-label', 'Search the site'); a.title = 'Search the site';
     a.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path d="M15 15l6 6"/></svg>';
     news.insertAdjacentElement('afterend', a);
-    function cur() { a.removeAttribute('aria-current'); if (/^#search/.test(location.hash)) { a.setAttribute('aria-current', 'page'); } }
+    function cur() { a.removeAttribute('aria-current'); if (/^#search/.test(SAM.loc.hash)) { a.setAttribute('aria-current', 'page'); } }
     window.addEventListener('hashchange', cur); cur();
   }
   glass(); document.addEventListener('DOMContentLoaded', glass); setTimeout(glass, 600);
@@ -35,14 +35,14 @@
   var held = {};
   function typing(e) { var t = e.target; return t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.isContentEditable); }
   function keysFor(isA) {
-    var r = (location.hash || '').replace(/^#(cab-)?/, '').split(/[?\/]/)[0];
+    var r = (SAM.loc.hash || '').replace(/^#(cab-)?/, '').split(/[?\/]/)[0];
     var AB = { skystrike: [[' '], ['m']], pirates: [[' '], ['m']], submarine: [[' '], ['m']], wonders: [[' '], ['ArrowDown']], airportdash: [[' '], ['ArrowUp']], photofinish: [['w'], ['s']], campaign: [['Enter'], ['Escape']], cockpit: [['Enter'], ['Escape']] };
     var m = AB[r] || [[], []]; return (isA ? ['z', 'GamepadA'] : ['x', 'GamepadB']).concat(isA ? m[0] : m[1]);
   }
   function send(type, k) { document.dispatchEvent(new KeyboardEvent(type, { key: k, code: k === ' ' ? 'Space' : (k.length > 1 ? k : 'Key' + k.toUpperCase()), bubbles: true })); }
   document.addEventListener('keydown', function (e) {
     if ((e.key !== '1' && e.key !== '2') || e.ctrlKey || e.metaKey || e.altKey || typing(e) || !e.isTrusted) { return; }
-    if (/^#games/.test(location.hash) && root.Arcade && root.Arcade._d && document.querySelector('.ac')) { e.preventDefault(); if (!e.repeat) { if (e.key === '2' && root.Arcade._d.mode() === 'games') { root.Arcade._d.back(); } else { root.Arcade._d.play(); } } return; }
+    if (/^#games/.test(SAM.loc.hash) && root.Arcade && root.Arcade._d && document.querySelector('.ac')) { e.preventDefault(); if (!e.repeat) { if (e.key === '2' && root.Arcade._d.mode() === 'games') { root.Arcade._d.back(); } else { root.Arcade._d.play(); } } return; }
     if (!document.querySelector('.cb')) { return; }
     var a = e.key === '1'; e.preventDefault(); if (held[e.key]) { return; }
     var ks = keysFor(a); held[e.key] = ks; var btn = document.querySelector('.cb-bt.' + (a ? 'a' : 'b')); if (btn) { btn.classList.add('down'); }

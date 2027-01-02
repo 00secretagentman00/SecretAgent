@@ -72,7 +72,7 @@
   /* ONE A/B scheme for every game: A (red) = main action, hold it; B (yellow) = second action. Every game hears A as z + GamepadA and B as x + GamepadB.
      Older games that only know their own keys also get those keys, so the deck buttons work the same everywhere. */
   var ABMAP={skystrike:[[' '],['m']],pirates:[[' '],['m']],submarine:[[' '],['m']],wonders:[[' '],['ArrowDown']],airportdash:[[' '],['ArrowUp']],photofinish:[['w'],['s']],campaign:[['Enter'],['Escape']],cockpit:[['Enter'],['Escape']]};
-  function keysFor(isA){var r=(location.hash||'').replace(/^#(cab-)?/,'').split(/[?\/]/)[0],m=ABMAP[r]||[[],[]],base=isA?['z','GamepadA']:['x','GamepadB'];return base.concat(isA?m[0]:m[1]);}
+  function keysFor(isA){var r=(SAM.loc.hash||'').replace(/^#(cab-)?/,'').split(/[?\/]/)[0],m=ABMAP[r]||[[],[]],base=isA?['z','GamepadA']:['x','GamepadB'];return base.concat(isA?m[0]:m[1]);}
   (function(){var held=null;function send(type,k){document.dispatchEvent(new KeyboardEvent(type,{key:k,code:k===' '?'Space':k.length>1?k:'Key'+k.toUpperCase(),bubbles:true}));}
     document.addEventListener('pointerdown',function(e){var b=e.target.closest&&e.target.closest('.cb-bt');if(!b||!b.closest('.cb-deck')){return;}e.preventDefault();if(held){return;}var a=b.classList.contains('a');held={b:b,k:keysFor(a)};b.classList.add('down');held.k.forEach(function(k){send('keydown',k);});});
     function rel(){if(!held){return;}held.b.classList.remove('down');held.k.forEach(function(k){send('keyup',k);});held=null;}

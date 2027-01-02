@@ -324,6 +324,6 @@
   }
   root.StormChaser = { html: html, mount: mount };
   /* if the page was opened straight on the Games list, redraw it now that this game is registered */
-  function redraw() { if (location.hash === '#games' || location.hash === '#stormchaser') { try { root.dispatchEvent(new HashChangeEvent('hashchange')); } catch (e) { } } }
+  function redraw() { if (SAM.loc.hash === '#games' || SAM.loc.hash === '#stormchaser') { try { root.dispatchEvent(new HashChangeEvent('hashchange')); } catch (e) { } } }
   if (document.readyState === 'complete') { setTimeout(redraw, 0); } else { root.addEventListener('load', function () { setTimeout(redraw, 0); }); }
 })(window);

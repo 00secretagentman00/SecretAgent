@@ -244,11 +244,11 @@
   /* ---------- QR code ---------- */
   function baseUrl() {
     var b = String(D.siteUrl || '').replace(/#.*$/, '');
-    if (!b) { try { b = String(location.href).replace(/#.*$/, ''); } catch (e) { b = ''; } }
+    if (!b) { try { b = location.origin + '/'; } catch (e) { b = ''; } }
     return b;
   }
   function listLink(items) {
-    return baseUrl() + '#list-' + items.map(function (it) { return it.id; }).join('-');
+    return baseUrl().replace(/\/?$/, '/') + 'list-' + items.map(function (it) { return it.id; }).join('-');
   }
   function drawQR(cv, text) {
     var L = window.QRCodeLib;
@@ -475,7 +475,7 @@
       state.packed = []; renderPanel(); renderSpots(); say('Suitcase emptied. All items are back in the house.');
     });
     $('#gm-finish').addEventListener('click', function () {
-      if (state.packed.length) { location.hash = '#list-' + state.packed.join('-'); }
+      if (state.packed.length) { SAM.loc.hash = '#list-' + state.packed.join('-'); }
     });
     root.querySelectorAll('.find').forEach(function (b) {
       b.addEventListener('click', function () {

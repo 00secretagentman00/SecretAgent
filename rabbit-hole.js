@@ -296,7 +296,7 @@
       fr.querySelector('.gf-badge').textContent = count + '/' + N; label();
       if (count >= N) { done = true; setDone(); T(function () { openIt(true); }, 1000); } else { tip(count + ' of ' + N + ' pictures hung. Keep going!'); }
     }
-    fr.addEventListener('click', function () { if (air) { try { sessionStorage.setItem('sam-tv', '1'); } catch (e) { } location.hash = '#rabbithole'; } else if (done) { openIt(false); } else { tip('Drag each folder’s photo onto this golden frame (' + count + ' of ' + N + ' hung).'); } });
+    fr.addEventListener('click', function () { if (air) { try { sessionStorage.setItem('sam-tv', '1'); } catch (e) { } SAM.loc.hash = '#rabbithole'; } else if (done) { openIt(false); } else { tip('Drag each folder’s photo onto this golden frame (' + count + ' of ' + N + ' hung).'); } });
     function over(x, y) { var r = fr.getBoundingClientRect(); return x > r.left - 16 && x < r.right + 16 && y > r.top - 16 && y < r.bottom + 16; }
     function mv(e) {
       if (!drag) { return; } var dx = e.clientX - drag.sx, dy = e.clientY - drag.sy;
@@ -328,7 +328,7 @@
     ov.innerHTML = '<button type="button" class="gf-x" aria-label="Close">×</button><div class="gf-stage"><button type="button" class="gf-hole" aria-label="The black doorway. Follow the rabbit to the White Rabbit bar." tabindex="-1"><span class="gf-rb">' + rabbit() + '</span></button><div class="gf-door"><span class="gf-in">' + cells + '</span></div></div><p class="gf-say" role="status" aria-live="polite">All the pictures are hung&hellip;</p><button type="button" class="btn gf-follow" hidden>Follow the rabbit</button>';
     document.body.appendChild(ov); var say = ov.querySelector('.gf-say'), rb = ov.querySelector('.gf-rb'), hole = ov.querySelector('.gf-hole'), fol = ov.querySelector('.gf-follow'), x = ov.querySelector('.gf-x');
     requestAnimationFrame(function () { ov.classList.add('on'); }); x.focus();
-    function go() { fol.hidden = true; if (window.FallFx && !rm) { ov.classList.add('dark'); say.textContent = 'Down you go…'; FallFx.run(function () { ov.remove(); try { sessionStorage.setItem('rbWake', '1'); } catch (e) { } location.hash = '#bar'; }); return; } ov.classList.add('dark'); say.textContent = 'Down you go…'; T(function () { ov.remove(); try { sessionStorage.setItem('rbWake', '1'); } catch (e) { } location.hash = '#bar'; }, 700 * k); }
+    function go() { fol.hidden = true; if (window.FallFx && !rm) { ov.classList.add('dark'); say.textContent = 'Down you go…'; FallFx.run(function () { ov.remove(); try { sessionStorage.setItem('rbWake', '1'); } catch (e) { } SAM.loc.hash = '#bar'; }); return; } ov.classList.add('dark'); say.textContent = 'Down you go…'; T(function () { ov.remove(); try { sessionStorage.setItem('rbWake', '1'); } catch (e) { } SAM.loc.hash = '#bar'; }, 700 * k); }
     function close() { ov.remove(); }
     x.addEventListener('click', close); fol.addEventListener('click', go); hole.addEventListener('click', function () { if (hole.classList.contains('ready')) { go(); } });
     ov.addEventListener('keydown', function (e) { if (e.key === 'Escape') { close(); } });
@@ -531,7 +531,7 @@
     dial.addEventListener('pointermove', function (e) { if (!dg) { return; } dg.moved = true; var a = ang(e); setKnob(near(a), a); dg.a = a; });
     function end(e) { if (!dg) { return; } var d = dg; dg = null; if (d.moved && d.a != null) { var n = near(d.a); cur === n ? setKnob(n) : tune(n); } else { setKnob(Math.max(cur, 0)); } }
     dial.addEventListener('pointerup', end); dial.addEventListener('pointercancel', end);
-    el.querySelector('[data-outbed]').addEventListener('click', function () { try { sessionStorage.setItem('sam-pent', String(Date.now())); } catch (e) { } location.hash = 'bar'; });
+    el.querySelector('[data-outbed]').addEventListener('click', function () { try { sessionStorage.setItem('sam-pent', String(Date.now())); } catch (e) { } SAM.loc.hash = 'bar'; });
     var rollGo = null;
     /* antenna: sweep it to 0, 45, 90, 135 or 180 degrees; each angle pulls in a secret signal read by an alien anchor */
     (function () {

@@ -225,7 +225,7 @@
         setTimeout(function () { wp.classList.remove('knock'); wp.classList.add('open'); wh.classList.add('show'); setTimeout(function () { wh.tabIndex = 0; if (wh.focus) { wh.focus({ preventScroll: true }); } }, 600); }, calmW ? 30 : 650); };
       wp.addEventListener('click', knock); wp.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); knock(); } });
       var fall = function () {
-        if (wh.getAttribute('data-f')) { return; } wh.setAttribute('data-f', '1'); var r = wh.getBoundingClientRect(), go = function () { try { sessionStorage.setItem('sam-tv', '1'); } catch (e) { } location.hash = 'rabbithole'; };
+        if (wh.getAttribute('data-f')) { return; } wh.setAttribute('data-f', '1'); var r = wh.getBoundingClientRect(), go = function () { try { sessionStorage.setItem('sam-tv', '1'); } catch (e) { } SAM.loc.hash = 'rabbithole'; };
         if (calmW) { setTimeout(go, 200); return; }
         var ov = document.createElement('div'); ov.className = 'wr-ov'; ov.setAttribute('aria-hidden', 'true'); ov.innerHTML = '<div class="wr-c" style="left:' + (r.left + r.width / 2) + 'px;top:' + (r.top + r.height / 2) + 'px"></div><div class="wr-t">Down the rabbit hole&hellip;</div>'; document.body.appendChild(ov);
         requestAnimationFrame(function () { requestAnimationFrame(function () { ov.classList.add('go'); }); });
@@ -238,7 +238,7 @@
       s.addEventListener('click', function (e) {
         e.preventDefault(); if (busy) { return; } busy = true; s.classList.add('hit');
         var t = s.querySelector('.lock-t'); if (t) { t.textContent = 'EXTRACT'; }
-        var svg = el.querySelector('.lineup svg'), go = function () { dropOff(function () { location.hash = 'blog'; }); };
+        var svg = el.querySelector('.lineup svg'), go = function () { dropOff(function () { SAM.loc.hash = 'blog'; }); };
         if (!svg || (window.matchMedia && matchMedia('(prefers-reduced-motion:reduce)').matches)) { setTimeout(go, 900); return; }
         extract(svg, s, go);
       });

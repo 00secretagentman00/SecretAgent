@@ -305,7 +305,7 @@
     }
     room.addEventListener('click', function (e) {
       var vo = e.target.closest('[data-vsopen]'); if (vo) { try { sessionStorage.setItem('sam-vs-open', vo.getAttribute('data-vsopen')); } catch (x) { } }
-      var it = e.target.closest('.vs-it'); if (it) { location.hash = '#item-' + it.dataset.id; return; }
+      var it = e.target.closest('.vs-it'); if (it) { SAM.loc.hash = '#item-' + it.dataset.id; return; }
       if (e.target.closest('[data-pc]') || e.target.closest('[data-askpc]')) { pcTalk(); return; }
       if (e.target.closest('[data-man]')) { chat(); return; }
       if (e.target.closest('[data-tip]')) { chat(); return; }

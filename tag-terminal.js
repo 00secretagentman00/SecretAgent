@@ -45,7 +45,7 @@
     out.innerHTML = head + body + (lines.length ? '<div>&nbsp;</div>' + lines.map(function (l) { return '<div>' + esc(l) + '</div>'; }).join('') : '');
     var cur = out.querySelector('.sel'); if (cur && cur.scrollIntoView) { cur.scrollIntoView({ block: 'nearest' }); }
   }
-  function go(it) { lines = ['LOADING ' + it.label + ' ...']; screen(); setTimeout(function () { root.location.hash = it.hash; toggle(false); }, 250); }
+  function go(it) { lines = ['LOADING ' + it.label + ' ...']; screen(); setTimeout(function () { SAM.loc.hash = it.hash; toggle(false); }, 250); }
   function run(cmd) {
     cmd = String(cmd || '').trim().toUpperCase(); lines = [];
     if (!cmd) { if (items[sel]) { return go(items[sel]); } return screen(); }

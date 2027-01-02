@@ -34,16 +34,16 @@
     setTimeout(function () {
       var to = get(); if (!to || isGame(to)) { to = '#games'; }
       busy = false; if (btn) { btn.classList.remove('out'); }
-      if (location.hash === to) { location.hash = '#home'; } else { location.hash = to; }
+      if (SAM.loc.hash === to) { SAM.loc.hash = '#home'; } else { SAM.loc.hash = to; }
     }, 280);
   }
   function sync() {
-    if (isGame(location.hash)) { build(); btn.hidden = false; }
+    if (isGame(SAM.loc.hash)) { build(); btn.hidden = false; }
     else if (btn) { btn.hidden = true; }
   }
   window.addEventListener('hashchange', function (e) {
     var old = hashOf(e.oldURL);
-    if (old && !isGame(old) && isGame(location.hash)) { set(old); }
+    if (old && !isGame(old) && isGame(SAM.loc.hash)) { set(old); }
     sync();
   });
   function boot() { sync(); }

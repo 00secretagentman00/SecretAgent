@@ -61,7 +61,7 @@
   function mount(el) {
     var r = (el || document).querySelector('[data-rs]'); if (!r || r.__m) { return; } r.__m = 1;
     var q = r.querySelector('[data-rsq]'), sel = r.querySelector('[data-rss]'), L = r.querySelector('[data-rsl]'), C = r.querySelector('[data-rsc]');
-    function go(u, ext) { if (ext) { window.open(u, '_blank', 'noopener'); } else { location.hash = u; } }
+    function go(u, ext) { if (ext) { window.open(u, '_blank', 'noopener'); } else { SAM.loc.hash = u; } }
     function run() {
       var t = toks(q.value); if (!t.length) { C.textContent = 'Ready'; return; } C.textContent = 'Searching...';
       var res = search(q.value, sel.value); C.textContent = res.length + ' file(s) found';

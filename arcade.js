@@ -61,7 +61,7 @@
   coinSync();
   document.addEventListener('click', function (e) {
     if (!Coin.held || !e.target.closest) { return; }
-    if (e.target.closest('.brand .mark') && location.hash !== '#games') { e.preventDefault(); e.stopPropagation(); location.hash = '#games'; }
+    if (e.target.closest('.brand .mark') && SAM.loc.hash !== '#games') { e.preventDefault(); e.stopPropagation(); SAM.loc.hash = '#games'; }
   }, true);
   function toast(msg) { var t = document.createElement('div'); t.className = 'coin-toast'; t.setAttribute('role', 'status'); t.textContent = msg; document.body.appendChild(t); setTimeout(function () { t.remove(); }, 4200); }
   Coin.o = function () { return '<button type="button" class="coin-o' + (Coin.held ? ' taken' : '') + '" aria-label="Gold coin hidden in the o of Shop. Pick it up."><span>o</span><span class="co-c"></span></button>'; };
@@ -149,7 +149,7 @@
     cleanup.forEach(function (f) { f(); }); cleanup = [];
     if (k === 'shop') { var cb = el.querySelector('.coin-o'); if (cb) { cb.addEventListener('click', function (e) { e.stopPropagation(); Coin.pick(cb); }); } }
     if (k !== 'games') { return; }
-    if (root.Boombox) { root.Boombox.mount(el); cleanup.push(root.Boombox.stop); } if (root.VhsBox) { root.VhsBox.mount(el); cleanup.push(function () { if (location.hash !== '#games' && root.VhsBox.reset) { root.VhsBox.reset(); } }); }
+    if (root.Boombox) { root.Boombox.mount(el); cleanup.push(root.Boombox.stop); } if (root.VhsBox) { root.VhsBox.mount(el); cleanup.push(function () { if (SAM.loc.hash !== '#games' && root.VhsBox.reset) { root.VhsBox.reset(); } }); }
     if (!document.getElementById('ac-css')) {
       var lk = document.createElement('link'); lk.rel = 'stylesheet'; lk.href = 'https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap'; document.head.appendChild(lk);
     }
@@ -198,7 +198,7 @@
       if (busy) { return; }
       if (mode === 'cats') { openCat(csel); return; }
       busy = true; sc.classList.add('flash'); cr.textContent = '';
-      var g = cur[sel]; var CABR = { flatearth: 1, ufoabduct: 1, bigfoot: 1, g7brawl: 1, airportrace: 1, paperace: 1, sundae: 1 }; setTimeout(function () { location.hash = '#' + (CABR[g.route] ? 'cab-' : '') + g.route; }, 380);
+      var g = cur[sel]; var CABR = { flatearth: 1, ufoabduct: 1, bigfoot: 1, g7brawl: 1, airportrace: 1, paperace: 1, sundae: 1 }; setTimeout(function () { SAM.loc.hash = '#' + (CABR[g.route] ? 'cab-' : '') + g.route; }, 380);
     }
     slot.addEventListener('click', function (e) {
       e.stopPropagation();
@@ -210,7 +210,7 @@
         [NEWG, NEWG2].forEach(function (ng) { LIST.push(ng); });
       }
       busy = true; openCat(CATS.length, 'tycoon'); status('COIN ACCEPTED: GLOBAL OLIGARCHY!', 'ok');
-      setTimeout(function () { location.hash = '#tycoon'; }, 1100);
+      setTimeout(function () { SAM.loc.hash = '#tycoon'; }, 1100);
     });
     var drag = null, last = 0;
     function dirOf(dx, dy) { if (Math.abs(dy) >= Math.abs(dx)) { return Math.abs(dy) > 12 ? (dy > 0 ? 1 : -1) : 0; } return Math.abs(dx) > 12 ? (dx > 0 ? 1 : -1) : 0; }
@@ -228,9 +228,9 @@
       else if (k2 === 'ArrowDown' || k2 === 'ArrowRight') { e.preventDefault(); move(1); tilt(k2 === 'ArrowRight' ? 18 : 0, k2 === 'ArrowDown' ? 18 : 0); setTimeout(function () { tilt(0, 0); }, 140); }
       else if (e.target === joy && (k2 === 'Enter' || k2 === ' ' || k2 === 'z' || k2 === 'x')) { e.preventDefault(); play(); }
     }
-    joy.addEventListener('keydown', key); function bk(e) { if ((e.key === 'Escape' || e.key === 'Backspace') && location.hash === '#games' && mode === 'games') { var t = e.target, tg = t && t.tagName; if (tg === 'INPUT' || tg === 'TEXTAREA') { return; } e.preventDefault(); goBack(); } } document.addEventListener('keydown', bk); cleanup.push(function () { document.removeEventListener('keydown', bk); });
+    joy.addEventListener('keydown', key); function bk(e) { if ((e.key === 'Escape' || e.key === 'Backspace') && SAM.loc.hash === '#games' && mode === 'games') { var t = e.target, tg = t && t.tagName; if (tg === 'INPUT' || tg === 'TEXTAREA') { return; } e.preventDefault(); goBack(); } } document.addEventListener('keydown', bk); cleanup.push(function () { document.removeEventListener('keydown', bk); });
     /* the arrow keys scroll the game list from anywhere on the page, not only when the joystick has focus */
-    function gkey(e) { if (e.defaultPrevented || e.ctrlKey || e.metaKey || e.altKey || location.hash !== '#games') { return; } var t = e.target, tg = t && t.tagName; if (tg === 'INPUT' || tg === 'TEXTAREA' || tg === 'SELECT' || (t && t.isContentEditable) || (t && t.closest && t.closest('[data-joy],[data-btn]'))) { return; } if (['ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight'].indexOf(e.key) < 0) { return; } var r = cab.getBoundingClientRect(); if (r.bottom < 0 || r.top > innerHeight) { return; } key(e); }
+    function gkey(e) { if (e.defaultPrevented || e.ctrlKey || e.metaKey || e.altKey || SAM.loc.hash !== '#games') { return; } var t = e.target, tg = t && t.tagName; if (tg === 'INPUT' || tg === 'TEXTAREA' || tg === 'SELECT' || (t && t.isContentEditable) || (t && t.closest && t.closest('[data-joy],[data-btn]'))) { return; } if (['ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight'].indexOf(e.key) < 0) { return; } var r = cab.getBoundingClientRect(); if (r.bottom < 0 || r.top > innerHeight) { return; } key(e); }
     document.addEventListener('keydown', gkey); cleanup.push(function () { document.removeEventListener('keydown', gkey); });
     cab.querySelectorAll('[data-btn]').forEach(function (b) {
       b.addEventListener('click', b.classList.contains('b') ? function () { if (mode === 'games') { goBack(); } else { play(); } } : play);

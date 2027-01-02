@@ -186,14 +186,14 @@
       var D = window.DEALS || [], L = window.LASTMIN || [], T2 = (window.Desk && Desk._d && Desk._d.t2) || function (d) { return d.total2 || (d.totalPP && d.nights ? d.totalPP * 2 : d.price) || null; };
       var pool = D.filter(function (d) { return !d.sample; }).map(function (d) { return { t: d.title, tot: T2(d), url: d.url, seen: d.seen }; }).concat(L.map(function (d) { return { t: d.title, tot: T2(d), url: d.url, seen: d.seen }; })).filter(function (x) { return x.url && x.tot; });
       pool.sort(function (a, b) { return a.tot - b.tot; }); var pick = [], used = {}; pool.forEach(function (x) { var k = x.t.split(/[,:]/)[0]; if (pick.length < 4 && !used[k]) { used[k] = 1; pick.push(x); } });
-      if (!pick.length) { line(BAR, 'The deal board is empty tonight. Ask reception, or send a request through Activate Agent and a person will hunt one down.', [{ t: 'Open Activate Agent', go: function () { location.hash = '#agent'; } }]); return; }
-      line(BAR, 'Tonight\u2019s board, cheapest first, totals for two: ' + pick.map(function (x) { return x.t + ', about $' + Math.round(x.tot).toLocaleString('en-US'); }).join('; ') + '. Tap one and it opens on our partner\u2019s co-branded page. Prices move, so confirm there.', pick.map(function (x) { return { html: esc(x.t.length > 44 ? x.t.slice(0, 42) + '\u2026' : x.t) + ' \u00b7 $' + Math.round(x.tot).toLocaleString('en-US') + ' &#8599;', href: x.url }; }).concat([{ t: 'See every deal', alt: 1, go: function () { location.hash = '#book-now'; } }, { t: 'Resort match quiz', alt: 1, go: function () { location.hash = '#hotelquiz'; } }, { t: 'Theme park quiz', alt: 1, go: function () { location.hash = '#parkquiz'; } }, { t: 'Cruise match quiz', alt: 1, go: function () { location.hash = '#cruisequiz'; } }]));
+      if (!pick.length) { line(BAR, 'The deal board is empty tonight. Ask reception, or send a request through Activate Agent and a person will hunt one down.', [{ t: 'Open Activate Agent', go: function () { SAM.loc.hash = '#agent'; } }]); return; }
+      line(BAR, 'Tonight\u2019s board, cheapest first, totals for two: ' + pick.map(function (x) { return x.t + ', about $' + Math.round(x.tot).toLocaleString('en-US'); }).join('; ') + '. Tap one and it opens on our partner\u2019s co-branded page. Prices move, so confirm there.', pick.map(function (x) { return { html: esc(x.t.length > 44 ? x.t.slice(0, 42) + '\u2026' : x.t) + ' \u00b7 $' + Math.round(x.tot).toLocaleString('en-US') + ' &#8599;', href: x.url }; }).concat([{ t: 'See every deal', alt: 1, go: function () { SAM.loc.hash = '#book-now'; } }, { t: 'Resort match quiz', alt: 1, go: function () { SAM.loc.hash = '#hotelquiz'; } }, { t: 'Theme park quiz', alt: 1, go: function () { SAM.loc.hash = '#parkquiz'; } }, { t: 'Cruise match quiz', alt: 1, go: function () { SAM.loc.hash = '#cruisequiz'; } }]));
     }
     function intro() { spoke = true; line(BAR, 'Welcome in. Pull up a stool. Guests leave their field journals at the end of the bar, and I read them between orders.', [{ t: 'Sit down', go: j1 }, { t: 'What is in the paper?', alt: 1, go: paper }, { t: 'Any travel deals tonight?', alt: 1, go: dealsTalk }, { t: 'Buy anything lately?', alt: 1, go: buyLately }, { t: 'Leave a tip', alt: 1, go: tipAsk }]); }
     var buyIx = 0;
     function shopItems() { var D = window.TRAVEL_SITE_DATA || {}, out = []; (D.shop || []).forEach(function (sec) { (sec.products || []).forEach(function (pr) { if (pr && pr.name && pr.url) { out.push(pr); } }); }); return out; }
     function buyLately() {
-      var L = shopItems(); if (!L.length) { line(BAR, 'Not tonight, but the Shop has been tempting me. Go have a look around.', [{ t: 'Take me to the Shop', go: function () { location.hash = 'shop'; } }, { t: 'Back to the bar', alt: 1, go: intro }]); return; }
+      var L = shopItems(); if (!L.length) { line(BAR, 'Not tonight, but the Shop has been tempting me. Go have a look around.', [{ t: 'Take me to the Shop', go: function () { SAM.loc.hash = 'shop'; } }, { t: 'Back to the bar', alt: 1, go: intro }]); return; }
       var pr = L[buyIx % L.length]; buyIx++;
       var d = String(pr.desc || '').split(/(?<=[.!?])\s+/)[0] || '';
       line(BAR, 'Funny you ask. I just picked up ' + pr.name + (pr.price ? ', ' + String(pr.price).toLowerCase() : '') + '. ' + d, [{ html: 'See it on ' + esc(pr.retailer || 'the retailer') + ' &#8599;', href: pr.url }, { t: 'What else?', alt: 1, go: buyLately }, { t: 'What else is in the Shop?', alt: 1, go: shopTalk }, { t: 'Back to the bar', alt: 1, go: intro }]);
@@ -622,10 +622,10 @@
         });
         function arrive() {
           el.classList.remove('ride'); ding(); msg.textContent = 'Lobby.'; it.classList.remove('shut'); it.classList.add('lob');
-          setTimeout(function () { dead = 1; cancelAnimationFrame(raf); location.hash = 'lobby'; ov.style.transition = 'opacity .7s'; ov.style.opacity = 0; setTimeout(function () { ov.remove(); waking = false; }, 800); }, 1500 * q);
+          setTimeout(function () { dead = 1; cancelAnimationFrame(raf); SAM.loc.hash = 'lobby'; ov.style.transition = 'opacity .7s'; ov.style.opacity = 0; setTimeout(function () { ov.remove(); waking = false; }, 800); }, 1500 * q);
         }
       }
-      function toLobby() { if (dead || SEQ) { return; } dead = 1; cancelAnimationFrame(raf); closePn(); location.hash = 'lobby'; ov.style.transition = 'opacity .6s'; ov.style.opacity = 0; setTimeout(function () { ov.remove(); waking = false; }, 700); }
+      function toLobby() { if (dead || SEQ) { return; } dead = 1; cancelAnimationFrame(raf); closePn(); SAM.loc.hash = 'lobby'; ov.style.transition = 'opacity .6s'; ov.style.opacity = 0; setTimeout(function () { ov.remove(); waking = false; }, 700); }
       function bedSeq() {
         if (SEQ) { return; } closePn(); SEQ = 1; cv.style.transition = ''; btn.disabled = true; var lines = ['Don’t fall asleep.'], k = 0, sp = calm ? 400 : 2700;
         function step() {
@@ -738,7 +738,7 @@
     }
     function penthouse() {
       var ov = document.createElement('div'); ov.className = 'rb-ov'; document.body.appendChild(ov); waking = true;
-      spookyRoom(ov, function () { try { sessionStorage.setItem('sam-tv', '1'); } catch (e) { } location.hash = 'rabbithole'; ov.style.transition = 'opacity .8s'; ov.style.opacity = 0; setTimeout(function () { ov.remove(); waking = false; }, 900); });
+      spookyRoom(ov, function () { try { sessionStorage.setItem('sam-tv', '1'); } catch (e) { } SAM.loc.hash = 'rabbithole'; ov.style.transition = 'opacity .8s'; ov.style.opacity = 0; setTimeout(function () { ov.remove(); waking = false; }, 900); });
     }
     function wake() {
       var ov = document.createElement('div'); ov.className = 'rb-ov'; ov.setAttribute('aria-hidden', 'true'); ov.innerHTML = '<div class="rb-term" data-term></div><div class="rb-lid rb-lt"></div><div class="rb-lid rb-lb"></div><button type="button" class="rb-skip">Skip</button>'; document.body.appendChild(ov);
@@ -746,7 +746,7 @@
       function chime(f, v, d) { try { ctx = ctx || new (window.AudioContext || window.webkitAudioContext)(); var o = ctx.createOscillator(), g = ctx.createGain(); o.type = 'triangle'; o.frequency.value = f; g.gain.value = 0; o.connect(g); g.connect(ctx.destination); var t = ctx.currentTime; g.gain.linearRampToValueAtTime(v, t + .01); g.gain.exponentialRampToValueAtTime(.0001, t + (d || .5)); o.start(t); o.stop(t + (d || .5) + .05); } catch (e) { } }
       function toTV() {
         if (done) { return; } done = true; ov.classList.add('quick', 'shut');
-        setTimeout(function () { term.classList.remove('on'); ov.classList.remove('shut'); ov.querySelector('.rb-skip').remove(); spookyRoom(ov, function () { try { sessionStorage.setItem('sam-tv', '1'); } catch (e) { } location.hash = 'rabbithole'; ov.style.transition = 'opacity .8s'; ov.style.opacity = 0; setTimeout(function () { ov.remove(); waking = false; }, 900); }); }, calm ? 30 : 600);
+        setTimeout(function () { term.classList.remove('on'); ov.classList.remove('shut'); ov.querySelector('.rb-skip').remove(); spookyRoom(ov, function () { try { sessionStorage.setItem('sam-tv', '1'); } catch (e) { } SAM.loc.hash = 'rabbithole'; ov.style.transition = 'opacity .8s'; ov.style.opacity = 0; setTimeout(function () { ov.remove(); waking = false; }, 900); }); }, calm ? 30 : 600);
       }
       ov.querySelector('.rb-skip').addEventListener('click', toTV);
       var lines = ['Signal received.', 'Field desk online.', 'Extraction from rabbit hole complete.'];
@@ -784,7 +784,7 @@
       if (an || waking) { return; } var C = window.Coin;
       if (C && C.held) {
         C.held = false; C.credit = false; document.documentElement.classList.remove('has-coin'); try { sessionStorage.setItem('sam-coin', ''); } catch (e) { } jarCoin = { t: 0 };
-        clearInterval(typing); talking = false; ch.innerHTML = ''; showCard(null); inConv = true; showB(true); who.textContent = BAR; say.textContent = 'You drop the gold coin in the tip jar. It clinks. The bartender grins and tosses you an apron: "Shift starts now. Four bars, thirsty guests."'; T(function () { location.hash = 'barkeep'; }, calm ? 200 : 1900);
+        clearInterval(typing); talking = false; ch.innerHTML = ''; showCard(null); inConv = true; showB(true); who.textContent = BAR; say.textContent = 'You drop the gold coin in the tip jar. It clinks. The bartender grins and tosses you an apron: "Shift starts now. Four bars, thirsty guests."'; T(function () { SAM.loc.hash = 'barkeep'; }, calm ? 200 : 1900);
       } else { line(BAR, 'Are you liking the site? Leave a tip to let us know. And if you ever find a gold coin hidden in the Shop, bring it back and drop it in the jar for a bartending shift.', [tipChoice()], null, 0); }
     }
     function addLiquid(l, dv) { glass.vol = Math.min(CAP, glass.vol + dv); for (var i = 0; i < 3; i++) { glass.ab[i] += l.ab[i] * dv; } glass.last = l; glass.ripple = 1; }
@@ -966,7 +966,7 @@
     cv.addEventListener('pointerdown', function (e) {
       var p = pt(e), h = hit(p); mouse = p; if (!h) { return; } e.preventDefault();
       if (h[0] === 'b' && h !== 'bar') { var b = B[+h.slice(1)]; drag = { b: b, px: b.x, py: b.y, ox: p.x - b.x, oy: p.y - b.y }; try { cv.setPointerCapture(e.pointerId); } catch (x) { } cv.style.cursor = 'grabbing'; }
-      else if (h === 'sign') { location.hash = '#lobby'; } else if (h === 'news') { paper(); } else if (h === 'jar') { tipJar(); } else if (h === 'paint') { rabbit(); } else if (h === 'bar' && !inConv) { intro(); }
+      else if (h === 'sign') { SAM.loc.hash = '#lobby'; } else if (h === 'news') { paper(); } else if (h === 'jar') { tipJar(); } else if (h === 'paint') { rabbit(); } else if (h === 'bar' && !inConv) { intro(); }
     });
     function up() { if (drag) { drag = null; cv.style.cursor = 'default'; } }
     cv.addEventListener('pointerup', up); cv.addEventListener('pointercancel', up); cv.addEventListener('pointerleave', function () { hover = ''; });

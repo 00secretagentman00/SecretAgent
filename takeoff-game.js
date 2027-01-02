@@ -282,14 +282,14 @@
       say(played ? 'Flight level 100. Welcome to Contact us.' : 'Taking you to Contact us.', false, 'Co-pilot');
       white.style.transition = 'opacity ' + (played ? 0.5 : 0.25) + 's'; white.style.opacity = 1;
       setTimeout(function () {
-        location.hash = '#agent'; window.scrollTo(0, 0);
+        SAM.loc.hash = '#agent'; window.scrollTo(0, 0);
         document.body.style.overflow = prevOverflow;
         setTimeout(function () { ov.classList.remove('on'); white.style.transition = 'opacity .6s'; white.style.opacity = 0; setTimeout(close, 450); }, 120);
       }, played ? 550 : 300);
     }
     function returnDesk() {
       if (S.done) { return; } S.done = 1; ov.classList.remove('on');
-      if (host || !/^#flights/.test(location.hash)) { location.hash = opts.back || '#flights'; }
+      if (host || !/^#flights/.test(SAM.loc.hash)) { SAM.loc.hash = opts.back || '#flights'; }
       setTimeout(close, 380);
     }
     function close() {
@@ -632,7 +632,7 @@
   }
   /* the game is played inside the arcade cabinet (#cockpit): go() sets where Return goes, cabMount() starts it in the cabinet screen */
   var NEXT = null;
-  function go(o) { NEXT = o || {}; if (location.hash === '#cockpit') { location.hash = ''; } location.hash = '#cockpit'; }
+  function go(o) { NEXT = o || {}; if (SAM.loc.hash === '#cockpit') { SAM.loc.hash = ''; } SAM.loc.hash = '#cockpit'; }
   function cabHTML() { return '<section class="ck" data-ck aria-label="Cockpit flight game" style="position:absolute;inset:0"></section>'; }
   function cabMount(el) { var h = el.querySelector('[data-ck]'); if (!h) { return; } var n = NEXT || {}; NEXT = null; open({ intro: false, host: h, back: n.back || '#games' }); }
   (root.EXTRA_GAMES = root.EXTRA_GAMES || []).push({ title: 'Cockpit Flight', route: 'cockpit', icon: '<svg viewBox="0 0 24 24" width="56" height="56" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 2l2 7 8 4v2l-8-1.5-.5 5.5 2.5 2v1L12 21l-4 1v-1l2.5-2-.5-5.5L2 15v-2l8-4z"/></svg>', blurb: 'Run the pre-flight checks, push the throttle, rotate at 140 knots and fly the jet to the next island.' });

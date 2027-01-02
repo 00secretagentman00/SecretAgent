@@ -183,7 +183,7 @@
   try { on = localStorage.getItem('facts-off') !== '1'; } catch (e) { }
   function topic() {
     if (document.querySelector('.tg')) { return 'flight'; } if (document.querySelector('.ad')) { return 'airport'; } if (document.querySelector('.tc')) { return 'tower'; }
-    var h = (location.hash || '').replace(/^#\/?/, '').split(/[/?]/)[0].replace(/^cab-/, ''); return ROUTE[h] || '';
+    var h = (SAM.loc.hash || '').replace(/^#\/?/, '').split(/[/?]/)[0].replace(/^cab-/, ''); return ROUTE[h] || '';
   }
   function css() {
     if (document.getElementById('ff-css')) { return; }

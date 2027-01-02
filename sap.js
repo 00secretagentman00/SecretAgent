@@ -52,7 +52,7 @@
     var live = function () { return tok === accTok && document.body.contains(sec); };
     var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion:reduce)').matches;
     var en0 = sec.querySelector('.acc-enter'); if (en0) { en0.disabled = true; }
-    var grant = function () { if (en0) { en0.disabled = false; } sec.classList.add('ok'); st.textContent = 'ACCESS GRANTED · SAP LEVEL 2'; rev.classList.remove('locked'); if (sec.dataset.auto) { setTimeout(function () { if (live()) { digitize(function () { root.__sapPass = 1; location.hash = 'sap'; }); } }, 1100); } };
+    var grant = function () { if (en0) { en0.disabled = false; } sec.classList.add('ok'); st.textContent = 'ACCESS GRANTED · SAP LEVEL 2'; rev.classList.remove('locked'); if (sec.dataset.auto) { setTimeout(function () { if (live()) { digitize(function () { root.__sapPass = 1; SAM.loc.hash = 'sap'; }); } }, 1100); } };
     sec.classList.remove('ok', 'ver'); rev.classList.add('locked'); st.textContent = 'ENTER ACCESS CODE'; bar.style.width = '0%';
     cells.forEach(function (c) { c.textContent = ''; c.className = ''; });
     if (root.__sapPass && sec.classList.contains('full')) { root.__sapPass = 0; cells.forEach(function (c) { c.textContent = '\u25cf'; }); bar.style.width = '100%'; grant(); return; }
@@ -72,7 +72,7 @@
       }
     })();
     var rp = sec.querySelector('.acc-replay'); if (rp && !rp._w) { rp._w = 1; rp.addEventListener('click', function () { runAcc(el); }); }
-    var en = sec.querySelector('.acc-enter'); if (en && !en._w) { en._w = 1; en.addEventListener('click', function () { if (!en.disabled) { digitize(function () { root.__sapPass = 1; location.hash = 'sap'; }); } }); }
+    var en = sec.querySelector('.acc-enter'); if (en && !en._w) { en._w = 1; en.addEventListener('click', function () { if (!en.disabled) { digitize(function () { root.__sapPass = 1; SAM.loc.hash = 'sap'; }); } }); }
   }
   function listHTML() {
     return '<a class="crumb" href="#shop">&larr; Back to Travel Shop</a><h1>Special Access Programs</h1><p class="sub">Clearance required. Each program is a fully planned trip: one resort, a day-by-day plan and priced missions.</p>' +
@@ -128,7 +128,7 @@
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em)) { er.textContent = 'Please type a valid email address.'; er.hidden = false; return; }
     er.hidden = true; if (!p || !root.DealRequest) { return; }
     var lines = (curCtx && curCtx.ctx && curCtx.ctx.lines) || [];
-    root.DealRequest.open({ title: 'Special Access Program: ' + p.codename + ' (' + p.caseNo + ')', place: p.resort.name, price: p.quote ? lodge(p, 'entry') : null, priceNote: p.quote ? 'sample lodging from' : '', blurb: p.nights + ' nights at ' + p.resort.name + ' with ' + p.missions.length + ' missions.', source: 'Special Access Programs', url: location.href.split('#')[0] + '#' + p.route, notes: lines.join(' | ') }, { prefill: { name: nm, reach: em, method: 'Email' } });
+    root.DealRequest.open({ title: 'Special Access Program: ' + p.codename + ' (' + p.caseNo + ')', place: p.resort.name, price: p.quote ? lodge(p, 'entry') : null, priceNote: p.quote ? 'sample lodging from' : '', blurb: p.nights + ' nights at ' + p.resort.name + ' with ' + p.missions.length + ' missions.', source: 'Special Access Programs', url: location.origin + '/' + p.route, notes: lines.join(' | ') }, { prefill: { name: nm, reach: em, method: 'Email' } });
   });
   function progHTML(route) {
     var p = P().filter(function (x) { return x.route === route; })[0]; if (!p) { return listHTML(); }
@@ -181,7 +181,7 @@
   }
   function gateHTML() { return '<a class="crumb" href="#shop">&larr; Back to Travel Shop</a><h1>Special Access</h1><p class="sub">Clearance check in progress. When access is granted the file opens by itself.</p>' + accHTML(false).replace('<section class="acc"', '<section class="acc" data-auto="1"') + '<div class="acc-reveal locked" id="accrev"></div>'; }
   function html(k) { return k === 'sapgate' ? gateHTML() : k === 'sap' ? listHTML() : progHTML(k); }
-  function goLink(b) { var h = b.getAttribute('href') || ''; if (/^https?:/i.test(h)) { var a = document.createElement('a'); a.href = h; a.target = '_blank'; a.rel = 'noopener sponsored'; document.body.appendChild(a); a.click(); a.remove(); } else { location.hash = h; } }
+  function goLink(b) { var h = b.getAttribute('href') || ''; if (/^https?:/i.test(h)) { var a = document.createElement('a'); a.href = h; a.target = '_blank'; a.rel = 'noopener sponsored'; document.body.appendChild(a); a.click(); a.remove(); } else { SAM.loc.hash = h; } }
   function wire95(w) {
     var desk = w.querySelector('.w95-desk'), tasks = w.querySelector('.w95-tasks'), menu = w.querySelector('.w95-menu'), z = 3, nOpen = 0, coarse = window.matchMedia && matchMedia('(pointer:coarse)').matches;
     var win = function (i) { return w.querySelector('.w95-win[data-w="' + i + '"]'); };

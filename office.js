@@ -95,7 +95,7 @@
     }
     /* Rose, once she has the name and the best way to reach you, asks what she can do and tries to help with booking or anything else on the site */
     var ROUTES = [[/flight|fly|plane|airfare|airline/, '#flights', 'the flights desk'], [/hotel|resort|stay|sandals|beach|all.?inclusive/, '#hotelquiz', 'the resort match quiz'], [/cruise|ship|sail/, '#cruisequiz', 'the cruise match quiz'], [/park|disney|universal|theme|ride/, '#parkquiz', 'the theme park quiz'], [/tour|excursion|day trip|walk/, '#tourquiz', 'the tour quiz'], [/rental|vrbo|airbnb|condo|villa|cottage/, 'https://vrbo.com/affiliates/vrbo-home.ymMp6ZI', 'Vrbo for vacation rentals'], [/family|kids|children/, '#familyquiz', 'the family quiz'], [/last.?minute|cheap|bargain/, '#lastminute', 'the last-minute deals'], [/value|budget|affordable/, '#value', 'the value picks'], [/splurge|luxury|fancy/, '#splurge', 'the splurge picks'], [/news|article|story/, '#news', 'the news'], [/journal|blog|read/, '#blog', 'the journal'], [/shop|buy|gift|souvenir/, '#shop', 'the shop'], [/game|arcade|play|fun/, '#games', 'the arcade'], [/drink|bar|cocktail|bartender/, '#bar', 'the bar'], [/contact|agent|person|human|call/, '#agent', 'a proper agent']];
-    function roseGo(h, label) { show('Rose', 'Of course, dear. I will send you to ' + label + '. Off you go, and mind the carpet. Do come back and let me book you something lovely.', [{ t: 'Go there now', go: function () { if (/^http/.test(h)) { window.open(h, '_blank', 'noopener'); } else { location.hash = h; } } }, { t: 'Something else, Rose', alt: 1, go: function () { roseHelp(false); } }]); }
+    function roseGo(h, label) { show('Rose', 'Of course, dear. I will send you to ' + label + '. Off you go, and mind the carpet. Do come back and let me book you something lovely.', [{ t: 'Go there now', go: function () { if (/^http/.test(h)) { window.open(h, '_blank', 'noopener'); } else { SAM.loc.hash = h; } } }, { t: 'Something else, Rose', alt: 1, go: function () { roseHelp(false); } }]); }
     var rdeck = null, rpos = 0, rsub = null, rlab = '';
     /* what the visitor typed -> the matching offers on this site */
     var TOPICS = [
@@ -117,7 +117,7 @@
       if (!rdeck || !next || rdeck.length !== DL.length) { rdeck = rlab ? DL.slice() : DL.slice().sort(function () { return Math.random() - .5; }); rpos = 0; }
       else { rpos += 3; if (rpos >= rdeck.length) { rpos = 0; wrapped = true; } }
       pick = rdeck.slice(rpos, rpos + 3);
-      if (!pick.length) { show('Rose', 'Oh dear, the deals binder is empty today. Let me get you to a proper agent, sweetheart.', [{ t: 'Talk to an agent', go: function () { location.hash = '#agent'; } }, { t: 'Something else', alt: 1, go: function () { roseHelp(false); } }]); return; }
+      if (!pick.length) { show('Rose', 'Oh dear, the deals binder is empty today. Let me get you to a proper agent, sweetheart.', [{ t: 'Talk to an agent', go: function () { SAM.loc.hash = '#agent'; } }, { t: 'Something else', alt: 1, go: function () { roseHelp(false); } }]); return; }
       show('Rose', (wrapped ? 'That is every ' + (rlab ? rlab + ' ' : '') + 'one in my binder, dear, so we start over. ' : rlab ? 'Oh, ' + rlab + '! I knew you had taste, dear. Here are the ' + rlab + ' ones in my binder. ' : 'Here are a few lovely ones I have in my binder, dear. ') + 'Offers ' + (rpos + 1) + ' to ' + (rpos + pick.length) + ' of ' + rdeck.length + '. Tap the one that catches your eye.', pick.map(function (d) { return { t: d.title.slice(0, 48) + (d.title.length > 48 ? '...' : '') + ' (' + money(d.price) + ')', go: function () { roseDeal(d); } }; }).concat([{ t: 'Show me others', alt: 1, go: function () { roseDeals(true); } }, { t: 'Something else', alt: 1, go: function () { roseHelp(false); } }]));
     }
     function roseDeal(d) {
@@ -137,14 +137,14 @@
     function roseNudge(d) { show('Rose', 'Are you sure, sweetheart? A clever one like you should not miss out. Prices do change, and I would hate for you to miss ' + d.title.slice(0, 50) + '. Shall I at least have an agent hold the details for you? No obligation at all.', [{ t: 'Alright, have an agent follow up', go: function () { bookIntake('Rose', d); } }, { t: 'Show me something else', go: function () { roseDeals(); } }, { t: 'Something else on the site', alt: 1, go: function () { roseHelp(false); } }]); }
     function advisorUrl() { return (root.AGENCY && (root.AGENCY.chooseAdvisorUrl || root.AGENCY.website)) || '#agent'; }
     function chooseAdv(w, again) {
-      var go = { t: 'I still want to choose an advisor', go: function () { location.hash = 'agent'; } };
+      var go = { t: 'I still want to choose an advisor', go: function () { SAM.loc.hash = 'agent'; } };
       var back = { t: 'Fine, you win. Keep it a secret', alt: 1, go: function () { if (w === 'Irene') { ireneHelp(false); } else { roseHelp(false); } } };
       if (again) { show(w, w === 'Irene' ? 'Fine. Go. The link is right here. Do not say I did not warn you.' : 'Of course, dear. It is your trip and your choice. The link is right here, and we will be here if you change your mind.', [go, back]); return; }
       show(w, w === 'Irene' ? 'Choose your own? Why? So you can stand in a line? Our advisor is a secret for a reason. Reveal one and everyone wants the same one. Stay. I will find you a trip. Quickly.' : 'Oh sweetheart, are you sure? Our advisor is a bit of a secret for a reason, and the surprise is half the fun. Let me find you something wonderful first. No obligation at all.', [{ t: 'Alright, I will stay', go: function () { if (w === 'Irene') { ireneHelp(false); } else { roseHelp(false); } } }, { t: 'No, I want to choose an advisor', go: function () { chooseAdv(w, true); } }]);
     }
     function roseHelp(first) {
       show('Rose', (first ? 'Now then, ' + me.name + ', what can I do to help you today? ' : 'What else can I do for you, dear? ' + rq() + ' ') + 'I would love to get you booked on something wonderful, so shall we find you a trip? Or I can help with anything else on the site. Just tell me what you are looking for.', [
-        { t: 'Book me a trip, Rose', go: function () { roseDeals(false); } }, { t: 'Flights', go: function () { roseGo('#flights', 'the flights desk'); } }, { t: 'Match quizzes', go: roseQuiz }, { t: 'I need someone right now', alt: 1, go: function () { escalate('Rose'); } }, { t: 'Speak to Irene', alt: 1, go: function () { askForm('Irene'); } }, { t: 'I want to choose an advisor', alt: 1, go: function () { chooseAdv('Rose'); } }, { t: 'Back to the lobby', alt: 1, go: function () { location.hash = '#lobby'; } }
+        { t: 'Book me a trip, Rose', go: function () { roseDeals(false); } }, { t: 'Flights', go: function () { roseGo('#flights', 'the flights desk'); } }, { t: 'Match quizzes', go: roseQuiz }, { t: 'I need someone right now', alt: 1, go: function () { escalate('Rose'); } }, { t: 'Speak to Irene', alt: 1, go: function () { askForm('Irene'); } }, { t: 'I want to choose an advisor', alt: 1, go: function () { chooseAdv('Rose'); } }, { t: 'Back to the lobby', alt: 1, go: function () { SAM.loc.hash = '#lobby'; } }
       ], function () {
         var f = document.createElement('form'); f.className = 'of-f'; f.innerHTML = '<label for="of-q">Ask Rose anything about the site</label><input id="of-q" type="text" maxlength="120" placeholder="cruises, a beach trip, the shop..."><button class="btn alt" type="submit">Ask</button>';
         ch.appendChild(f); f.addEventListener('submit', function (e) { e.preventDefault(); roseAsk(f.querySelector('#of-q').value.toLowerCase()); });
@@ -164,11 +164,11 @@
       { re: /submarine|sub\b|trench|deep sea|ocean floor/, r: ['The deep sea, how brave. We have a submarine and a trench game on the arcade side, dear.', 'the submarine game'], i: ['Submarine. Trench. They are games. Go.', 'the submarine game'], go: [['Submarine', '#submarine'], ['The trench', '#trench']] }
     ];
     function siteInfo(w, q) {
-      for (var k = 0; k < KB.length; k++) { if (KB[k].re.test(q)) { var e = KB[k], t = w === 'Rose' ? e.r[0] : e.i[0]; show(w, t, e.go.map(function (g) { return { t: g[0], go: function () { location.hash = g[1]; } }; }).concat([{ t: 'Something else', alt: 1, go: function () { if (w === 'Rose') { roseHelp(false); } else { ireneHelp(false); } } }])); return true; } }
+      for (var k = 0; k < KB.length; k++) { if (KB[k].re.test(q)) { var e = KB[k], t = w === 'Rose' ? e.r[0] : e.i[0]; show(w, t, e.go.map(function (g) { return { t: g[0], go: function () { SAM.loc.hash = g[1]; } }; }).concat([{ t: 'Something else', alt: 1, go: function () { if (w === 'Rose') { roseHelp(false); } else { ireneHelp(false); } } }])); return true; } }
       return false;
     }
     function escalate(w) {
-      show(w, w === 'Rose' ? 'Oh, sweetheart, I am so sorry. For something like that you need a real person right away, and the best way is to ask an agent through the form. They will look after you properly.' : 'Upset. Urgent. Fine. Do not shout at me, shout at someone with authority. Ask an agent through the form. Now.', [{ t: 'Ask an agent now', go: function () { location.hash = '#agent'; } }, { t: 'Back', alt: 1, go: function () { if (w === 'Rose') { roseHelp(false); } else { ireneHelp(false); } } }]);
+      show(w, w === 'Rose' ? 'Oh, sweetheart, I am so sorry. For something like that you need a real person right away, and the best way is to ask an agent through the form. They will look after you properly.' : 'Upset. Urgent. Fine. Do not shout at me, shout at someone with authority. Ask an agent through the form. Now.', [{ t: 'Ask an agent now', go: function () { SAM.loc.hash = '#agent'; } }, { t: 'Back', alt: 1, go: function () { if (w === 'Rose') { roseHelp(false); } else { ireneHelp(false); } } }]);
     }
     function roseAsk(q) {
       if (URGENT.test(q)) { escalate('Rose'); return; }
@@ -177,7 +177,7 @@
       var tp = topicDeals(q); if (tp) { roseDeals(false, tp.list, tp.label); return; }
       if (/deal|book|trip|vacation|holiday|travel|price|quote/.test(q)) { roseDeals(); return; }
       for (var i = 0; i < ROUTES.length; i++) { if (ROUTES[i][0].test(q)) { roseGo(ROUTES[i][1], ROUTES[i][2]); return; } }
-      show('Rose', 'Hmm, I am not sure I know that one, sweetheart, but I would hate to leave you stuck. Shall I get one of the agents to look into it properly?', [{ t: 'Yes, ask an agent', go: function () { location.hash = '#agent'; } }, { t: 'Let me try again', alt: 1, go: function () { roseHelp(false); } }]);
+      show('Rose', 'Hmm, I am not sure I know that one, sweetheart, but I would hate to leave you stuck. Shall I get one of the agents to look into it properly?', [{ t: 'Yes, ask an agent', go: function () { SAM.loc.hash = '#agent'; } }, { t: 'Let me try again', alt: 1, go: function () { roseHelp(false); } }]);
     }
     /* Irene: bossy. Finds out what you need and pushes you to buy: affiliate link, partner booking engine, an agent, or the Activate Agent form */
     var TIFLY = 'https://vacations.travelimpressions.com/search/?plcode=908472ROSO';
@@ -190,15 +190,15 @@
         ch.appendChild(f); f.addEventListener('submit', function (e) { e.preventDefault(); ireneAsk(f.querySelector('#of-q').value.toLowerCase()); });
       });
     }
-    function ireneGo(h, what) { show('Irene', 'Fine. ' + what.charAt(0).toUpperCase() + what.slice(1) + '. Go. And when you have found something, you BOOK it. You do not wander off and think about it.', [{ t: 'Go there now', go: function () { if (/^http/.test(h)) { window.open(h, '_blank', 'noopener'); } else { location.hash = h; } } }, { t: 'Never mind, sell me a trip', alt: 1, go: function () { ireneSell(null, 'deal'); } }]); }
+    function ireneGo(h, what) { show('Irene', 'Fine. ' + what.charAt(0).toUpperCase() + what.slice(1) + '. Go. And when you have found something, you BOOK it. You do not wander off and think about it.', [{ t: 'Go there now', go: function () { if (/^http/.test(h)) { window.open(h, '_blank', 'noopener'); } else { SAM.loc.hash = h; } } }, { t: 'Never mind, sell me a trip', alt: 1, go: function () { ireneSell(null, 'deal'); } }]); }
     function ireneLook() { show('Irene', '"Just looking." Hmm. Looking costs nothing and buys nothing. I have a queue of people who also "just looked" and now they are on beaches. So: is it the price, the dates or nerve?', [{ t: 'The price', go: function () { ireneCheap(); } }, { t: 'The dates', go: function () { ireneDates(); } }, { t: 'Nerve', go: function () { ireneSell(null, 'deal'); } }, { t: 'I really must go', alt: 1, go: ireneLeave }]); }
-    function ireneDates() { show('Irene', 'Then you do not pick dates. The agents pick dates. You hand in the form and they find something that fits. It is not complicated. I have made it simple for you.', [{ t: 'Fill in the Activate Agent form', go: function () { location.hash = '#agent'; } }, { t: 'Have an agent call me about a deal', go: function () { var d = dealsOf()[0]; if (d) { bookIntake('Irene', d); } else { location.hash = '#agent'; } } }, { t: 'Back', alt: 1, go: function () { ireneHelp(false); } }]); }
-    function ireneLeave() { show('Irene', 'Leaving. Fine. Go. But your ' + me.how + ' stays on my desk and I will use it. NEXT!', [{ t: 'Back to the waiting room', alt: 1, go: backWait }, { t: 'Back to the lobby', alt: 1, go: function () { location.hash = '#lobby'; } }, { t: 'Wait, sell me something', go: function () { ireneSell(null, 'deal'); } }]); }
+    function ireneDates() { show('Irene', 'Then you do not pick dates. The agents pick dates. You hand in the form and they find something that fits. It is not complicated. I have made it simple for you.', [{ t: 'Fill in the Activate Agent form', go: function () { SAM.loc.hash = '#agent'; } }, { t: 'Have an agent call me about a deal', go: function () { var d = dealsOf()[0]; if (d) { bookIntake('Irene', d); } else { SAM.loc.hash = '#agent'; } } }, { t: 'Back', alt: 1, go: function () { ireneHelp(false); } }]); }
+    function ireneLeave() { show('Irene', 'Leaving. Fine. Go. But your ' + me.how + ' stays on my desk and I will use it. NEXT!', [{ t: 'Back to the waiting room', alt: 1, go: backWait }, { t: 'Back to the lobby', alt: 1, go: function () { SAM.loc.hash = '#lobby'; } }, { t: 'Wait, sell me something', go: function () { ireneSell(null, 'deal'); } }]); }
     function ireneCheap() { var D = dealsOf().sort(function (a, b) { return a.price - b.price; }); if (!D.length) { ireneDates(); return; } ireneDeal(D[0], 'Price, is it. Then take the cheapest thing in my binder. '); }
     function ireneSell(re, what) { var D = dealsOf(re); if (!D.length) { D = dealsOf(); } if (!D.length) { ireneDates(); return; } D.sort(function () { return Math.random() - .5; }); ireneDeal(D[0], 'You need a ' + what + '. Good. Take this one. '); }
     function ireneDeal(d, lead) {
       show('Irene', lead + d.title + '. ' + d.place.replace(/\s*\(.*?\)\s*$/, '') + '. ' + money(d.price) + ' ' + String(d.per || '').split(';')[0] + '. ' + (d.blurb || '') + ' It is a good price. Stop dithering and book it. How, is up to you.', [
-        { t: 'Book it now (partner link)', go: function () { window.open(d.url, '_blank', 'noopener'); } }, { t: 'Partner booking engine', go: function () { window.open(TIFLY, '_blank', 'noopener'); } }, { t: 'Have an agent book it', go: function () { bookIntake('Irene', d); } }, { t: 'Activate Agent form', go: function () { location.hash = '#agent'; } }, { t: 'Too expensive', alt: 1, go: ireneCheap }, { t: 'Not now', alt: 1, go: ireneLook }
+        { t: 'Book it now (partner link)', go: function () { window.open(d.url, '_blank', 'noopener'); } }, { t: 'Partner booking engine', go: function () { window.open(TIFLY, '_blank', 'noopener'); } }, { t: 'Have an agent book it', go: function () { bookIntake('Irene', d); } }, { t: 'Activate Agent form', go: function () { SAM.loc.hash = '#agent'; } }, { t: 'Too expensive', alt: 1, go: ireneCheap }, { t: 'Not now', alt: 1, go: ireneLook }
       ]);
     }
     function ireneAsk(q) {
@@ -210,7 +210,7 @@
       if (/cruise|ship|sail/.test(q)) { ireneSell(/cruise/i, 'cruise'); return; }
       if (/hotel|resort|beach|sandals|stay|honeymoon|anniversary/.test(q)) { ireneSell(/sandals|hotel|resort|beach/i, 'resort'); return; }
       if (/park|disney|universal|orlando|kids|family/.test(q)) { ireneSell(/hotel|park|orlando|disney|universal/i, 'family trip'); return; }
-      if (/agent|person|human|form|contact/.test(q)) { location.hash = '#agent'; return; }
+      if (/agent|person|human|form|contact/.test(q)) { SAM.loc.hash = '#agent'; return; }
       show('Irene', 'I did not ask for a speech. I asked what you need. Since you cannot decide, I will decide. You are going on a trip.', [{ t: 'Fine, sell me one', go: function () { ireneSell(null, 'deal'); } }, { t: 'Try again', alt: 1, go: function () { ireneHelp(false); } }]);
     }
     function pickWindow() { show('Reception', 'Two windows are free. Irene is on the left and Rose is on the right. Whose window?', [{ t: 'Irene\'s window', go: function () { askForm('Irene'); } }, { t: 'Rose\'s window', go: function () { askForm('Rose'); } }]); }
@@ -225,7 +225,7 @@
     }
     cv.addEventListener('click', function (e) {
       if (mode !== 'wait') { return; } var p = px(e), best = null; var pst = posterAt(p); if (pst) { try { window.open(pst.url, '_blank', 'noopener,noreferrer'); } catch (x) { } show('Reception', 'The ' + pst.name.charAt(0) + pst.name.slice(1).toLowerCase() + ' poster opens our partner page in a new tab.', [{ t: 'Back to the waiting room', alt: 1, go: backWait }]); return; } FOLK.forEach(function (q) { if (Math.abs(p.x - q.x) < 28 * q.s * 1.4 + 6 && p.y > q.fy - 190 * q.s && p.y < q.fy + 6) { best = q; } }); if (best) { group(best.kind); return; }
-      if (cubHit(p)) { location.hash = '#flights'; return; }
+      if (cubHit(p)) { SAM.loc.hash = '#flights'; return; }
       if (p.x > 230 && p.x < 570 && p.y > 110 && p.y < 300) { goDesk(); }
     });
     cv.addEventListener('pointermove', function (e) { var p = px(e); hover = ''; if (mode === 'wait' && posterAt(p)) { cv.style.cursor = 'pointer'; return; } FOLK.forEach(function (q) { if (Math.abs(p.x - q.x) < 28 * q.s * 1.4 + 6 && p.y > q.fy - 190 * q.s && p.y < q.fy + 6) { hover = q.id; } }); cubHover = mode === 'wait' && cubHit(p); cv.style.cursor = hover || cubHover || (p.x > 230 && p.x < 570 && p.y > 110 && p.y < 300) ? 'pointer' : 'default'; });

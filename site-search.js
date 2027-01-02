@@ -134,7 +134,7 @@
   }
   document.addEventListener('click', function (e) {
     var b = e.target.closest && e.target.closest('.ss-open'); if (!b) { return; }
-    var t = b.getAttribute('data-title'); if (location.hash === '#blog' || location.hash === '') { openJ(t); } else { pend = t; location.hash = '#blog'; }
+    var t = b.getAttribute('data-title'); if (SAM.loc.hash === '#blog' || SAM.loc.hash === '') { openJ(t); } else { pend = t; SAM.loc.hash = '#blog'; }
   });
   root.SiteSearch = { tags: allTags, months: allMonths, mount: mount, tagPage: tagPage, archivePage: archivePage, checklistPage: checklistPage, find: find, checks: checks };
 })(window);

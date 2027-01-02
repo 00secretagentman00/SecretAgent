@@ -410,11 +410,11 @@
     function insertCoin() {
       coinFx = { t: 0 }; Coin.held = false; try { document.documentElement.classList.remove('has-coin'); sessionStorage.setItem('sam-coin', ''); } catch (e) { }
       try { if (!Coin.unlocked) { Coin.unlocked = true; localStorage.setItem('sam-unlock', '1'); } } catch (e) { }
-      credit = true; talk(436, 200, 'COIN ACCEPTED!', 2.6); st = 'arcade'; setTimeout(function () { location.hash = '#conquest'; }, 1500);
+      credit = true; talk(436, 200, 'COIN ACCEPTED!', 2.6); st = 'arcade'; setTimeout(function () { SAM.loc.hash = '#conquest'; }, 1500);
     }
     function bubbleAt(p) { for (var k = bubbles.length - 1; k >= 0; k--) { var b = bubbles[k]; if (b.url && b.rect && p.x >= b.rect.x && p.x <= b.rect.x + b.rect.w && p.y >= b.rect.y && p.y <= b.rect.y + b.rect.h) { return b; } } return null; }
     function onClick(e) {
-      if (st !== 'idle') { return; } var pp = px(e), bb = bubbleAt(pp); if (bb) { if (bb.deal && window.Napkins) { Napkins.add(bb.deal); bb.life = 0; return; } if (bb.url.charAt(0) === '#') { location.hash = bb.url; } else { try { window.open(bb.url, '_blank', 'noopener'); } catch (x) { } } return; } var h = whereAt(pp);
+      if (st !== 'idle') { return; } var pp = px(e), bb = bubbleAt(pp); if (bb) { if (bb.deal && window.Napkins) { Napkins.add(bb.deal); bb.life = 0; return; } if (bb.url.charAt(0) === '#') { SAM.loc.hash = bb.url; } else { try { window.open(bb.url, '_blank', 'noopener'); } catch (x) { } } return; } var h = whereAt(pp);
       if (window.Napkins && pp.x >= NB.x && pp.x <= NB.x + NB.w && pp.y >= NB.y && pp.y <= NB.y + NB.h) { if (Napkins.held()) { Napkins.putBack(); } else { Napkins.open(); } return; }
       if (window.Napkins && pp.x >= TB.x && pp.x <= TB.x + TB.w && pp.y >= TB.y - 4 && pp.y <= TB.y + TB.h) { var hn = Napkins.held(); if (hn) { Napkins.trash(hn.id); } else if (Napkins.binCount()) { Napkins.openBin(); } else { Napkins.toast('The bin is empty. Pick up a napkin and click the bin to throw it away.'); } return; }
       if (pp.x >= 1006 && pp.x <= 1198 && pp.y >= 92 && pp.y <= 400 && (!h || h.t !== 'p')) {
@@ -424,10 +424,10 @@
       }
       if (!h) { return; }
       if (h.t === 'slot') { if (Coin.held) { insertCoin(); } else { talk(436, 200, 'INSERT COIN. One is hiding in the Shop.', 2.8); } return; }
-      if (h.t === 'cab') { if (Coin.held) { insertCoin(); } else { st = 'arcade'; talk(436, 200, 'Starting the arcade…', 1.2); setTimeout(function () { location.hash = '#games'; }, 700); } return; }
-      if (h.t === 'bar') { st = 'bar'; talk(175, 30, 'Right this way…', 1); setTimeout(function () { location.hash = '#bar'; }, 600); return; }
-      if (h.t === 'paint') { painting.knock = 1; st = 'rabbit'; var bt = people.filter(function (q) { return q.bar; })[0], bx = bt ? bt.x : 650, by = bt ? bt.fy - 200 * bt.s : 190; talk(bx, by, 'Hey! You there. Yes, you.', 1.8); setTimeout(function () { talk(bx, by, 'Come over here. We need to talk about that rabbit.', 2.6); }, 1900); setTimeout(function () { talk(bx, by, 'Take a seat at the bar.', 1.2); }, 4300); setTimeout(function () { location.hash = '#bar'; }, 5200); return; }
-      if (h.t === 'desk') { st = 'desk'; talk(h.q.x, h.q.fy - 200 * h.q.s, 'Welcome! Let me help you book a trip.', 1.4); setTimeout(function () { location.hash = '#desk-' + 'marisol'; }, 700); return; }
+      if (h.t === 'cab') { if (Coin.held) { insertCoin(); } else { st = 'arcade'; talk(436, 200, 'Starting the arcade…', 1.2); setTimeout(function () { SAM.loc.hash = '#games'; }, 700); } return; }
+      if (h.t === 'bar') { st = 'bar'; talk(175, 30, 'Right this way…', 1); setTimeout(function () { SAM.loc.hash = '#bar'; }, 600); return; }
+      if (h.t === 'paint') { painting.knock = 1; st = 'rabbit'; var bt = people.filter(function (q) { return q.bar; })[0], bx = bt ? bt.x : 650, by = bt ? bt.fy - 200 * bt.s : 190; talk(bx, by, 'Hey! You there. Yes, you.', 1.8); setTimeout(function () { talk(bx, by, 'Come over here. We need to talk about that rabbit.', 2.6); }, 1900); setTimeout(function () { talk(bx, by, 'Take a seat at the bar.', 1.2); }, 4300); setTimeout(function () { SAM.loc.hash = '#bar'; }, 5200); return; }
+      if (h.t === 'desk') { st = 'desk'; talk(h.q.x, h.q.fy - 200 * h.q.s, 'Welcome! Let me help you book a trip.', 1.4); setTimeout(function () { SAM.loc.hash = '#desk-' + 'marisol'; }, 700); return; }
       if (h.t === 'p') { var q = h.q; if (q.mark) { startExtract(q); } else { talk(q.x, q.fy - 200 * q.s, quip(), 2.4); } }
     }
     function startExtract(q) {
@@ -441,7 +441,7 @@
       else if (xt.ph === 1) { var a1 = walk(A[0], tgtL, dt), a2 = walk(A[1], tgtR, dt); if (a1 && a2) { xt.ph = 2; xt.t = 0; q.o.talk = 0; } }
       else if (xt.ph === 2) { A[0].face = 0; A[1].face = 1; A[0].w = A[1].w = 0; if (!xt.said) { xt.said = 1; xt.t = 0; q.o.talk = 1; talk(q.x, q.fy - 200 * q.s, 'What\u2019s going on?', 1.8); } else if (xt.said === 1 && xt.t > 2) { xt.said = 2; xt.t = 0; q.o.talk = 0; xt.badge = 1; talk(A[0].x, A[0].fy - 235 * sAt(A[0].fy), 'Someone has some questions for you.', 2.3); } else if (xt.said === 2 && xt.t > 2.4) { xt.ph = 3; } }
       else if (xt.ph === 3) { var b1 = walk(A[0], { x: home[0].x, fy: home[0].fy }, dt), d = walk(A[1], { x: home[1].x, fy: home[1].fy }, dt); q.x = (A[0].x + A[1].x) / 2; q.fy = (A[0].fy + A[1].fy) / 2; q.s = sAt(q.fy); q.o.walk = A[0].w; if (b1 && d) { xt.ph = 4; xt.t = 0; } }
-      else if (xt.ph === 4) { q.hide = 1; A[0].gone = A[1].gone = 1; if (!xt.car) { xt.car = 1; vehicle(function () { location.hash = 'room-' + xt.spec; }); } elev.open = Math.max(0, elev.open - dt / .7); if (elev.open <= 0) { xt.ph = 6; xt.t = 0; } }
+      else if (xt.ph === 4) { q.hide = 1; A[0].gone = A[1].gone = 1; if (!xt.car) { xt.car = 1; vehicle(function () { SAM.loc.hash = 'room-' + xt.spec; }); } elev.open = Math.max(0, elev.open - dt / .7); if (elev.open <= 0) { xt.ph = 6; xt.t = 0; } }
     }
 
     /* ---- the bellhop: "What do I do?" brings him out of the elevator to explain the site ---- */
@@ -696,7 +696,7 @@
       var dt = Math.min(.05, (now - last) / 1000 || .016); last = now; T += dt;
       if (st === 'extract') { stepExtract(dt); }
       if (st === 'bell') { stepBell(dt); }
-      if (keyFx) { keyFx.t += dt; var kt = keyFx.t; if (kt > 1.5 && !keyFx.said) { keyFx.said = 1; talk(1094, 60, 'The key turns. Penthouse.', 1.8); } if (kt > 2.2) { elev.open = Math.min(1, elev.open + dt / .7); } if (kt > 3.4 && keyFx.said < 2) { keyFx.said = 2; if (window.PentArrive) { PentArrive.play(function () { location.hash = '#rabbithole'; }); } else { location.hash = '#rabbithole'; } } }
+      if (keyFx) { keyFx.t += dt; var kt = keyFx.t; if (kt > 1.5 && !keyFx.said) { keyFx.said = 1; talk(1094, 60, 'The key turns. Penthouse.', 1.8); } if (kt > 2.2) { elev.open = Math.min(1, elev.open + dt / .7); } if (kt > 3.4 && keyFx.said < 2) { keyFx.said = 2; if (window.PentArrive) { PentArrive.play(function () { SAM.loc.hash = '#rabbithole'; }); } else { SAM.loc.hash = '#rabbithole'; } } }
       stepJanitor(dt);
       if (st === 'idle' || st === 'extract') { stepCrowd(dt * 1.2); } /* everyone else keeps moving while a guest is being extracted */
       if (painting.knock && T % 1 > .9) { painting.knock = 0; }
@@ -1000,7 +1000,7 @@
       lobbyFig(c, key, ax, afy, as, Object.assign({}, look, moving && t > 2.4 ? { walk: w } : {}), T);
       person(c, lo.x, lo.fy, lo.s, Object.assign({}, SUIT, moving ? { walk: w } : {}), T, 0); person(c, ro.x, ro.fy, ro.s, Object.assign({}, SUIT, moving ? { walk: w + 1.3 } : {}), T, 0);
       if (t > 1.9 && t < 3.6) { said = esc2.line; } else if (t >= 3.6) { said = ''; }
-      if (t > 4.8 && !esc2.gone) { esc2.gone = 1; location.hash = esc2.to; }
+      if (t > 4.8 && !esc2.gone) { esc2.gone = 1; SAM.loc.hash = esc2.to; }
     }
     function lampHit(p) { return Math.abs(p.x - lamp.x) < 76 && p.y > lamp.y - 52 && p.y < lamp.y + 14; }
     function frame(now) {
@@ -1044,7 +1044,7 @@
         c.restore();
         rab.hit = true; if (rab.a > .6 && !rab.said) { rab.said = 1; }
         c.save(); c.globalAlpha = rab.go ? 0 : Math.min(1, rab.a * 1.2); c.font = '700 13px "IBM Plex Mono",monospace'; var tx = 'Follow the white rabbit', tw = c.measureText(tx).width + 18; c.fillStyle = 'rgba(20,10,30,.92)'; rr(c, ex - tw / 2, ry - 112, tw, 22, 5); c.fill(); c.strokeStyle = '#ffd34a'; c.lineWidth = 1; c.stroke(); c.fillStyle = '#ffd34a'; c.textAlign = 'center'; c.fillText(tx, ex, ry - 96); c.textAlign = 'left'; c.restore();
-        if (rab.go) { rab.go += dt * .9; fade = Math.max(fade, (rab.go - 1.35) * 1.6); if (rab.go > 2.2) { rab.go = 0; location.hash = '#lobby'; } }
+        if (rab.go) { rab.go += dt * .9; fade = Math.max(fade, (rab.go - 1.35) * 1.6); if (rab.go > 2.2) { rab.go = 0; SAM.loc.hash = '#lobby'; } }
       })();
       /* dust drifting through the lamp's cone, a soft bloom round the bulb and a little film grain */
       c.save(); c.globalCompositeOperation = 'lighter';

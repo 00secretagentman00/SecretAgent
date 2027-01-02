@@ -7,7 +7,7 @@
   'use strict';
   var GAMES = ['game', 'cockpit', 'cruiselife', 'passportpursuit', 'rescue', 'conquest', 'tycoon', 'campaign', 'islandconquest', 'photofinish', 'wonders', 'sciencelab', 'gatedash', 'airportdash', 'airportrace', 'towercontrol', 'flatearth', 'ufoabduct', 'g7brawl', 'barkeep', 'bigfoot', 'pirates', 'submarine', 'trench', 'skystrike', 'stormchaser', 'jetfighter', 'paperace', 'sundae', 'takeoff', 'cab-flatearth', 'cab-ufoabduct', 'cab-bigfoot', 'cab-g7brawl', 'cab-airportrace', 'cab-paperace', 'cab-sundae'];
   var on = false;
-  function route() { return String(location.hash || '').replace(/^#\/?/, '').split(/[\/?]/)[0].toLowerCase(); }
+  function route() { return String(SAM.loc.hash || '').replace(/^#\/?/, '').split(/[\/?]/)[0].toLowerCase(); }
   function sync() { on = GAMES.indexOf(route()) > -1; if (!on) { clearAll(); } }
   var rec = new WeakMap(), signs = new Map(), queued = false, pend = [], raf = 0, timer = 0;
   var P = root.CanvasRenderingContext2D && CanvasRenderingContext2D.prototype;

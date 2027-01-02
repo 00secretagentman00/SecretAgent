@@ -41,7 +41,7 @@
   css(); sync();
   document.addEventListener('click', function (e) {
     if (!st.held || !e.target.closest) { return; }
-    if (e.target.closest('.brand .mark') && location.hash !== '#games' && !(document.documentElement.classList.contains('has-coin'))) { e.preventDefault(); e.stopPropagation(); location.hash = '#games'; }
+    if (e.target.closest('.brand .mark') && SAM.loc.hash !== '#games' && !(document.documentElement.classList.contains('has-coin'))) { e.preventDefault(); e.stopPropagation(); SAM.loc.hash = '#games'; }
   }, true);
   /* mode: 'closed' | 'opening' (animated: key arrives and turns, lock drops, lid swings up, glow) | 'open' (final pose) */
   function box(mode) {

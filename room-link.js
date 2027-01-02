@@ -12,15 +12,15 @@
   function calm() { return !!(root.matchMedia && matchMedia('(prefers-reduced-motion:reduce)').matches); }
   function thud() { try { var A = root.AudioContext || root.webkitAudioContext, c = new A(), o = c.createOscillator(), g = c.createGain(); o.type = 'sine'; o.frequency.setValueAtTime(110, c.currentTime); o.frequency.exponentialRampToValueAtTime(40, c.currentTime + .25); g.gain.setValueAtTime(.25, c.currentTime); g.gain.exponentialRampToValueAtTime(.001, c.currentTime + .3); o.connect(g); g.connect(c.destination); o.start(); o.stop(c.currentTime + .32); } catch (e) { /* optional */ } }
   function go(href, m1, m2) {
-    if (/^#room-/.test(location.hash) && location.hash === href) { return; }
-    if (calm()) { location.hash = href; return; }
+    if (/^#room-/.test(SAM.loc.hash) && SAM.loc.hash === href) { return; }
+    if (calm()) { SAM.loc.hash = href; return; }
     css(); var old = document.querySelector('.ir-ov'); if (old) { old.remove(); }
     var ov = document.createElement('div'); ov.className = 'ir-ov'; ov.setAttribute('aria-hidden', 'true');
     ov.innerHTML = '<div class="ir-lamp"><i></i><b></b><u></u></div><div class="ir-t">' + (m1 || 'Right this way, agent&hellip;') + '</div>';
     document.body.appendChild(ov); var tx = ov.querySelector('.ir-t');
     requestAnimationFrame(function () { ov.classList.add('on'); });
     setTimeout(function () { tx.style.opacity = 0; setTimeout(function () { tx.textContent = m2 || 'Take a seat.'; tx.style.opacity = 1; }, 300); }, 1100);
-    setTimeout(function () { thud(); location.hash = href; }, 1900);
+    setTimeout(function () { thud(); SAM.loc.hash = href; }, 1900);
     setTimeout(function () { ov.style.opacity = 0; ov.classList.remove('on'); }, 2400);
     setTimeout(function () { ov.remove(); }, 3100);
   }

@@ -5,7 +5,7 @@
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function load() { try { return JSON.parse(localStorage.getItem(KEY) || '[]'); } catch (e) { return []; } }
   function save(a) { try { localStorage.setItem(KEY, JSON.stringify(a.slice(0, 60))); } catch (e) { } }
-  function log(kind, text, href) { var a = load(); a.unshift({ kind: kind, text: text, href: href, page: location.hash || '#', at: new Date().toISOString().slice(0, 16).replace('T', ' ') }); save(a); if (root.LinkWatch && root.LinkWatch.onReport) { try { root.LinkWatch.onReport(a[0]); } catch (e) { } } }
+  function log(kind, text, href) { var a = load(); a.unshift({ kind: kind, text: text, href: href, page: SAM.loc.hash || '#', at: new Date().toISOString().slice(0, 16).replace('T', ' ') }); save(a); if (root.LinkWatch && root.LinkWatch.onReport) { try { root.LinkWatch.onReport(a[0]); } catch (e) { } } }
   function notice(label, href) {
     var old = document.getElementById('lw-box'); if (old) { old.remove(); }
     var ov = document.createElement('div'); ov.id = 'lw-box'; ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-modal', 'true'); ov.setAttribute('aria-label', 'Link coming soon');
@@ -29,7 +29,7 @@
     for (var i = 0; i < PREF.length; i++) { if (h.indexOf(PREF[i]) === 0) { if (PREF[i] === 'item-' && root.VillageShop && VillageShop.ids) { return VillageShop.ids().indexOf(h.slice(5)) > -1; } return true; } }
     return false;
   }
-  addEventListener('hashchange', function () { if (root.SAM_VIEWS && !validHash(location.hash)) { log('broken-internal', location.hash, location.hash); } });
+  addEventListener('hashchange', function () { if (root.SAM_VIEWS && !validHash(SAM.loc.hash)) { log('broken-internal', SAM.loc.hash, SAM.loc.hash); } });
   function audit() {
     var V = root.SAM_VIEWS || {}, out = { internal: [], placeholder: [], real: [], pages: 0 }, seen = {};
     Object.keys(V).forEach(function (k) {
@@ -53,7 +53,7 @@
       '<p class="lw-fine">To be notified from visitors’ browsers, set <code>LinkWatch.onReport</code> to send each report to your email or form endpoint. A scheduled check of live external links also runs weekly.</p></section>';
   }
   function mount(k, el) {
-    if (location.hash !== '#publish-check' || !el) { return; } var h = document.createElement('div'); h.innerHTML = section(); el.appendChild(h.firstChild);
+    if (SAM.loc.hash !== '#publish-check' || !el) { return; } var h = document.createElement('div'); h.innerHTML = section(); el.appendChild(h.firstChild);
     el.addEventListener('click', function (e) { if (e.target.closest('[data-lw-clear]')) { save([]); var s = el.querySelector('#link-audit'); if (s) { var n = document.createElement('div'); n.innerHTML = section(); s.replaceWith(n.firstChild); } } });
   }
   root.LinkWatch = { isPlaceholder: isPh, audit: audit, mount: mount, log: log, validHash: validHash, onReport: null };

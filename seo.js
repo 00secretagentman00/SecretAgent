@@ -3,8 +3,19 @@
    Titles under 60 chars, descriptions under 155. noindex = gated games, lobby, bar, room, cabinets and the error page. Edit TABLE when a page changes. */
 (function (root) {
   'use strict';
+  function U() { var h = ''; try { h = SAM.loc.hash.slice(1); } catch (e) { } return location.origin + '/' + h; }
   var BRAND = 'Secret Agent';
   var TABLE = {
+    privacy: ["Privacy Policy", "What information Secret Agent collects when you use the site or message us, and how it is used."],
+    terms: ["Terms of Use", "The terms that apply when you use the Secret Agent site."],
+    disclosure: ["Affiliate Disclosure", "Some links on Secret Agent are affiliate links: if you book or buy through them, we may earn a commission at no extra cost to you."],
+    travellog: ["Travel Journal: Notes From the Agent", "Travel notes and stories from the agent on the road."],
+    cockpit: ["Cockpit Takeoff Game", "A cockpit takeoff game with weather-based runway conditions, airspeed, altitude and flap controls."],
+    cruiselife: ["Cruise Life Game: Five Nights Aboard", "Look after your guest for five nights aboard a cruise ship: eat, sleep, swim, dance and make friends."],
+    passportpursuit: ["Passport Pursuit: Chase the Treasure Thief", "A thief has stolen a world treasure and is fleeing from city to city. Follow the trail in this travel game."],
+    livenews: ["Live Sky and Daily Horoscope", "A live view of the sky with today's Sun, Moon and planet positions, plus a daily horoscope for every sign. Horoscopes are for fun, not predictions."],
+    stormchaser: ["Storm Chaser Game: Three Storm Missions", "Three storm missions, each with a short guided tutorial you can skip. Play with the arrow keys or by dragging."],
+    search: ["Search Every Page on Secret Agent", "Search news, past articles, journal entries, pages and deals across the whole site."],
     blog: ['Travel Tips and Guides: Jamaica, Cruises, Vrbo, Flying', 'Real advice before you book: all-inclusive resort stays in Jamaica, flying, Vrbo rentals and cruises, written by a travel agent team.'],
     'book-now': ['Book a Vacation: Sandals, Cruises, Hotels, Flights', 'Choose your trip type, from Sandals-style all-inclusives and cruises to flights, hotels, rentals and tours, and a travel agent plans it with you.'],
     shop: ['Travel Gear and Cruise Essentials Shop', 'Hand-picked travel gear, cruise essentials and trip extras, with the top-selling item and honest picks for your next vacation.'],
@@ -63,16 +74,16 @@
   }
   var PARENT = { 'flight-': ['flights', 'Flight Info'], 'shop-': ['shop', 'Travel Shop'] };
   function crumbs(k, T) {
-    var base = location.origin + location.pathname, list = [['Home', base + '#blog']], par = null;
+    var base = location.origin + '/', list = [['Home', base]], par = null;
     Object.keys(PARENT).forEach(function (p) { if (k.indexOf(p) === 0 && k !== 'flight-book') { par = PARENT[p]; } });
-    if (k === 'flight-book') { par = ['flights', 'Flight Info']; } if (par) { list.push([par[1], base + '#' + par[0]]); }
-    if (k !== 'blog') { list.push([T.split(' | ')[0], base + location.hash]); }
+    if (k === 'flight-book') { par = ['flights', 'Flight Info']; } if (par) { list.push([par[1], base + par[0]]); }
+    if (k !== 'blog') { list.push([T.split(' | ')[0], base + SAM.loc.hash.slice(1)]); }
     return { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: list.map(function (x, i) { return { '@type': 'ListItem', position: i + 1, name: x[0], item: x[1] }; }) };
   }
   /* disc pages: Article + HowTo-style body for the flight guides, built from the same text shown on the old computer */
   function discLD(k, T, D) {
     var tp = root.FlightPages && FlightPages.topics ? FlightPages.topics().filter(function (x) { return x.route === k; })[0] : null; if (!tp) { return null; }
-    return { '@context': 'https://schema.org', '@type': 'Article', headline: tp.title, description: D, inLanguage: 'en-US', author: { '@type': 'Organization', name: BRAND }, publisher: { '@type': 'Organization', name: BRAND }, mainEntityOfPage: location.origin + location.pathname + location.hash, articleBody: tp.text.join(' ').slice(0, 5000), citation: tp.src.map(function (s) { return s[1]; }) };
+    return { '@context': 'https://schema.org', '@type': 'Article', headline: tp.title, description: D, inLanguage: 'en-US', author: { '@type': 'Organization', name: BRAND }, publisher: { '@type': 'Organization', name: BRAND }, mainEntityOfPage: U(), articleBody: tp.text.join(' ').slice(0, 5000), citation: tp.src.map(function (s) { return s[1]; }) };
   }
   function topicOf(k) { return root.FlightPages && FlightPages.topics ? FlightPages.topics().filter(function (x) { return x.route === k; })[0] : null; }
   function topicFaq(k) { var tp = topicOf(k); if (!tp && k === 'sandalsquiz' && root.MatchQuiz && root.MatchQuiz.guide) { var gq = root.MatchQuiz.guide(k); tp = gq ? { faq: gq.faq } : null; } if (!tp || !tp.faq || !tp.faq.length) { return null; } return { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: tp.faq.map(function (f) { return { '@type': 'Question', name: f[0], acceptedAnswer: { '@type': 'Answer', text: f[1] } }; }) }; }
@@ -89,7 +100,7 @@
   }
   function prodLD(id, D) {
     try { var p = ((root.TRAVEL_SITE_DATA || {}).shop || []).reduce(function (a, s) { return a.concat(s.products || []); }, []).filter(function (x) { return x.id === id; })[0]; if (!p) { return null; }
-      return { '@context': 'https://schema.org', '@type': 'Product', name: p.name, description: D || p.desc, url: location.origin + location.pathname + location.hash }; } catch (e) { return null; }
+      return { '@context': 'https://schema.org', '@type': 'Product', name: p.name, description: D || p.desc, url: U() }; } catch (e) { return null; }
   }
   function apply(k, arg) {
     try {
@@ -103,11 +114,11 @@
       meta('meta[name="robots"]', 'name', 'robots', noidx ? 'noindex,nofollow' : 'index,follow,max-image-preview:large');
       meta('meta[property="og:title"]', 'property', 'og:title', T); meta('meta[property="og:description"]', 'property', 'og:description', D);
       meta('meta[property="og:type"]', 'property', 'og:type', 'website'); meta('meta[property="og:site_name"]', 'property', 'og:site_name', BRAND);
-      meta('meta[property="og:url"]', 'property', 'og:url', location.origin + location.pathname + location.hash);
+      meta('meta[property="og:url"]', 'property', 'og:url', U());
       meta('meta[name="twitter:card"]', 'name', 'twitter:card', 'summary_large_image'); meta('meta[name="twitter:title"]', 'name', 'twitter:title', T); meta('meta[name="twitter:description"]', 'name', 'twitter:description', D);
       meta('meta[name="theme-color"]', 'name', 'theme-color', '#15191E');
-      link('canonical', location.origin + location.pathname);
-      ld('ld-site', { '@context': 'https://schema.org', '@type': 'TravelAgency', name: BRAND, description: 'Travel agent team for all-inclusive resorts, cruises, flights and hotels.', url: location.origin + location.pathname, knowsAbout: ['all-inclusive resorts', 'Sandals Resorts', 'cruises', 'honeymoons', 'family vacations', 'flights', 'hotels'] });
+      link('canonical', U());
+      ld('ld-site', { '@context': 'https://schema.org', '@type': 'TravelAgency', name: BRAND, description: 'Travel agent team for all-inclusive resorts, cruises, flights and hotels.', url: location.origin + '/', knowsAbout: ['all-inclusive resorts', 'Sandals Resorts', 'cruises', 'honeymoons', 'family vacations', 'flights', 'hotels'] });
       ld('ld-faq', null); ld('ld-crumb', noidx ? null : crumbs(k, T)); ld('ld-article', noidx ? null : discLD(k, T, D)); ld('ld-howto', noidx ? null : howLD(k, T, D)); var fq = noidx ? null : topicFaq(k); if (fq) { ld('ld-faq', fq); } guide(k); ld('ld-product', k === 'shopitem' ? prodLD(arg, D) : null); var gz = (k === 'sandalsquiz' && root.MatchQuiz && root.MatchQuiz.guide) ? root.MatchQuiz.guide(k) : null; ld('ld-itemlist', gz ? { '@context': 'https://schema.org', '@type': 'ItemList', name: 'Sandals Resorts', itemListElement: gz.Z.options.map(function (o, i) { return { '@type': 'ListItem', position: i + 1, name: o.name, url: o.url, description: o.blurb }; }) } : null);
       if (k === 'about' && root.SITE_FAQ && root.SITE_FAQ.length) { ld('ld-faq', { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: root.SITE_FAQ.map(function (f) { return { '@type': 'Question', name: f[0], acceptedAnswer: { '@type': 'Answer', text: String(f[1]).replace(/<[^>]+>/g, '') } }; }) }); }
       var main = document.querySelector('main') || document;
