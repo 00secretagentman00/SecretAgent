@@ -1,5 +1,5 @@
 window.MARKET = {
- asOf: "Jan 1, 2027 12:30 PM ET. US markets are closed today for New Year's Day, so stock figures are from the last session, Dec 31, 2026. Indexes: final close Dec 31. 10-year yield and oil: Dec 31 settlement per JBizNews. Crypto: Dec 31 quotes at about 1:28 PM ET (1 Jan quotes not found). Top companies: Dec 31 year-end closes; day change shown only where read. Travel stocks: Dec 31 midday quotes. Gainers and decliners: Dec 31 closes per Tapeboard. Gold, the extra travel and industry names and the unusual picks could not be verified this run, so those rows are left out.",
+ asOf: "Jan 2, 2027 (Saturday). US markets are closed for the weekend after the New Year's Day holiday, so stock figures are from the last session, Dec 31, 2026. Indexes: final close Dec 31. 10-year yield and oil: Dec 31 settlement per JBizNews. Crypto: Jan 1 quotes at 2:04 PM ET, change since 00:00 UTC (newer quotes not found). Top companies: Dec 31 year-end closes; day change shown only where read. Travel stocks: Dec 31 midday quotes. Gainers and decliners: Dec 31 closes per Tapeboard. Gold, the extra travel and industry names and the unusual picks could not be verified this run, so those rows are left out.",
  source: "JBizNews, Massive, Tapeboard, AIStockWire, Benzinga, StockAnalysis",
  items: [
   ["S&P 500","7,265.61","▼","-0.90%","https://jbiznews.com/stocks-fall-final-day-2026-ends-with-gains/","i",[
@@ -13,12 +13,12 @@ window.MARKET = {
   ["WTI crude oil","$80.87","▲","+5.91%","https://jbiznews.com/stocks-fall-final-day-2026-ends-with-gains/","i",[
    {t:"US crude settled sharply higher on the last session of the year",h:"JBizNews",u:"https://jbiznews.com/stocks-fall-final-day-2026-ends-with-gains/"}]],
   ["Brent crude oil","$90.33","▲","+7.13%","https://jbiznews.com/stocks-fall-final-day-2026-ends-with-gains/","i",[]],
-  ["Bitcoin","$49,056","▼","-1.79%","https://massive.com/quote/crypto","c",[]],
-  ["Ethereum","$1,579.54","▼","-0.93%","https://massive.com/quote/crypto","c",[]],
-  ["Solana","$59.24","▼","-1.84%","https://massive.com/quote/crypto","c",[]],
-  ["XRP","$0.7387","▼","-2.34%","https://massive.com/quote/crypto","c",[]],
-  ["Dogecoin","$0.04597","▼","-2.15%","https://massive.com/quote/crypto","c",[]],
-  ["BNB","$460.78","▼","-0.54%","https://massive.com/quote/crypto","c",[]],
+  ["Bitcoin","$48,922.60","▼","-0.80%","https://massive.com/quote/crypto","c",[]],
+  ["Ethereum","$1,611.29","▲","+0.87%","https://massive.com/quote/crypto","c",[]],
+  ["Solana","$60.56","▲","+1.41%","https://massive.com/quote/crypto","c",[]],
+  ["XRP","$0.7505","▲","+1.60%","https://massive.com/quote/crypto","c",[]],
+  ["Dogecoin","$0.04603","▼","-0.09%","https://massive.com/quote/crypto","c",[]],
+  ["BNB","$462.82","","0.00%","https://massive.com/quote/crypto","c",[]],
   ["Apple (AAPL)","$337.33","","day change n/a","https://aistockwire.com/blog/best-worst-ai-stocks-2026-blackberry-bb-sandisk-sndk-nvidia-nvda-ranking","t",[
    {t:"Apple led the Magnificent Seven in 2026 while Nvidia lagged the group",h:"FourWeekMBA",u:"https://fourweekmba.com/ai-mag-7-ranked-for-2026-apple-up-24-6-nvidia-down-31-6/"}]],
   ["Nvidia (NVDA)","$134.85","▼","-1.3%","https://tapeboard.com/movers/archive/2026-12-31","t",[
