@@ -1,7 +1,7 @@
 window.TRENDING = {
  "asOf": "Jan 2, 2027",
- "updated": "2027-01-02T10:34:48Z",
- "note": "Hourly refresh re-checked X, Instagram/Threads/Facebook trackers, Google Trends and top news; added fresh New Year's Day coverage (world rings in 2027, Rose Parade postponed), other topics carry over, and no individual X, Facebook or Threads posts were verified.",
+ "updated": "2027-01-02T11:35:23Z",
+ "note": "Hourly refresh re-checked X, Instagram/Threads/Facebook trackers, Google Trends and news; Harry Potter topic updated with HBO's record 46.8M-viewer premiere, other topics carry over, and no individual X, Facebook or Threads posts were verified.",
  "topics": [
   {
    "t": "US strikes on Cuba",
@@ -106,6 +106,34 @@ window.TRENDING = {
    "x": []
   },
   {
+   "t": "HBO's Harry Potter series breaks premiere record",
+   "u": "https://www.tvline.com/2358159/harry-potter-premiere-ratings-episode-1-viewers-hbo-record",
+   "src": "News",
+   "a": [
+    {
+     "t": "Harry Potter Draws 46.8 Million Viewers Worldwide, Sets HBO Premiere Record",
+     "u": "https://www.tvline.com/2358159/harry-potter-premiere-ratings-episode-1-viewers-hbo-record",
+     "src": "TVLine"
+    },
+    {
+     "t": "Harry Potter TV Series Breaks HBO Viewership Records, Surpassing House Of The Dragon",
+     "u": "https://www.slashfilm.com/2358280/harry-potter-tv-series-hbo-viewership-records/",
+     "src": "SlashFilm"
+    },
+    {
+     "t": "Harry Potter Smashed HBO Premiere Record",
+     "u": "https://www.newser.com/story/402445/harry-potter-worked-its-magic-on-viewers.html",
+     "src": "Newser"
+    },
+    {
+     "t": "Harry Potter first reactions praise HBO's series reboot",
+     "u": "https://au.variety.com/2026/tv/news/harry-potter-first-reactions-hbo-series-43781/",
+     "src": "Variety"
+    }
+   ],
+   "x": []
+  },
+  {
    "t": "Rose Bowl and CFP quarterfinals on New Year's Day",
    "u": "https://legit.ng/sports/football/1746061-why-rose-bowl-keeping-years-day-playoff-slot-matters-college-football",
    "src": "News",
@@ -134,29 +162,6 @@ window.TRENDING = {
    "x": []
   },
   {
-   "t": "HBO's Harry Potter series",
-   "u": "https://virlo.ai/trending/2026-12-26",
-   "src": "News",
-   "a": [
-    {
-     "t": "Harry Potter first reactions praise HBO's series reboot",
-     "u": "https://au.variety.com/2026/tv/news/harry-potter-first-reactions-hbo-series-43781/",
-     "src": "Variety"
-    },
-    {
-     "t": "Harry Potter HBO series first reactions: better than films",
-     "u": "https://nme.com/news/tv/harry-potter-hbo-series-first-reactions-better-than-films-3979259",
-     "src": "NME"
-    },
-    {
-     "t": "Harry Potter returns to Hogwarts: what fans are saying",
-     "u": "https://www.nbcnewyork.com/entertainment/entertainment-news/harry-potter-returns-hogwarts-what-fans-saying-about-show/6588748/",
-     "src": "NBC New York"
-    }
-   ],
-   "x": []
-  },
-  {
    "t": "Times Square New Year's Eve 2027",
    "u": "https://abc7ny.com/story/new-years-eve-nyc-times-square-tests-confetti-prepare-2027/20205027/",
    "src": "News",
@@ -174,11 +179,6 @@ window.TRENDING = {
     {
      "t": "Times Square ball drop New Year's Eve guide 2027",
      "u": "https://secretnyc.co/times-square-ball-drop-new-years-eve-guide-2027/",
-     "src": "Secret NYC"
-    },
-    {
-     "t": "Times Square NYE weather forecast for 2027",
-     "u": "https://secretnyc.co/times-square-nye-weather-forecast-2027/",
      "src": "Secret NYC"
     },
     {
@@ -561,9 +561,17 @@ window.TRENDING = {
   },
   {
    "p": "News",
-   "h": "NME",
-   "t": "Premiere-night reactions say the HBO Harry Potter adaptation is closer to the books than the films",
-   "u": "https://nme.com/news/tv/harry-potter-hbo-series-first-reactions-better-than-films-3979259",
+   "h": "TVLine",
+   "t": "HBO says the Harry Potter premiere drew 46.8 million viewers worldwide in three days, a network record",
+   "u": "https://www.tvline.com/2358159/harry-potter-premiere-ratings-episode-1-viewers-hbo-record",
+   "r": "Global",
+   "topic": "Celebrity Gossip"
+  },
+  {
+   "p": "News",
+   "h": "Epicstream",
+   "t": "The Harry Potter premiere pulled about 2.7 million overnight UK viewers, HBO's best there since Game of Thrones ended",
+   "u": "https://epicstream.com/article/harry-potter-premiere-nabs-biggest-hbo-audience-in-uk-since-game-of-thrones-finale",
    "r": "United Kingdom",
    "topic": "Celebrity Gossip"
   },
@@ -646,22 +654,6 @@ window.TRENDING = {
    "u": "https://www.nbcnewyork.com/news/national-international/world-rings-in-2027-after-a-year-of-new-wars-political-upheaval-ai-threats/6590209/",
    "r": "Global",
    "topic": "Military & World"
-  },
-  {
-   "p": "News",
-   "h": "Al-Monitor",
-   "t": "Havana residents ring in the year nervously with anti-aircraft guns in the city centre after US bombing",
-   "u": "https://www.al-monitor.com/originals/2026/12/latest-developments-world-welcomes-2027",
-   "r": "Cuba",
-   "topic": "Military & World"
-  },
-  {
-   "p": "News",
-   "h": "Express Tribune (Reuters)",
-   "t": "Pasadena's Rose Parade postponed over storm forecasts; NYC adds counter-terror measures for Times Square",
-   "u": "https://tribune.com.pk/story/2648334/world-welcomes-2027-with-fireworks-and-hopes-for-peace",
-   "r": "US",
-   "topic": "Travel"
   }
  ],
  "social": {}
