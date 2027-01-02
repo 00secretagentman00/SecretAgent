@@ -1,7 +1,7 @@
 window.TRENDING = {
  "asOf": "Jan 2, 2027",
- "updated": "2027-01-02T09:34:43Z",
- "note": "Hourly refresh re-checked X trend trackers, Instagram/Threads/Facebook roundups, Google Trends and top news; added year-end Wall Street coverage and a Fox News Cuba live blog, other topics carry over, and no individual X, Facebook or Threads posts were verified.",
+ "updated": "2027-01-02T10:34:48Z",
+ "note": "Hourly refresh re-checked X, Instagram/Threads/Facebook trackers, Google Trends and top news; added fresh New Year's Day coverage (world rings in 2027, Rose Parade postponed), other topics carry over, and no individual X, Facebook or Threads posts were verified.",
  "topics": [
   {
    "t": "US strikes on Cuba",
@@ -124,6 +124,11 @@ window.TRENDING = {
      "t": "2026-27 CFP quarterfinal odds, lines and spreads",
      "u": "https://foxsports.com/stories/college-football/2026-27-cfp-quarterfinal-odds-lines-spreads-what-know-all-4-games",
      "src": "Fox Sports"
+    },
+    {
+     "t": "World welcomes 2027 with fireworks and hopes for peace (Rose Parade postponed for storms)",
+     "u": "https://tribune.com.pk/story/2648334/world-welcomes-2027-with-fireworks-and-hopes-for-peace",
+     "src": "Express Tribune (Reuters)"
     }
    ],
    "x": []
@@ -203,39 +208,29 @@ window.TRENDING = {
    "x": []
   },
   {
-   "t": "Welcoming 2027: Sydney fireworks and global celebrations",
-   "u": "https://www.miragenews.com/ready-set-sydney-prepares-for-2027-1800666/",
+   "t": "World rings in 2027 amid new wars and AI worries",
+   "u": "https://www.nbcnewyork.com/news/national-international/world-rings-in-2027-after-a-year-of-new-wars-political-upheaval-ai-threats/6590209/",
    "src": "News",
    "a": [
+    {
+     "t": "World rings in 2027 after a year of new wars, political upheaval, AI threats",
+     "u": "https://www.nbcnewyork.com/news/national-international/world-rings-in-2027-after-a-year-of-new-wars-political-upheaval-ai-threats/6590209/",
+     "src": "NBC New York"
+    },
+    {
+     "t": "World welcomes 2027 with fireworks and hopes for peace",
+     "u": "https://tribune.com.pk/story/2648334/world-welcomes-2027-with-fireworks-and-hopes-for-peace",
+     "src": "Express Tribune (Reuters)"
+    },
+    {
+     "t": "World welcomes 2027, latest developments",
+     "u": "https://www.gmanetwork.com/news/topstories/world/1014254/world-welcomes-2027/story/",
+     "src": "GMA News"
+    },
     {
      "t": "Ready, Set... Sydney Prepares For 2027",
      "u": "https://www.miragenews.com/ready-set-sydney-prepares-for-2027-1800666/",
      "src": "Mirage News"
-    },
-    {
-     "t": "Where to watch New Year’s Eve fireworks in Australia and NZ",
-     "u": "https://startsat60.com/media/news/where-to-watch-new-years-eve-fireworks-in-australia-and-nz",
-     "src": "Starts at 60"
-    },
-    {
-     "t": "From beach parties to midnight waltzes: eight ways to welcome 2027",
-     "u": "https://traveltomorrow.com/from-beach-parties-to-midnight-waltzes-eight-ways-to-welcome-2027/",
-     "src": "Travel Tomorrow"
-    },
-    {
-     "t": "New Year's Eve Around the World, Mapped: who celebrates first, who last",
-     "u": "https://www.mappr.co/new-years-eve-around-the-world/",
-     "src": "Mappr"
-    },
-    {
-     "t": "Sydney New Year's Eve 2027: biggest fireworks display yet",
-     "u": "https://newshub.medianet.com.au/2026/12/ready-set-sydney-prepares-for-2027/188133/",
-     "src": "City of Sydney via Medianet"
-    },
-    {
-     "t": "Auckland's guide to welcoming 2027",
-     "u": "https://www.rova.nz/articles/aucklands-guide-to-welcoming-2027",
-     "src": "Rova"
     }
    ],
    "x": []
@@ -470,22 +465,6 @@ window.TRENDING = {
   },
   {
    "p": "News",
-   "h": "Dawn",
-   "t": "Trump warns Havana of an overwhelming attack if it retaliates for the strikes",
-   "u": "https://www.dawn.com/news/2054345/trump-warns-cuba-of-crippling-attack-if-it-responds-to-us-strikes-on-havana",
-   "r": "Pakistan / Cuba",
-   "topic": "Military & World"
-  },
-  {
-   "p": "News",
-   "h": "Newsmax",
-   "t": "Trump faces new pressure to show evidence Cuba posed a threat; Rubio set to talk with Cuban officials",
-   "u": "https://www.newsmax.com/world/globaltalk/cuba-trump/2026/12/29/id/1281016",
-   "r": "Cuba / US",
-   "topic": "Politics"
-  },
-  {
-   "p": "News",
    "h": "Axios",
    "t": "Trump says he will let the chip export bill move forward without signing it",
    "u": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill",
@@ -662,11 +641,27 @@ window.TRENDING = {
   },
   {
    "p": "News",
-   "h": "Bastille Post (AP)",
-   "t": "Kim Jong Un calls the Cuba strikes outrageous and pledges a bigger nuclear arsenal",
-   "u": "https://www.bastillepost.com/global/article/6493982-north-korean-leader-vows-to-expand-nuclear-arsenal-and-condemns-us-over-cuba-strike",
-   "r": "North Korea / Hong Kong",
+   "h": "NBC New York",
+   "t": "Year-end wrap says 2027 arrives after a year of new wars, political upheaval and AI concerns",
+   "u": "https://www.nbcnewyork.com/news/national-international/world-rings-in-2027-after-a-year-of-new-wars-political-upheaval-ai-threats/6590209/",
+   "r": "Global",
    "topic": "Military & World"
+  },
+  {
+   "p": "News",
+   "h": "Al-Monitor",
+   "t": "Havana residents ring in the year nervously with anti-aircraft guns in the city centre after US bombing",
+   "u": "https://www.al-monitor.com/originals/2026/12/latest-developments-world-welcomes-2027",
+   "r": "Cuba",
+   "topic": "Military & World"
+  },
+  {
+   "p": "News",
+   "h": "Express Tribune (Reuters)",
+   "t": "Pasadena's Rose Parade postponed over storm forecasts; NYC adds counter-terror measures for Times Square",
+   "u": "https://tribune.com.pk/story/2648334/world-welcomes-2027-with-fireworks-and-hopes-for-peace",
+   "r": "US",
+   "topic": "Travel"
   }
  ],
  "social": {}
