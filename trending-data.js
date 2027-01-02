@@ -1,7 +1,7 @@
 window.TRENDING = {
  "asOf": "Jan 2, 2027",
- "updated": "2027-01-02T12:35:08Z",
- "note": "Hourly refresh re-checked X, Instagram/Threads/Facebook trackers, Google Trends and news; added fresh Dec 31 Cuba coverage, Harry Potter episode 3 set for Jan 3 and Virlo's Dec 30 tracker scan, other topics carry over, and no individual X, Facebook or Threads posts were verified.",
+ "updated": "2027-01-02T13:34:53Z",
+ "note": "Hourly refresh checked Google Trends, X and Meta trackers and news; added Utah's Fiesta Bowl win, California's atmospheric river storm and the Harry Potter Ginny recast, other topics carry over, and no individual X, Facebook or Threads posts were verified.",
  "topics": [
   {
    "t": "US strikes on Cuba",
@@ -106,6 +106,29 @@ window.TRENDING = {
    "x": []
   },
   {
+   "t": "Utah beats Miami in Fiesta Bowl, heads to CFP semifinal",
+   "u": "https://sltrib.com/sports/utah-utes/2026/12/30/utah-beats-miami-fiesta-bowl",
+   "src": "News",
+   "a": [
+    {
+     "t": "Utah dominates Miami in 2nd half to capture first-ever College Football Playoff win",
+     "u": "https://sltrib.com/sports/utah-utes/2026/12/30/utah-beats-miami-fiesta-bowl",
+     "src": "Salt Lake Tribune"
+    },
+    {
+     "t": "Utah Defeats Miami 35-18: Four Takeaways From Utes' Dominant CFP Victory",
+     "u": "https://si.com/college-football/playoffs/miami-vs-utah-cfp-live-scores-updates-fiesta-bowl-takeaways",
+     "src": "Sports Illustrated"
+    },
+    {
+     "t": "Fiesta Fireworks: 3 Takeaways From Utah's Runaway Win vs. Miami",
+     "u": "https://www.foxsports.com/stories/college-football/playoff-cfp-takeaways-utah-miami-iowa-notre-dame-texas-wake-forest-georgia-byu",
+     "src": "Fox Sports"
+    }
+   ],
+   "x": []
+  },
+  {
    "t": "HBO's Harry Potter series breaks premiere record; episode 3 lands Jan 3",
    "u": "https://www.tvline.com/2358159/harry-potter-premiere-ratings-episode-1-viewers-hbo-record",
    "src": "News",
@@ -134,6 +157,16 @@ window.TRENDING = {
      "t": "Harry Potter fans debate HBO show after first two episodes",
      "u": "https://dailydot.com/harry-potter-hbo-show-fan-reactions-first-two-episodes",
      "src": "The Daily Dot"
+    },
+    {
+     "t": "Harry Potter Season 2 casts Dobby and Tom Riddle, and Ginny Weasley is officially recast",
+     "u": "https://www.tvline.com/2251090/harry-potter-season-2-cast-dobby-tom-riddle-ginny-weasley/",
+     "src": "TVLine"
+    },
+    {
+     "t": "Harry Potter: Why was Ginny Weasley recast in Season 2?",
+     "u": "https://www.tvinsider.com/1346317/harry-potter-ginny-weasley-recast-season-2-new-actress-gracie-cochrane-bonnie-hill/",
+     "src": "TV Insider"
     }
    ],
    "x": []
@@ -195,6 +228,24 @@ window.TRENDING = {
    "x": []
   },
   {
+   "t": "California atmospheric river brings flooding and snow",
+   "u": "https://foxweather.com/weather-news/atmospheric-river-bombards-california-dangerous-flash-flooding-blizzard-conditions",
+   "src": "News",
+   "a": [
+    {
+     "t": "Intense atmospheric river slams California with flash flooding, feet of snow and blizzard conditions",
+     "u": "https://foxweather.com/weather-news/atmospheric-river-bombards-california-dangerous-flash-flooding-blizzard-conditions",
+     "src": "FOX Weather"
+    },
+    {
+     "t": "California will ring in the New Year with heavy rain and snow",
+     "u": "https://www.kuow.org/npr-news/2026-12-30/california-will-ring-in-the-new-year-with-heavy-rain-and-snow",
+     "src": "NPR via KUOW"
+    }
+   ],
+   "x": []
+  },
+  {
    "t": "X's biggest 2026 conversations: World Cup, BTS, James Bond",
    "u": "https://www.socialmediatoday.com/news/x-formerly-twitter-shares-top-trends-topics-2026/808450/",
    "src": "X",
@@ -208,34 +259,6 @@ window.TRENDING = {
      "t": "2026 on X: BTS, World Cup, James Bond",
      "u": "https://campaignme.com/2026-on-x-bts-world-cup-james-bond/",
      "src": "Campaign Middle East"
-    }
-   ],
-   "x": []
-  },
-  {
-   "t": "World rings in 2027 amid new wars and AI worries",
-   "u": "https://www.nbcnewyork.com/news/national-international/world-rings-in-2027-after-a-year-of-new-wars-political-upheaval-ai-threats/6590209/",
-   "src": "News",
-   "a": [
-    {
-     "t": "World rings in 2027 after a year of new wars, political upheaval, AI threats",
-     "u": "https://www.nbcnewyork.com/news/national-international/world-rings-in-2027-after-a-year-of-new-wars-political-upheaval-ai-threats/6590209/",
-     "src": "NBC New York"
-    },
-    {
-     "t": "World welcomes 2027 with fireworks and hopes for peace",
-     "u": "https://tribune.com.pk/story/2648334/world-welcomes-2027-with-fireworks-and-hopes-for-peace",
-     "src": "Express Tribune (Reuters)"
-    },
-    {
-     "t": "World welcomes 2027, latest developments",
-     "u": "https://www.gmanetwork.com/news/topstories/world/1014254/world-welcomes-2027/story/",
-     "src": "GMA News"
-    },
-    {
-     "t": "Ready, Set... Sydney Prepares For 2027",
-     "u": "https://www.miragenews.com/ready-set-sydney-prepares-for-2027-1800666/",
-     "src": "Mirage News"
     }
    ],
    "x": []
@@ -310,29 +333,6 @@ window.TRENDING = {
      "t": "Stock Market Today: S&P 500 and Nasdaq slipped as bond yields rose and chip shares weakened",
      "u": "https://journalarta.com/en/2026/12/30/stock-market-today-sp-500-and-nasdaq-slipped-as-bond-yields-rose-and-chip-shares-weakened/",
      "src": "Journal Arta"
-    }
-   ],
-   "x": []
-  },
-  {
-   "t": "AI chip export bill and China",
-   "u": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill",
-   "src": "News",
-   "a": [
-    {
-     "t": "Trump says he will let chip export bill move forward",
-     "u": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill",
-     "src": "Axios"
-    },
-    {
-     "t": "Trump to sign bill restricting China's access to advanced AI chips",
-     "u": "https://www.khaleejtimes.com/world/americas/trump-to-sign-bill-restricting-china-access-advanced-ai-chips",
-     "src": "Khaleej Times"
-    },
-    {
-     "t": "Congress just made it harder to sell Nvidia chips to China: what's in the bill",
-     "u": "https://www.opb.org/article/2026/12/22/heres-whats-in-the-new-bill-limiting-nvidia-chip-sales-to-china/",
-     "src": "NPR via OPB"
     }
    ],
    "x": []
@@ -472,22 +472,6 @@ window.TRENDING = {
    "u": "https://www.washingtonpost.com/world/2026/12/29/russia-us-strikes-cuba-quickly-become-talking-point-ukraine-war/",
    "r": "Russia / Ukraine",
    "topic": "Military & World"
-  },
-  {
-   "p": "News",
-   "h": "Axios",
-   "t": "Trump says he will let the chip export bill move forward without signing it",
-   "u": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill",
-   "r": "US / China",
-   "topic": "Science & Technology"
-  },
-  {
-   "p": "News",
-   "h": "Axios",
-   "t": "China warns of chaos and countermeasures if the chip export bill becomes law",
-   "u": "https://www.axios.com/2026/12/25/china-us-chips-rare-earths",
-   "r": "China / US",
-   "topic": "Finance"
   },
   {
    "p": "News",
@@ -642,14 +626,6 @@ window.TRENDING = {
    "topic": "Military & World"
   },
   {
-   "p": "News",
-   "h": "NBC New York",
-   "t": "Year-end wrap says 2027 arrives after a year of new wars, political upheaval and AI concerns",
-   "u": "https://www.nbcnewyork.com/news/national-international/world-rings-in-2027-after-a-year-of-new-wars-political-upheaval-ai-threats/6590209/",
-   "r": "Global",
-   "topic": "Military & World"
-  },
-  {
    "p": "Trend",
    "h": "Virlo",
    "t": "Tracker scan for Dec 30 put 2027 trend teasers in viral short-form formats first on TikTok and Instagram",
@@ -672,6 +648,30 @@ window.TRENDING = {
    "u": "https://www.jamaicaobserver.com/2026/12/31/nervous-us-strikes-cubans-celebrate-new-year-guns-cakes/",
    "r": "Cuba / Jamaica",
    "topic": "Military & World"
+  },
+  {
+   "p": "News",
+   "h": "Salt Lake Tribune",
+   "t": "Utah wins its first playoff game, beating Miami in the second half to stay unbeaten",
+   "u": "https://sltrib.com/sports/utah-utes/2026/12/30/utah-beats-miami-fiesta-bowl",
+   "r": "Arizona / Utah, US",
+   "topic": "Celebrity Gossip"
+  },
+  {
+   "p": "News",
+   "h": "FOX Weather",
+   "t": "Multi-day atmospheric river storms cause flash flooding and mountain blizzards in California",
+   "u": "https://foxweather.com/weather-news/atmospheric-river-bombards-california-dangerous-flash-flooding-blizzard-conditions",
+   "r": "California, US",
+   "topic": "Travel"
+  },
+  {
+   "p": "News",
+   "h": "TVLine",
+   "t": "Harry Potter Season 2 names its Dobby and Tom Riddle and confirms a new Ginny",
+   "u": "https://www.tvline.com/2251090/harry-potter-season-2-cast-dobby-tom-riddle-ginny-weasley/",
+   "r": "Global",
+   "topic": "Celebrity Gossip"
   }
  ],
  "social": {}
